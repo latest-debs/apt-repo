@@ -1,0 +1,928 @@
+Package: atuin
+Format: 3.0 (quilt)
+Binary: atuin
+Architecture: any
+Version: 18.28.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/atuinsh/atuin
+Directory: pool/jammy/atuin
+Package-List:
+ atuin deb utils optional arch=any
+Files:
+ 416f1f28648426c07b66dc05644831bb 866 atuin_18.28.0-1+jammy.dsc
+ e9e30f4b62b3164b4875137db68921a0 20379516 atuin_18.28.0.orig.tar.xz
+ 0973470f7eb95c80c7a849dd35cc74b5 1496 atuin_18.28.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 9a640a374a8cfdf281085b6da3e8a5fca1f40617 866 atuin_18.28.0-1+jammy.dsc
+ bd73860fbc5f86d47f63f98065dc95b998c9b3bf 20379516 atuin_18.28.0.orig.tar.xz
+ 28e6c38bcb659415b583efcef1febe2cb075de4b 1496 atuin_18.28.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ cb2ed472f1083bf80b76aac14c643849eca417accf364fffc26c998193ef97ff 866 atuin_18.28.0-1+jammy.dsc
+ 3946f54734f63f0352967055ea561f2dfce0a8b27920cf0b68dacb9678200806 20379516 atuin_18.28.0.orig.tar.xz
+ 308297544defe0996bc74f291ee5a05d9cde42430bee76fe66f1f27dc7a48ac2 1496 atuin_18.28.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 79784c1ad4fb6f4340467a10dd25ee024d26fcfea281443a286b8af8943bae9e45582659d26ff54f92ed94f240ec45e78c18dcaca7ac709d3487decf852a6d28 866 atuin_18.28.0-1+jammy.dsc
+ 90643ae7ec779eecce6ad4b5be481654403cc67a45ea643e37a2f1f52b03934577849d4e2334f17c58837b65fd39fd9c84983f8b75ac93b9b16c9a01449d79aa 20379516 atuin_18.28.0.orig.tar.xz
+ 3d3593b87038515b7627e0ca9e0ec9e1d14367943ab2b25ba04a7a75223ac70fad4f7ac198c27204eb7d92ff2a8b868d78bcfc4d667948b72d2246c06d9a6696 1496 atuin_18.28.0-1+jammy.debian.tar.xz
+
+Package: bottom
+Format: 3.0 (quilt)
+Binary: bottom
+Architecture: any
+Version: 0.15.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ClementTsang/bottom
+Directory: pool/jammy/bottom
+Package-List:
+ bottom deb utils optional arch=any
+Files:
+ fa7814fe59dc3f8ad717fdd7d0c7b4bd 871 bottom_0.15.0-1+jammy.dsc
+ 20479fefc3d443dde2d3f8a65ecfde66 1508912 bottom_0.15.0.orig.tar.xz
+ 02a16494c12d9bcd31865f3fdba6df3f 1536 bottom_0.15.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 02ed1cd6d5f5a81e2a652b615e0ad5136d46a6b8 871 bottom_0.15.0-1+jammy.dsc
+ a4430f1490fd9d620bf1aa7a00978e1f5273b34b 1508912 bottom_0.15.0.orig.tar.xz
+ 9574a4df449c566ba091fcf67fabdb70caf6fcb0 1536 bottom_0.15.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ a6f5f3f113659d9a6b57afd3a1783485259a5cf6d015396747a07afcf41c495c 871 bottom_0.15.0-1+jammy.dsc
+ 4335137ea6daebd341ece130c5d1def5fb1b7ccb763be230300e2d2989267f27 1508912 bottom_0.15.0.orig.tar.xz
+ 448d949f5e9f8b3e8140a52cc1e2d0d0e41e09b6b4849c2a0a52b51db8f7c8cf 1536 bottom_0.15.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 07c62a66b98a68279c40f02c0af32634153262afd3fbda5e3064520476f17ed66692ae1396e8273105b466fd335e35470b4d84c913f64e70f055169faafa5f56 871 bottom_0.15.0-1+jammy.dsc
+ 041156a0dd148ec64d29d89c10f02c4b4c68b36ad765809844b5846d079b59af86b4b6c3bb0ba281787e0227f75181358737d46c0dfe7a26c47bd67f3714dcb3 1508912 bottom_0.15.0.orig.tar.xz
+ d87145adb0e521ea977c3c50194ddffd0a41ead7bb7360fc33a018a8356d51307c9f7544902ad95d6bcf62373e82a17ba469bf0a0bdbc8b52f2e92ea2a04af04 1536 bottom_0.15.0-1+jammy.debian.tar.xz
+
+Package: buf
+Format: 3.0 (quilt)
+Binary: buf
+Architecture: any
+Version: 1.76.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bufbuild/buf
+Directory: pool/jammy/buf
+Package-List:
+ buf deb utils optional arch=any
+Files:
+ bffaec81654efaf9a52a2616e180fe3d 840 buf_1.76.0-1+jammy.dsc
+ 4512589a968679e0d382ebd24492cd54 25222608 buf_1.76.0.orig.tar.xz
+ 32a12ae6467643ab4b51e9a6406ab6a2 4640 buf_1.76.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 7632c6f458a56e00f7e8058e5f96a0c917595fe8 840 buf_1.76.0-1+jammy.dsc
+ f5d551d60291714be0140180f47c197fa8699c51 25222608 buf_1.76.0.orig.tar.xz
+ caf3a30545585d36aa65867b71528a94e8870a01 4640 buf_1.76.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 2a947438e82cd9c2e5b95076e82b6d5484273f36432c9e86bee7d11e0c089a25 840 buf_1.76.0-1+jammy.dsc
+ b03de2bd171ea79e03b404ba46f903f0e9b1f9ffd47ed2f165cc407f03599dbb 25222608 buf_1.76.0.orig.tar.xz
+ af1d002d7bc0e5f722b338073f27ba2a99d1afaf970d1105ca34e3e8d4740ce3 4640 buf_1.76.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 3d0c5eae562730aa5921e8a79be2c232acaba12dd3db4589e1aa051eb267d29fa8c3fd5232a3043b123049ed314cece81a3b0c992857d4b89299be297379b8db 840 buf_1.76.0-1+jammy.dsc
+ 8a7a7a7c625a2b5b4c848bdcafc60f7c7dd2a6a1e534309f1aea50951333197b60b801b839a348db5f77042ed62e2d1198e736a8b4cb0d23d38bafc30e96c983 25222608 buf_1.76.0.orig.tar.xz
+ 8375c1015f827993041d7f98c13d11bb3b19e613f99f3fbe1206ad2b13db98b1a445866df404ce6fcf25f3e9a4c4ba3ae199d2559ffe92f759e0fae4f4376c88 4640 buf_1.76.0-1+jammy.debian.tar.xz
+
+Package: bun
+Format: 3.0 (quilt)
+Binary: bun
+Architecture: any
+Version: 1.4.5-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/oven-sh/bun
+Directory: pool/jammy/bun
+Package-List:
+ bun deb utils optional arch=any
+Files:
+ 2065f2504a9f3b0849afdbffea9dbe6c 832 bun_1.4.5-1+jammy.dsc
+ 855843b8b0f01402699c02b178ff8965 38842428 bun_1.4.5.orig.tar.xz
+ ba2daaeb6632e053645e9c0e410f6d56 5424 bun_1.4.5-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ bb0b442762541cbd2b01a1c09f1c72c7c39a5690 832 bun_1.4.5-1+jammy.dsc
+ f00a05575ff63cb10324a569ded90b46d7a259da 38842428 bun_1.4.5.orig.tar.xz
+ 484aae2b98afd2873a7aabe2ea453954972eefbd 5424 bun_1.4.5-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ e7e1b44adbde2bb9d373d83f492514405a458380474b227473843e0348ee4aa6 832 bun_1.4.5-1+jammy.dsc
+ a4b97d8bd5fa5e447083f32b3fb2119c1006fd70ded342e8341460410a26f165 38842428 bun_1.4.5.orig.tar.xz
+ 4813b2371a48ebfcaf1f8c5401e644d45813edc28a3023ff4a674237fab244d5 5424 bun_1.4.5-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ a725acf2716594be66c01ef26b19dcab55558ad4bc286644ffcf9f8d1f2d24e88ddc69f52e65793a3c215326f1e70717e1eed165e45f5a1415a78a350624be2f 832 bun_1.4.5-1+jammy.dsc
+ 1feef6535d9c7dc5bd5ccf8196ac99d99a1401fb4742567d9285afccd4a973f046900824c3dac8c3d062b9880fb09ba6e3816ec44065366031a38e4b1176c549 38842428 bun_1.4.5.orig.tar.xz
+ c46f1afebf08f923c141ce914bb254a820905cda62f4b30d23a36601d1d200f176bbad4bb76c3dd979b9d38990ff7d75b077b9891cfb09e7ac1f26dfcf1153e5 5424 bun_1.4.5-1+jammy.debian.tar.xz
+
+Package: deno
+Format: 3.0 (quilt)
+Binary: deno
+Architecture: any
+Version: 2.9.9-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/denoland/deno
+Directory: pool/jammy/deno
+Package-List:
+ deno deb utils optional arch=any
+Files:
+ c00a86b61a440c4f21c1c73b2f0adbda 843 deno_2.9.9-1+jammy.dsc
+ d98805fb7c63e262c80eac149c58c9c4 31498992 deno_2.9.9.orig.tar.xz
+ cb674be7b80cb5a5173c76f29e06b4ad 1504 deno_2.9.9-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 995a64ddf8117e2a4f33d7f0a59cedb40cf24a8d 843 deno_2.9.9-1+jammy.dsc
+ 5eb4f9e8afc8c2034eb51337b3813117e0afe359 31498992 deno_2.9.9.orig.tar.xz
+ f1e0618785906d853853e64da5d957cffdc74a48 1504 deno_2.9.9-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 4c623f35e6caf1ca0a3b8c2ea48784491f64fc2c7e78fd1c450c9d98a2907ad3 843 deno_2.9.9-1+jammy.dsc
+ 109b9245370ccecb4ca785daa322bac2f11deb1576ea29a585e7b6168a32782a 31498992 deno_2.9.9.orig.tar.xz
+ 7560c4dfc79e91ae0ae81848741cb69b9f1fcb2af43d6cad478196d664bd5b6d 1504 deno_2.9.9-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ c969bfabd26ee542f77e6a25e1bc4ea92853a23d2b7eb8db861c46d6b04072cc8ef8ddc0349a2db03e3f6f49645316fc107fd1bd5bae9a3cb7ee0bbb1592323d 843 deno_2.9.9-1+jammy.dsc
+ 027c51d3f582e65ef0c5134becc574c6a2ae165c31109965787c2e07c563a103b39e8e449a628081fe1b46be6ead27e333129fa701eea57c278a8df27f681cbf 31498992 deno_2.9.9.orig.tar.xz
+ 1fc2f9a199029718c67a1c2eeddd4083a48e6159be1606f77fd54dcff88f0d5135af3234d29c01de18d1fa1b508cfb98ad2c01de2726722b01f566907c0bdf46 1504 deno_2.9.9-1+jammy.debian.tar.xz
+
+Package: du-dust
+Format: 3.0 (quilt)
+Binary: du-dust
+Architecture: any
+Version: 1.2.8-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bootandy/dust
+Directory: pool/jammy/du-dust
+Package-List:
+ du-dust deb utils optional arch=any
+Files:
+ 0db35dcc541454a31c9e485ca5d56c2a 864 du-dust_1.2.8-1+jammy.dsc
+ cde77bb23442e7e365f2945674b810ba 897940 du-dust_1.2.8.orig.tar.xz
+ 0f943efee6beea2e4214af8f16804139 4628 du-dust_1.2.8-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ e3cdd97cd7c743b036dc050c92bfd35544644f2e 864 du-dust_1.2.8-1+jammy.dsc
+ b63eea1afb39e6471567dea44a68cd5409301cb0 897940 du-dust_1.2.8.orig.tar.xz
+ 06e22cc6f658d2e0074e2d40aa718d08957b2728 4628 du-dust_1.2.8-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ d8b9c83c655b9e99828070e8b7d062593038fe290eddaa41963a3845fa2139f9 864 du-dust_1.2.8-1+jammy.dsc
+ 68e69e1e68e0f242c90dc5eca5b62befa5e6c1a7eb1f8876c56364abeb8f6ef0 897940 du-dust_1.2.8.orig.tar.xz
+ bea17ae3018b368520538b50d1264a46895b1a81600a06e4dab7e8262d6459ea 4628 du-dust_1.2.8-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 4c68670b8f6bd3d0c9cb2e982684edae0031a7950294789835e11ccded2c0c7aa4d3bb9af44d0370c6ce21406b88183ecdf703060be20700a23ab155c5702674 864 du-dust_1.2.8-1+jammy.dsc
+ e71b07350ae58cace1eb6d68b32f8c2f9e3e5afd7ed73b73b22b1f41b23c977ba705f96968a493c34c6a24d14d5ee513354dc45601d0d39ffdf5fbef202c093b 897940 du-dust_1.2.8.orig.tar.xz
+ 0c4898c178fe18e7f8587f946cff2c7052acf758d8e4faf07a5186f0fe12ecc2a834074dd924f4db0d5f25439dc3c3c2937bf0d816960e0107b7802377128b51 4628 du-dust_1.2.8-1+jammy.debian.tar.xz
+
+Package: duckdb
+Format: 3.0 (quilt)
+Binary: duckdb
+Architecture: any
+Version: 1.5.6-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/duckdb/duckdb
+Directory: pool/jammy/duckdb
+Package-List:
+ duckdb deb utils optional arch=any
+Files:
+ 692886765c6346c55513e1a36565fc2b 861 duckdb_1.5.6-1+jammy.dsc
+ ad4a47846be5e4ecfe100bba77c520d4 14734172 duckdb_1.5.6.orig.tar.xz
+ cef8239f8460161e5be23d25656bd4b7 1504 duckdb_1.5.6-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 5e138561871b7e1c249e80ca65407924306a0b1f 861 duckdb_1.5.6-1+jammy.dsc
+ 8cf4527eea04fa71482825a23fb7efc725b2ba3d 14734172 duckdb_1.5.6.orig.tar.xz
+ 516cac0d197f74b847c335f6f5909327a4716c15 1504 duckdb_1.5.6-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ c6cfa33dfd667b59634cf82f1f76ece095a981a90c6c2395f044f1c3c211cbb7 861 duckdb_1.5.6-1+jammy.dsc
+ f3447995c7ecb38f43ae783219c478ac81395fc305f493be4465d96f35104793 14734172 duckdb_1.5.6.orig.tar.xz
+ 0a74330f98abbfa6143c5ab2a827bece9366126d8535391c7c8fcbf4c45e1a85 1504 duckdb_1.5.6-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ e21aedf9801711aadb9133ea4dc5506258dac1a85dbe2fcb3cfe9e632e125a30e3c93a10d1f002f18ba385f7fc18e73c5535eb5b90bfc89577eaa1bf980f8459 861 duckdb_1.5.6-1+jammy.dsc
+ 129be9a529b4a06595d07d1b58fcfe3d5a1d605a6a4567dbffc77f27be5a87188793ee49573b37cfcad9bf4acc3481fcea7b9e2ffb48cb7e02cb03302cc9468a 14734172 duckdb_1.5.6.orig.tar.xz
+ d42d5450319c22f1f43c374e5c219d7e225eb504d8d41e6be80c4c0908a236482d250a9f488614f0a964c6c7007db23b3638c1b21dd907fdf65de9f30800c793 1504 duckdb_1.5.6-1+jammy.debian.tar.xz
+
+Package: eza
+Format: 3.0 (quilt)
+Binary: eza
+Architecture: any
+Version: 0.23.5-3+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/eza-community/eza
+Directory: pool/jammy/eza
+Package-List:
+ eza deb utils optional arch=any
+Files:
+ 369ad006a7cb801ffe3cd91e1cf20cb2 839 eza_0.23.5-3+jammy.dsc
+ 54552fc8935a845a0cd4f7dd06b7ce1f 990064 eza_0.23.5.orig.tar.xz
+ 339dc59378df71876c7ce0727a7a80a5 5476 eza_0.23.5-3+jammy.debian.tar.xz
+Checksums-Sha1:
+ dd9d2205f6d310115ac9cc18970c65db201a1a54 839 eza_0.23.5-3+jammy.dsc
+ 218af2ed965a084a807778b4846c68cdeebbfa5c 990064 eza_0.23.5.orig.tar.xz
+ d85ee9fecce3017166ad9f0454ab3985375527b3 5476 eza_0.23.5-3+jammy.debian.tar.xz
+Checksums-Sha256:
+ 40ebd12cf0a3f9879c8c8f4975903e01b35c9fe5f059eb2fce152e7f8640e815 839 eza_0.23.5-3+jammy.dsc
+ f9f453250c78ac468cd085804d122321280abc32b426bb8abfdf65cf11745034 990064 eza_0.23.5.orig.tar.xz
+ 3c7b8c0915a119ec0ae8da60fbaafbc14f9a2ff8531e147701c6fcf5e524fd0b 5476 eza_0.23.5-3+jammy.debian.tar.xz
+Checksums-Sha512:
+ 0f89e6d4e64b36eb5f96b33cf5daad5f2df102bf0340ddd73a225fa45f9c08c9e57cabe5d9d04a46fc6583fdc649b160f3b465ad723e4e27d6e1c772c94ca615 839 eza_0.23.5-3+jammy.dsc
+ 7dd0ddf5d1f4448eef90281cb36fb535715c007ac4305e1452a0899dd94f06c82daf79c64d4f35184ddf5df3561d99fe066f49c662f39eab5100ef820b52776c 990064 eza_0.23.5.orig.tar.xz
+ 53590999ea95e1215c215ae0fe3c111afa841a83d71729373b3d99f3ffde7554639f4867102193828dbecdae981eb38ce035695e4998bbb36b663d24eb3568d3 5476 eza_0.23.5-3+jammy.debian.tar.xz
+
+Package: fastfetch
+Format: 3.0 (quilt)
+Binary: fastfetch
+Architecture: any
+Version: 2.72.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Directory: pool/jammy/fastfetch
+Package-List:
+ fastfetch deb utils optional arch=any
+Files:
+ 12629b735c173c306dfb747cb18a04b7 899 fastfetch_2.72.0-1+jammy.dsc
+ 86a73e3dfe040e048b18baf2d39a4a97 910980 fastfetch_2.72.0.orig.tar.xz
+ 90820798aee186cb478051ef81276b6e 1544 fastfetch_2.72.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ ef7c3ec4049a75e91fcd6eb0a5dd16a75052ab38 899 fastfetch_2.72.0-1+jammy.dsc
+ 3293c821504594c6565b1db3209be3cf6edbb1fa 910980 fastfetch_2.72.0.orig.tar.xz
+ a08f75c55c61fbe8af639d50fd394e6c1fe9fcb1 1544 fastfetch_2.72.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 0141b39e6d7061608ad6b40955f8dbcbe502af151d27492ae1fa3cb463d3f7c2 899 fastfetch_2.72.0-1+jammy.dsc
+ 448ceaf0062f91b81ab4da254f5afa32646954792b47fca69b746b4fb20b684b 910980 fastfetch_2.72.0.orig.tar.xz
+ 33e5646b54e6b2904b75159f5e209634607e9356b462a498705fe5da7ca2eb1c 1544 fastfetch_2.72.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 0f03ed530b2fc3af8e9ea5a29812059e82588140e46feffc504f463dac81463f4b4628953103b623c118b8353df124e3fcec1dd98a1dae3cb58f5e22debfe365 899 fastfetch_2.72.0-1+jammy.dsc
+ bf061290c8fbb127e8c5f805abdfa25d990e80051f87f906489309e9edddb72d69e6de74c1be3b5f5aa1c48f711031f07a89655074efff14ef3af54722556752 910980 fastfetch_2.72.0.orig.tar.xz
+ cbe6951e930a3ad9c90fb21d744eec6fb69b82c69ee4a7af2b2fe519282e65709682eb10a9f989f195ab55a5ac45a8ef573dbcb873c469ee8641e9002e8094ba 1544 fastfetch_2.72.0-1+jammy.debian.tar.xz
+
+Package: fd
+Format: 3.0 (quilt)
+Binary: fd
+Architecture: any
+Version: 10.5.2-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/fd
+Directory: pool/jammy/fd
+Package-List:
+ fd deb utils optional arch=any
+Files:
+ 5bdb20ae198dc279857c2e1b203f3f98 826 fd_10.5.2-1+jammy.dsc
+ 0474992702f0462a321b63fd88e571d3 1274196 fd_10.5.2.orig.tar.xz
+ 710b0da777d01734c637f42023968a5e 5048 fd_10.5.2-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ ad1c9339c66cf195993d9ebeb34916894439553b 826 fd_10.5.2-1+jammy.dsc
+ 6f4e24f4ef8d44f93dce243ec348e0d7b850fe2b 1274196 fd_10.5.2.orig.tar.xz
+ 3bc8a1238cbac36a95215df1955d2c06e34110be 5048 fd_10.5.2-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 949e7c20c5a93a3e5ab0368920c1ead0076248a09271e9d514f8a3894655c90f 826 fd_10.5.2-1+jammy.dsc
+ f1dc53e715c4dcc67a01c8c8faacb7782a69026efe29d3673419cba73269a9f7 1274196 fd_10.5.2.orig.tar.xz
+ b350522ea1f9a186d5b8df162e6aa3a4787008a8170e9e11719f347e696f408a 5048 fd_10.5.2-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ d0ca6fdab597ae50aec5167ef0ca0ab23750be7e49efc1662676d9746f7df10ea787e17d2e7799407c106ebdeb9fdedad2beef8a06bda4f627e9adc65b674d36 826 fd_10.5.2-1+jammy.dsc
+ fe7803f6d4f31b53ce267de9c29095a0fccc74fb1d7e8a211bc41ed8a3bcf72187e1d7b6416399261e264e0c9eb7e35a57804a11c7520f08fd60dc4a1b02c968 1274196 fd_10.5.2.orig.tar.xz
+ 529a34a4ec39a6581893d022477d9336bf7435740e1a2a6503a975ef0cab764655f9040524c7bea484d74eb8755d300690a5ca5ade779de73191fe7ce74ade1e 5048 fd_10.5.2-1+jammy.debian.tar.xz
+
+Package: fish
+Format: 3.0 (quilt)
+Binary: fish
+Architecture: any
+Version: 4.9.3-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fish-shell/fish-shell
+Directory: pool/jammy/fish
+Package-List:
+ fish deb utils optional arch=any
+Files:
+ 9e625d02bc99000e23e64810e4bde08e 848 fish_4.9.3-1+jammy.dsc
+ fd941ff8dc98e8a932cf23daee004552 3216356 fish_4.9.3.orig.tar.xz
+ b3af52f15055380ae6add0770b8978f7 1300 fish_4.9.3-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 2c9a3ffdb0b310f63325c6006b173fa724a3d0cc 848 fish_4.9.3-1+jammy.dsc
+ 0304d271135dcdf919104002ff4f428484b180a4 3216356 fish_4.9.3.orig.tar.xz
+ 36e5a5ce524cf6d5abdd849cc9e1c0c7416ffee3 1300 fish_4.9.3-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 24d1eecbd905db34308df6d52403e287c3c4bb421967146a9a760695a911b63e 848 fish_4.9.3-1+jammy.dsc
+ 522fe794b1f0988555cee2b84f4db0be52810bf8e85727a24c90999c07a139c7 3216356 fish_4.9.3.orig.tar.xz
+ d854884969ac434150b975687eb6be6f4d443a3f389dba4e6014b8a4a11b0095 1300 fish_4.9.3-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ a4ac9c7ec08f88b8bedd18b93cbfa6a2673fe7593bfb713a97b868f9fb3ec98df6fd2ad743b0c33c53619a6280c3f1d6f2102327dadb8867b2cc2859bfa1d365 848 fish_4.9.3-1+jammy.dsc
+ 5cb1f2614d38169a261007e9c2e944f5eb56ed2ccccdfddd3f457a3079948910ed5b9f11fbe354db362c31d2b40d2a2f65c9d7c91ef41841e94d5af94f4ab278 3216356 fish_4.9.3.orig.tar.xz
+ 2efbaac5900855bba0d32c5757b844ce4032619da3ea70666d2ad86d252c30424fbda1836238ce7b899e1ef24a1c35a014f1acba0551011356b9cde8423bcd2f 1300 fish_4.9.3-1+jammy.debian.tar.xz
+
+Package: fzf
+Format: 3.0 (quilt)
+Binary: fzf
+Architecture: any
+Version: 0.75.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/junegunn/fzf
+Directory: pool/jammy/fzf
+Package-List:
+ fzf deb utils optional arch=any
+Files:
+ 6b8cdf6707f6a25722b305699cc72a45 837 fzf_0.75.0-1+jammy.dsc
+ 856f3d19c0bf0651c1bfbbabbe8554e3 1773404 fzf_0.75.0.orig.tar.xz
+ 15c1c392ce9eb73449fbd3f0fa0aa28d 1508 fzf_0.75.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ a15acbb4b57c2de3c832f43698c9852e8752d5a2 837 fzf_0.75.0-1+jammy.dsc
+ b6406a6e1ec016291899039d11213f247d8403e6 1773404 fzf_0.75.0.orig.tar.xz
+ 01799cb2c5822203921a90d17f76df7ff353176c 1508 fzf_0.75.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ b758d1f7013389fbce1e26d5d394252727a600fc4643061ad3149066c47ee7d9 837 fzf_0.75.0-1+jammy.dsc
+ 8e935ce733f8697837de62d6eafa0674a0a1bd64006b07503ad4956c3341f352 1773404 fzf_0.75.0.orig.tar.xz
+ 4b9d5343e96e3f5d62a690504b5aecca7bb8f66e541b7731dcfabe5606b21075 1508 fzf_0.75.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ bbaadb3b57e69cb8429d55c1bfe9015460c7541172fcba02e7b2af0052beeb783f4b633fe7407f982701062fbd0b2e0f85ecaf9094dd7dfe1b5a420f0356982f 837 fzf_0.75.0-1+jammy.dsc
+ c9b6427b073832a24e0171d07d7ac759d8358fcbfefe042a348086000a5e9e770909e0e4c6a536305f0e66fc1207dc575f0b16b9dacd33f6a442bc57ddfd156d 1773404 fzf_0.75.0.orig.tar.xz
+ 1c693a5712fd054cd953f6c0d98398043f684cd0509983dec67802bee169ab5a3d6672f0ca34588fc8c8f59150b075e700a4b485b55fe28add25d6f51ba2fbbc 1508 fzf_0.75.0-1+jammy.debian.tar.xz
+
+Package: git-delta
+Format: 3.0 (quilt)
+Binary: git-delta
+Architecture: any
+Version: 0.23.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dandavison/delta
+Directory: pool/jammy/git-delta
+Package-List:
+ git-delta deb utils optional arch=any
+Files:
+ ab0344bb6416734723aa49dba99f5fd5 895 git-delta_0.23.0-1+jammy.dsc
+ 36d50755fa1363d66594955c13537873 4357728 git-delta_0.23.0.orig.tar.xz
+ 0027aedb38593ec60c9cfa74f4e8b389 1500 git-delta_0.23.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 5c4270f9cb3841542e3ff4f28a7621685790fde2 895 git-delta_0.23.0-1+jammy.dsc
+ 582ed12aa0ee9bd8476dc0a5eee99e09ab52b333 4357728 git-delta_0.23.0.orig.tar.xz
+ aecabc73d0d90d653c1d6286da0f211539972d64 1500 git-delta_0.23.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 565b8ec4c912f43b9e745d0f85ecc4af3c5b08bf8b1f386bf0ba766496fc57d0 895 git-delta_0.23.0-1+jammy.dsc
+ 5f79ddfa627e5cb5e13d8a8ed2ef3e17cab2fe6f965a12bd3f0ab70cd29401c8 4357728 git-delta_0.23.0.orig.tar.xz
+ 0d7b93eefc4ca5d6d6543b5a419412acca9e75eeaa14d85e681ff6579e3aade5 1500 git-delta_0.23.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 20821cdea3d315585f7b8d30d3ec8085c9bc555a2ca18a9c68c474b44ec4aebe5d66c47a8ec589d640851445614e5b628d15fa6cc21b97bd44ac52dc4c35ed3c 895 git-delta_0.23.0-1+jammy.dsc
+ 268b311b3fdcd11eb1eaa0b0c97e95c4222d51dbaa8292748ca97cfce5e2075d332ea1dc857e70d6f4ea54771368fc4afa19205f15b4c6c8ae926268c0a3a7a7 4357728 git-delta_0.23.0.orig.tar.xz
+ 9ca271d9e5d364346a696a058609888a21ed42237581b077cfbe2cda79c7c672226657a41d1e7798b9242a220c618719857e5cb59b7a267045b71c60aee1bc8b 1500 git-delta_0.23.0-1+jammy.debian.tar.xz
+
+Package: helix
+Format: 3.0 (quilt)
+Binary: helix
+Architecture: any
+Version: 25.07.1-1+bullseye
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/helix-editor/helix
+Directory: pool/jammy/helix
+Package-List:
+ helix deb utils optional arch=any
+Files:
+ ecbdcfa8618f5be057332ee419d39e36 883 helix_25.07.1-1+bullseye.dsc
+ f1265595f268a9b3b6e7188bcaa44e19 16626744 helix_25.07.1.orig.tar.xz
+ 92faea736e49dc6cc8f99809c4e817e6 5948 helix_25.07.1-1+bullseye.debian.tar.xz
+Checksums-Sha1:
+ 1ef12ad62a0ec36692fe858d770fac80d695b009 883 helix_25.07.1-1+bullseye.dsc
+ f5b72284e8e8dc920109a04c63a4c1ba8e82902e 16626744 helix_25.07.1.orig.tar.xz
+ 2d2c0ad92b13d59678e4d21d8d4cf3ef3242a930 5948 helix_25.07.1-1+bullseye.debian.tar.xz
+Checksums-Sha256:
+ a9c0aeef719f736820e8595a03174f5764389548317aeef2775374176318d217 883 helix_25.07.1-1+bullseye.dsc
+ 48a5f56b2107e64bf97d98d2252906864422e47b5a1af200f8d71ffd61a47cf8 16626744 helix_25.07.1.orig.tar.xz
+ 31742efa6186dd003af68114e698095366dc722c886a1eaff27126158946036c 5948 helix_25.07.1-1+bullseye.debian.tar.xz
+Checksums-Sha512:
+ e5009bde3e09d3e2e34f9d93893be6d5869d6d52f3a7a55ae6dc8cd40f1f7cd1bc00d38f8dc336cb120a4cfb92c5ee58471ce5e24536dad6959f58dac606e552 883 helix_25.07.1-1+bullseye.dsc
+ 2124c182824b82d7de4369123dbc40c53ccdd0c7c3aae5dafe3e7b6958216c9313fb933e60ab07c558393041ccbd122ecce6bdd52365c74eca3c3b03092cb9b4 16626744 helix_25.07.1.orig.tar.xz
+ 94ca122b31e59cedc3b776d30dc8e9e44eb4321b0a87f16722c5b07f2d0fc0bbcb2eec455557ffdb7de1681eddcc16a30ece96fbfff8382fa2a9eab59babc053 5948 helix_25.07.1-1+bullseye.debian.tar.xz
+
+Package: herdr
+Format: 3.0 (quilt)
+Binary: herdr
+Architecture: any
+Version: 0.9.5-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/herdrdev/herdr
+Directory: pool/jammy/herdr
+Package-List:
+ herdr deb utils optional arch=any
+Files:
+ be48184f2f4f7365361420654213968b 850 herdr_0.9.5-1+jammy.dsc
+ b90306ec4085a8ce9af8e9d585e9f551 7509304 herdr_0.9.5.orig.tar.xz
+ e6e8233744622ddb22b09da1adac00f9 4628 herdr_0.9.5-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 1171f9f5fce4432684a27801b2769af64ccda7c3 850 herdr_0.9.5-1+jammy.dsc
+ 2008893f13fa1dbb596abc9e1f07d18c42ef7177 7509304 herdr_0.9.5.orig.tar.xz
+ fd0a5072cddcb71edc355897849e40d9467daf6f 4628 herdr_0.9.5-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 6844a16aa07fbb55da25b67f5aad102424c9daf3440e1f4e82952cbb5d6acf7d 850 herdr_0.9.5-1+jammy.dsc
+ 0256a692ae2ac32bf45eede3fd359757726fac74b4319aa7847bcc29486a02f8 7509304 herdr_0.9.5.orig.tar.xz
+ 9461093e8a509c85a7f15a6f69a66edd7af208d878fdf39ebe742283ed13e79f 4628 herdr_0.9.5-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 0d40376b069adec3c5d463322bc890e8aba459a873c32bd056fed788685e99271d0feb1b5ea948d799f11dbcfbb5e3b4f4ab79cdcb303d524d9ef699a46eedb9 850 herdr_0.9.5-1+jammy.dsc
+ d9283fcb665ec9d599efe309bfb62ed08b3ec699da960f2421d351cfa35f9c4cf87c486ddb3c2fd77daa5b177575a2f533945391a9f88dca35f18ada25542d93 7509304 herdr_0.9.5.orig.tar.xz
+ 5aba531dc080624006e165294037c5d7fe60ee576e40a8eff0abde2853a76e0d32f79f8926d90c654b117235d215e4251979583cada2fdb1900bafa2ea3116a3 4628 herdr_0.9.5-1+jammy.debian.tar.xz
+
+Package: hyperfine
+Format: 3.0 (quilt)
+Binary: hyperfine
+Architecture: any
+Version: 2.0.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/hyperfine
+Directory: pool/jammy/hyperfine
+Package-List:
+ hyperfine deb utils optional arch=any
+Files:
+ 1809e8f940cbe77b7339df1d4e004cea 886 hyperfine_2.0.0-1+jammy.dsc
+ 63d5e6fabd9b0f654a27e5aa7c2bbf98 516428 hyperfine_2.0.0.orig.tar.xz
+ 44bf6b5e64a707cbfd8fda6f02735db8 5084 hyperfine_2.0.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 0feb56db780a7e93cbac2b29495a0485b1abbf18 886 hyperfine_2.0.0-1+jammy.dsc
+ de01c1c7f870d48186f508f76700a868ebeaa248 516428 hyperfine_2.0.0.orig.tar.xz
+ a4ddb2504c2902b28bce3b4bbc5454aeca1cc48c 5084 hyperfine_2.0.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ fd8248c6b23a42672e27844cbbd6a928d9587fb1bf73dcd8e5b813f3fe155dff 886 hyperfine_2.0.0-1+jammy.dsc
+ 34541ccfb2fe402dcdf1182a1658bb986a62a206dd91e940ce51680e9effd90b 516428 hyperfine_2.0.0.orig.tar.xz
+ 775bedecc9c5a66a97d06ef0ded0e5c6afcf91581dc4ecd0e53ba1b41bfbe9ff 5084 hyperfine_2.0.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 73a749b2768f0846ac006693e7da444d5aeeafe289cd5a9d1348b1d2f886490cd44a8a55193c5d2ec2ed018228a566aed907ca45c3332112b1053aaf8610d80f 886 hyperfine_2.0.0-1+jammy.dsc
+ 5ed1e1c001002793eeb504e6fda49dd145228b539a2b98d782c0c00352ea8109fb23bdef216a29e5646f1193ab281e0a500e96f5e39bc2f0eab8b12a20838f3c 516428 hyperfine_2.0.0.orig.tar.xz
+ 638f9ed5d0c3ae0aadb5d52415e47728105a73223127d2a4546501c88976eaee3d3d5dd384ed28fddde4a80a59dc9cfb07038a744b64e1d677d1b581c70b8ec2 5084 hyperfine_2.0.0-1+jammy.debian.tar.xz
+
+Package: just
+Format: 3.0 (quilt)
+Binary: just
+Architecture: any
+Version: 1.59.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/casey/just
+Directory: pool/jammy/just
+Package-List:
+ just deb utils optional arch=any
+Files:
+ bdd5dbb8b09f4d133c0d686c8ede5d65 844 just_1.59.0-1+jammy.dsc
+ 722f7f535e38569e0910ffc05332cfae 1842448 just_1.59.0.orig.tar.xz
+ f2c3cfac2df6e34211990f9e38c9a2a0 3572 just_1.59.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 290d2888b9e12223dc7be46891317396badb9b58 844 just_1.59.0-1+jammy.dsc
+ 6e19e73cee432d5965c49c71ada93f3701f72e23 1842448 just_1.59.0.orig.tar.xz
+ 2b146582c36b2a41672c2208b9c1ba73fdb4bd20 3572 just_1.59.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ f59de55fba0f478a8a79fef88cec904297ffeec318f4a5c1fa942bdb4bc8929e 844 just_1.59.0-1+jammy.dsc
+ 49af341aef3210f6780a3a0834591077d9db0cb528872df19e960e1241c682fb 1842448 just_1.59.0.orig.tar.xz
+ 4be1448cd1aa91c36db521bce6ad8efded96a57b0133009121a2e7029ec6aefa 3572 just_1.59.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ e6cccbb5590c31633ba730a90dd35273a337a4d3478d54c090343abdc86b97becf93ce7a3f07094cb0ee25b3ea3cb3d58f46c13a9a8e8313b3450daa85409c5a 844 just_1.59.0-1+jammy.dsc
+ 69423cb9b500bf1f114c9e01ccafedf4dba380577bcc201b0433870dd79bfb4e8823102dfacbcf005fe1be7c748e5c981af0d26d6e335830fa773869872aa7dc 1842448 just_1.59.0.orig.tar.xz
+ 744b030455223bc525ee51a25a8bdeb796b18325fc57b01541b179b408bbda82ba35c67bc7a5d98d00bac40b1818721e60df16c25c7be13ce26c16eb8f35ed7f 3572 just_1.59.0-1+jammy.debian.tar.xz
+
+Package: lazygit
+Format: 3.0 (quilt)
+Binary: lazygit
+Architecture: any
+Version: 0.67.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jesseduffield/lazygit
+Directory: pool/jammy/lazygit
+Package-List:
+ lazygit deb utils optional arch=any
+Files:
+ 5575ad865c281a98246b6f4f97270701 882 lazygit_0.67.0-1+jammy.dsc
+ d07b4cde1357af663fb8a22fc61ef759 5522980 lazygit_0.67.0.orig.tar.xz
+ 262c43dc3edd80f67ca3234da6211138 1508 lazygit_0.67.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 54e7f8d7ee9c141c4459fc48d53918c3d0f6ac01 882 lazygit_0.67.0-1+jammy.dsc
+ 8910ba3822150f668a9eafedeafbe17ebc216dec 5522980 lazygit_0.67.0.orig.tar.xz
+ 59b793888883fdde99702a105f0e92bc9567868e 1508 lazygit_0.67.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 727d963de3140c04914f3ecd1ec2ecd3d315d90fe6632fbe34587a8cd6ada181 882 lazygit_0.67.0-1+jammy.dsc
+ c7dcb36b49dde261f2be213c9e84412ede83329e039c3247d02b76ecb64e0f6a 5522980 lazygit_0.67.0.orig.tar.xz
+ 8d67aec7d8789d3ef8bac05af0046d3e87ab71710dcb122927157719b283cb0f 1508 lazygit_0.67.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ d0f425794e0d1a668a97f0787831e5c47e1986f8be7df4ac801863c81d4929cb0de5009fba8448c050afa0e3374d56244f1678486cf3323cf0b4605dfb85630b 882 lazygit_0.67.0-1+jammy.dsc
+ b3e62bbb29cb8e503057d9b3910cca972d1bbe51df2951ce99b368e7826e588799ae88400a645fcc2508db5977cad3dc8822a2a3ce5d82cae144fc6fcdfab71e 5522980 lazygit_0.67.0.orig.tar.xz
+ 52bc6a450267b945837a09e230b103d601dd9f2d345c629af98f2a40742b30da960601a41050f81ebb9d11ce16e13892f912e8b110f492370fd199f9a2afbe34 1508 lazygit_0.67.0-1+jammy.debian.tar.xz
+
+Package: nushell
+Format: 3.0 (quilt)
+Binary: nushell
+Architecture: any
+Version: 0.117.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/nushell/nushell
+Directory: pool/jammy/nushell
+Package-List:
+ nushell deb utils optional arch=any
+Files:
+ 8048d0b73c2b59a9013cdb1479cd48c1 886 nushell_0.117.0-1+jammy.dsc
+ c7bbe39e95bb81e4a0a0844672448045 50361344 nushell_0.117.0.orig.tar.xz
+ 8484dbb82784fd2752cd52a3cdac1d5a 1504 nushell_0.117.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ e11c9b80bce4b8ed98e8cfd0ff270684ea8561a1 886 nushell_0.117.0-1+jammy.dsc
+ c9d006e8fa99bf9b945d240ebd10b0bbbfb2af5f 50361344 nushell_0.117.0.orig.tar.xz
+ 8919fc6268646826ed99abc0e12b53239b997705 1504 nushell_0.117.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 2c56d5803e74f3800324853c82187d970ae46bec379df2f34dc0b383aad8a647 886 nushell_0.117.0-1+jammy.dsc
+ 810c06ac64ec993ad7aa6db4861a2436b5362a3056ec427ad0828c9fa2ec56f0 50361344 nushell_0.117.0.orig.tar.xz
+ 92cf8304cc8bd491411a3573b4170cf2773da42bb3c2cee1b115cdbfcaeda3f6 1504 nushell_0.117.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ ae4e8005ff01d19686da742194792a5ba0b01fdd324770fd59478e3fd8eddd6bc79227a7d0efea8985bdac4a426fb5acd178bfa4ae078ed3822e63928993fdfe 886 nushell_0.117.0-1+jammy.dsc
+ bf9d3ca07e96e612e0e7170dc690ff3481ee6869b67d1e0d61d9219da361b3c5107e33eec692524dbeaca7098719bf1ac5fb4e6d9b33cbf52b1c5fc1fcbafcb9 50361344 nushell_0.117.0.orig.tar.xz
+ 63fb320e86e0e8056ead097773eaff6aa5cfdcb667db44c0b4d7beae53f5989da2b6242617c9d8309fb329861865725c7e40ea8e687afa43bd87e7294f2ec044 1504 nushell_0.117.0-1+jammy.debian.tar.xz
+
+Package: oh-my-posh
+Format: 3.0 (quilt)
+Binary: oh-my-posh
+Architecture: any
+Version: 33.4.2-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/JanDeDobbeleer/oh-my-posh
+Directory: pool/jammy/oh-my-posh
+Package-List:
+ oh-my-posh deb utils optional arch=any
+Files:
+ 28edf9ae4f36f1373819c8ec9baf5ba7 913 oh-my-posh_33.4.2-1+jammy.dsc
+ a558c7f88f31555875e31d54460d1123 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ b73aa271943ee25a7d1d60ae16cdf065 1500 oh-my-posh_33.4.2-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 8142a86a30b424c08d2d33f0eb0521dab433200d 913 oh-my-posh_33.4.2-1+jammy.dsc
+ 6d45ed030f55e91aaf09e610d6476f7aa332199c 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ 6b54c581401df8a2d69f61993c2341f622b3255e 1500 oh-my-posh_33.4.2-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 7b1071f3f7bb749842fb95abfe3693eee0addc73a87f01827f3d1bb118a4592e 913 oh-my-posh_33.4.2-1+jammy.dsc
+ b362c50df10a6cc0d72b6f883c1b28229e40117fd3b138a7ddd3d8c96b07fa24 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ 670903cc54d226d120593e0186d685e0943392fab1e939b00ed82f0958086131 1500 oh-my-posh_33.4.2-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 23699c652748911e134b35a22b8d04b95092601246d514d8f0e41e75ab1b2b4b584f2398ec6973859db4d1c65844df2b2533efd0f9d2bcec19f8b56dd5f4c55c 913 oh-my-posh_33.4.2-1+jammy.dsc
+ d459e989d9ca157a1bd6c0049025acc1b9cc38fdc27f50a46ff40dd2ca7bb575c989dda99e7601849e4e39b4263efa8e8371a19e7c15f94f5522df602cddc201 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ 74af68bc84e707c9d308a678a47f93d2254e006e4f26951db83821fa4c8f76053a6a6ba4fc932070d0fed888cdfc0ad359a5c89a9c711d116c82b5061e91599b 1500 oh-my-posh_33.4.2-1+jammy.debian.tar.xz
+
+Package: ruff
+Format: 3.0 (quilt)
+Binary: ruff
+Architecture: any
+Version: 0.17.7-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/ruff
+Directory: pool/jammy/ruff
+Package-List:
+ ruff deb utils optional arch=any
+Files:
+ ce27a322c8fe616f2b7be5531360866e 848 ruff_0.17.7-1+jammy.dsc
+ 74fa954d56b00b6f010e78817c40e9b7 7401148 ruff_0.17.7.orig.tar.xz
+ ffc0ce6e7cc2389c3fb74168c4324f82 2636 ruff_0.17.7-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 81cb61ee9b632ddad0e9d81641634adb161e8154 848 ruff_0.17.7-1+jammy.dsc
+ 84d7d1d38b6dc5e6b22f3028be9ae9861390547b 7401148 ruff_0.17.7.orig.tar.xz
+ 89408a5b79c892c770c67e165021ef078e170deb 2636 ruff_0.17.7-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ e1552f6f18b6e5040a4f7f825a24d817c98ae80b7bf042da25ca63d32bc128b5 848 ruff_0.17.7-1+jammy.dsc
+ 4c69e172b92d66821b4eff5fdbb1e58d5117ff96e6d88474c087e3a71a72b03e 7401148 ruff_0.17.7.orig.tar.xz
+ b7b232255ec97d069d28d916f37276642d20c0bec8522ae5b40f19e0bac5bb1d 2636 ruff_0.17.7-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 40bd7ee5ec07bcee60531813d57417cc01c3a96f78f96f72dd42f617fdbeb028a75cbb23b612ce0538bc2a99d1b89d70f9864cbd647e29ffacf9d731feaee8d1 848 ruff_0.17.7-1+jammy.dsc
+ acbbae601b9ec6c683985e91ebb24e58606ce0d0f18a039d1757299ce7481fb35f0a4ed5bd4d206adbdceaf27a8b6620972a45c46ce78f42269e267520a34bf6 7401148 ruff_0.17.7.orig.tar.xz
+ 6dcf1f69ecba8fe2affe99a8e122868f3929497c68821230ca22aa2afa81714048202fcfd0467eb0775aa33e9023f45029be6e26a67b96789edda9dda548efc3 2636 ruff_0.17.7-1+jammy.debian.tar.xz
+
+Package: sd
+Format: 3.0 (quilt)
+Binary: sd
+Architecture: any
+Version: 1.1.0-1+bullseye
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/chmln/sd
+Directory: pool/jammy/sd
+Package-List:
+ sd deb utils optional arch=any
+Files:
+ dd61f435d597da6bbe369a3e21215de7 826 sd_1.1.0-1+bullseye.dsc
+ d58c50fbacda8f3d5187f38d1b466b0e 733380 sd_1.1.0.orig.tar.xz
+ 621b67877799f742669f153f6e9fd5e4 1516 sd_1.1.0-1+bullseye.debian.tar.xz
+Checksums-Sha1:
+ a44c8726b463e88def97dd9528b0ec336a4f906b 826 sd_1.1.0-1+bullseye.dsc
+ f50a278120e84e14908e257cfaf446a44e4f8631 733380 sd_1.1.0.orig.tar.xz
+ 44ecd64bd2eaf01b7500c3110d6199e43ddc3baf 1516 sd_1.1.0-1+bullseye.debian.tar.xz
+Checksums-Sha256:
+ f719fa2950cf411fbc8ce9e0029d9f22b134b0d40d6dc6943f0579e10a9bf2ce 826 sd_1.1.0-1+bullseye.dsc
+ 1a67c719d6f001a41a1eb315696f25eda2b02aa8830b794fdcc493cdcd3318ac 733380 sd_1.1.0.orig.tar.xz
+ adc09311cac5a6a16b4fceaf7707cbc1c1eb02ff6f796db5581dc6bc2fb5b73c 1516 sd_1.1.0-1+bullseye.debian.tar.xz
+Checksums-Sha512:
+ 6a659b567e1f8c998e9d80c02bc23e4c3e0828cf664546abb0b08e32ac22f639466ca7d051a139034d2498323a9b8805bf22a388f0d3481669414530e569f74e 826 sd_1.1.0-1+bullseye.dsc
+ 4b49a08fc20e472e38fe90f920c4afd971dcee19f97886e4fdbe323ea725c35b01ac805cf2134b81d950646f20b9ed16fe5b916a4f77330820d4ea42f812a867 733380 sd_1.1.0.orig.tar.xz
+ 617bd5600b122a22740b9ee040993a54d01a46f70e59a8256ad605936970ea55b3b0feef5f8f46b7bf9c85a76f5c894d1b9e710d8594ced33c86c28be56c77fd 1516 sd_1.1.0-1+bullseye.debian.tar.xz
+
+Package: starship
+Format: 3.0 (quilt)
+Binary: starship
+Architecture: any
+Version: 1.28.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/starship/starship
+Directory: pool/jammy/starship
+Package-List:
+ starship deb utils optional arch=any
+Files:
+ 100072f57420ff8e5fb6c7e36396f6db 887 starship_1.28.0-1+jammy.dsc
+ 0a0d6c9d199f38fc60dce2a3ce5bd3a5 3410412 starship_1.28.0.orig.tar.xz
+ 63d4586f18c250639a21d1032c56fcce 1364 starship_1.28.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 6562f31e7eb6797c948b1fe535fc0d3c183ff395 887 starship_1.28.0-1+jammy.dsc
+ a8e9a1c086ff130f18c228a28cee7960f79b3cfd 3410412 starship_1.28.0.orig.tar.xz
+ 2dc86faa87ebe49b32181df78361e7824f8e1b90 1364 starship_1.28.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 5a0b543e08b24d3d0d4f746319d831cd8eb6c25979904a2c77d804878effd177 887 starship_1.28.0-1+jammy.dsc
+ cadd88c3037dd941794c8df007aa35341d39963c27e756109d3764cf338a771e 3410412 starship_1.28.0.orig.tar.xz
+ 55fa83c96d1ea8a3cf2fb85b4853931cf85e2ee518d77d7e2a930b4995a7d208 1364 starship_1.28.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 92a83b896b3feeaf99a662355c10f94492d66c4b39d49e1887fab473d08c78be535f9af413ae15f0947e3610dab08ed1964b5a66f6011a700d702b422978d5ed 887 starship_1.28.0-1+jammy.dsc
+ fc70e57edc3b8f1ff9b406fc37d6efdb17cd9224b53088395ede78329b80edb8515c7cc9807bd6aa13cce46331f2df8266e5a7916df31aa128d6b4331424f777 3410412 starship_1.28.0.orig.tar.xz
+ 17fa64c0b9c42a35b2ae3676b6b1ced4a663d64c0c1ab6802cbe2b786801996547aa4fd5d75ccd12c7c1261222c53c5fdb0c1fa38891b6fb38fc26b93ca79c78 1364 starship_1.28.0-1+jammy.debian.tar.xz
+
+Package: uncloud
+Format: 3.0 (quilt)
+Binary: uncloud
+Architecture: any
+Version: 0.22.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/psviderski/uncloud
+Directory: pool/jammy/uncloud
+Package-List:
+ uncloud deb utils optional arch=any
+Files:
+ 529fb33ba0f03a150dd6288c7a6e7ebe 882 uncloud_0.22.0-1+jammy.dsc
+ 07df0236b6720a4c7a6a95d074423ba5 18648160 uncloud_0.22.0.orig.tar.xz
+ 95bfc1f117e58d71a271994e61479737 4636 uncloud_0.22.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ c9c2b3d301a460c965d3579bff66c77153a3dae6 882 uncloud_0.22.0-1+jammy.dsc
+ 56471ac48d4a06937346063db4d78ccad17388e3 18648160 uncloud_0.22.0.orig.tar.xz
+ d2e95008ce5d70cd1869ee7a798af5904795a0da 4636 uncloud_0.22.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ d5c8752ba183a49a81c2f8a0cadacbdfeb68ed9669adddd6f7b9c4974cbb7ae6 882 uncloud_0.22.0-1+jammy.dsc
+ a772e8fd7fa828c65d138ba25268b202a39fe1bdcc1ef79c14ecc983a0f6e329 18648160 uncloud_0.22.0.orig.tar.xz
+ 4a648df34cb12e79ab184cc6c4b88bae67ff137d684d82211f0300993f3c4341 4636 uncloud_0.22.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ b7ce7a0e98682a46fa6b605c75e1e11463276553252ab85ecf00ee55ce2ad735ee1500825808c747df52dd658a938460aeb7f51e81949a76af24253ca1f76f04 882 uncloud_0.22.0-1+jammy.dsc
+ 3bf51df98d782c799d772b29e15c021261d58ad1525f33667cb43a3a76e0bde661f484d5778b03d90cdcca5831b6c328c7b89b4c71055a292b37947ecf2171fe 18648160 uncloud_0.22.0.orig.tar.xz
+ 836ed66fcbc4a400d65faf91fb8a56dd8fdf7eb08e58a0cc7052e5242c497731cfee7bcfae468375cf501d63990c0ae5d61c9ba70325a4a61a6fcc73ea882acb 4636 uncloud_0.22.0-1+jammy.debian.tar.xz
+
+Package: uv
+Format: 3.0 (quilt)
+Binary: uv
+Architecture: any
+Version: 0.13.14-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/uv
+Directory: pool/jammy/uv
+Package-List:
+ uv deb utils optional arch=any
+Files:
+ 5dd9d28c706586cb90dbdfb886855975 838 uv_0.13.14-1+jammy.dsc
+ 4e4e23e47c739d9c51b3a23159ef9a11 12372172 uv_0.13.14.orig.tar.xz
+ 434d748dbbc2921ffc925cb04124797d 5104 uv_0.13.14-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 976c9a23755723b80fc11612959ccbdf3ffc5754 838 uv_0.13.14-1+jammy.dsc
+ fe2fcf1be44eafb66d8d8be1019daac021f17fe1 12372172 uv_0.13.14.orig.tar.xz
+ 6600bb59bd02bde117d42f084489b1833d7e91c8 5104 uv_0.13.14-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 63a9f9c5874025d3ce31671934a205fb06a9e072ae084aba1be4f3daf4d14f54 838 uv_0.13.14-1+jammy.dsc
+ 49db0ea46ecfe0199d962ec495462777607062c241254d81a87b775bf8a92406 12372172 uv_0.13.14.orig.tar.xz
+ 9b2e54c3c9fdb06aed334f355277bec5a09e3501bcb09186170e8c970b9ece3a 5104 uv_0.13.14-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 4ac08c7ea3ac032bae8877e353b8b048db10ddae36ec6d863e922f7875e1d6ac9cefdc27a2ffc9b882bcc7492c30d47d98ec5b0012285d32d5197fbfa082bd43 838 uv_0.13.14-1+jammy.dsc
+ 1688c150aeb056748c02c9b6c9fc619e414fda6b6feb3b70c6dc2d03743f14ffa2546e90d50d4e209c5dc7349e96951535d1c94f0373ad3c3a3b42c40bd00c0d 12372172 uv_0.13.14.orig.tar.xz
+ 38b9b6851936b00775f3b1af26e320c96274bb52ea7216b9cc6fb9e8d9ae6428c675569628a2322c294561c425edbd271579862610b26866f9e406f395751663 5104 uv_0.13.14-1+jammy.debian.tar.xz
+
+Package: vicinae
+Format: 3.0 (quilt)
+Binary: vicinae
+Architecture: any
+Version: 0.31.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/vicinaehq/vicinae
+Directory: pool/jammy/vicinae
+Package-List:
+ vicinae deb utils optional arch=any
+Files:
+ b3f6026dfba73c38e4edaa7269c087d0 884 vicinae_0.31.0-1+jammy.dsc
+ a28a4ea7d4e174f7286777886ade39b3 29580868 vicinae_0.31.0.orig.tar.xz
+ 57a555d034b03f79e5f5285d7bfd22ef 12232 vicinae_0.31.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ af21c7804abe0b298f9167cba6d27242beb6a88f 884 vicinae_0.31.0-1+jammy.dsc
+ 57e04f0bedb9525bd29c540608b67670c763a935 29580868 vicinae_0.31.0.orig.tar.xz
+ f1fe07c35a54a3db9da9ee7eca0d0045fc464fbb 12232 vicinae_0.31.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 4dce3ee3da4ab979df9a8bbc709a9055d2bb3551de42f3e221f3d16916d46438 884 vicinae_0.31.0-1+jammy.dsc
+ 314e6fda87174a0449dd5a21a983d5ef1e269f0953122fb31022d81e93e625be 29580868 vicinae_0.31.0.orig.tar.xz
+ 9748211aec3e090b1d68604c5e4b9d64facea4b00046a93838c8d1642f1dd257 12232 vicinae_0.31.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 540a57cda9c1914b6b4a14161d9e507f00ce27331540d74c7c007ff326c2a383f9ab0dcd19dd030b5c0445661f5c9125e4f191a93cc4456ee08d5103747b7dc3 884 vicinae_0.31.0-1+jammy.dsc
+ f35d2414b8aea617427f7877f1675399ecc278b74294e012f84c3dc08f55b73ec9d0727d7df85ba241eb5ac57c6d4df8e9bf1e727c9c99d5a9bf6f0501c68dc1 29580868 vicinae_0.31.0.orig.tar.xz
+ f5175b8de2ee645467d4446aa11d8eefe63c8813878c9c5935d6ac98de18b90643c780976ce649163e1648cd05677e999aa2006d6831ae400f4a5cb73c91508e 12232 vicinae_0.31.0-1+jammy.debian.tar.xz
+
+Package: vite-plus
+Format: 3.0 (quilt)
+Binary: vite-plus
+Architecture: any
+Version: 1.10.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/voidzero-dev/vite-plus
+Directory: pool/jammy/vite-plus
+Package-List:
+ vite-plus deb utils optional arch=any
+Files:
+ 58bf7bca7a3b8d30654b9831ca5772b9 901 vite-plus_1.10.0-1+jammy.dsc
+ 8ae662478fddea9da5b4f246a8f0bd19 3425152 vite-plus_1.10.0.orig.tar.xz
+ 11eb882120d5e815d0a9d14063a94989 1524 vite-plus_1.10.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 6f5df18aa9b8908cdbee2a46de6a5df8c808a389 901 vite-plus_1.10.0-1+jammy.dsc
+ 9653970063e00c078c2b48a8db7e55629494e5dd 3425152 vite-plus_1.10.0.orig.tar.xz
+ e69667677aa0a1214e4f25bd25ff00e85574dc0d 1524 vite-plus_1.10.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ c25b87cfbc7da0562017a296e6e15e0a163646dcaeb283690a7097cf7d33a422 901 vite-plus_1.10.0-1+jammy.dsc
+ 4fbe4e3c3aa6b3572243717c6a492225231cdc4917668ee55fd25659ee38d1c0 3425152 vite-plus_1.10.0.orig.tar.xz
+ ade5c81ecdc074cbd38bbe9d42b28fcd23a2971ab133c36c8b5cc7e25bba4620 1524 vite-plus_1.10.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ b03e5449fed862301d8358493c65c3a652baf1980654441b52394b5ffaeb49e57f819450294c7adfedd516c5c17b464c7d061158efc2e6fe091eefdf505f4915 901 vite-plus_1.10.0-1+jammy.dsc
+ 837a025b7968cbaf305bbd5d76530a1c3a2054f1c48e4379a1835ad11ed8cc0203d0f3c1eb275985578e49b43a529d771a5dc0acde15a5b03d8b73f4a61f18dd 3425152 vite-plus_1.10.0.orig.tar.xz
+ e32d84fb4b6bfa489bb350dd2befa72812b4263913a0b0df197d2c7e1a63472199b1b6f60309e70930edf7a4c6a4504034b8ca0164137c691b48cd4afc74778e 1524 vite-plus_1.10.0-1+jammy.debian.tar.xz
+
+Package: watchexec
+Format: 3.0 (quilt)
+Binary: watchexec
+Architecture: any
+Version: 2.8.0-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/watchexec/watchexec
+Directory: pool/jammy/watchexec
+Package-List:
+ watchexec deb utils optional arch=any
+Files:
+ 472bbc5b62071d908635285aa648e2e4 891 watchexec_2.8.0-1+jammy.dsc
+ 713a891ff2a50aa05908cba96e41650f 2913648 watchexec_2.8.0.orig.tar.xz
+ 48cd7bbfb8072d9a98c70671e4b87d3e 4632 watchexec_2.8.0-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 82c78caeb801b33bf7b9c3f7749d1a6f394c7112 891 watchexec_2.8.0-1+jammy.dsc
+ 15891d021e7c203322ad5cc4896e92b6a18741a7 2913648 watchexec_2.8.0.orig.tar.xz
+ fbfeef8908634070bbbebe118a21118c2adec049 4632 watchexec_2.8.0-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ f6526409726018675af42208dd422ccf9696d62292540731695109207c7f7ddb 891 watchexec_2.8.0-1+jammy.dsc
+ 89e815c453f955ffd63b2acc1f908461ac4f9e151774382a6474e89d595ca3e8 2913648 watchexec_2.8.0.orig.tar.xz
+ bad38ab9fecec9e3e39be53e994abea72b5848b5783b3f6898ac0e5ddeb1f402 4632 watchexec_2.8.0-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 0c8281b59221d5c2b85ed34172da3645666ad93b99a1ac6791499498f806c7913fff7bdc10baebc5923a8ce9f847082499ccb44034afa59cc9fe6115a843d7c6 891 watchexec_2.8.0-1+jammy.dsc
+ 3682504b694e6643705a726d0b15024367c0a6674e836bcd8ee4329b3d92b31bde0235c3e1896672564ed4b1094ed801c33b3e73510721f4803a06f87175f3b5 2913648 watchexec_2.8.0.orig.tar.xz
+ 5f71ddca36d628fb5313bad8df9d17d1e4b467acb077bd3c251f3b81dd0c1b4dcc59053e67352bf4212ad55c44a37f010c9a48f44cecd3526af280c9aad46c2c 4632 watchexec_2.8.0-1+jammy.debian.tar.xz
+
+Package: workmux
+Format: 3.0 (quilt)
+Binary: workmux
+Architecture: any
+Version: 0.1.286-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/raine/workmux
+Directory: pool/jammy/workmux
+Package-List:
+ workmux deb utils optional arch=any
+Files:
+ 20286b3118bd8e8c8fb21fc60d121579 881 workmux_0.1.286-1+jammy.dsc
+ 23a65de82925dc11eec348b808153b32 5708056 workmux_0.1.286.orig.tar.xz
+ f72347e482348d039cc2d9150da06b8e 1512 workmux_0.1.286-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 45de4c0ea6b298a16bdf7de972f1f95086b668ee 881 workmux_0.1.286-1+jammy.dsc
+ b0839c7f5531a3ab12a484001e53379922a7ae79 5708056 workmux_0.1.286.orig.tar.xz
+ 45cac5ed746a9de676c09242cb73e0a085b952a4 1512 workmux_0.1.286-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 74342de928da2e1174e4b51d41c34011c5c6a25702b72e87e75c88add094a1ed 881 workmux_0.1.286-1+jammy.dsc
+ cfc886f4aa133d4d649c99ff96f2cecae6d8c722ff61cd9471e4e4964746d73b 5708056 workmux_0.1.286.orig.tar.xz
+ 61069d6e1f14321a941a4349d6fb811da069043886bd7251c92397cdcb4cc85b 1512 workmux_0.1.286-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 324a7cb20c585a64471edac8110aa20a67c085c51d5299cc3112c7cc0ed1c9f9a1c3394a9de89065a7becad3ac3de1c7c67983ecc811b5c81f728725cc580550 881 workmux_0.1.286-1+jammy.dsc
+ 076ed11b3f31294e6a323120aee957e066c80f47fbba7ede90c9174d239966ca2e9d19eed394ec626eef1a1c3bc0ebfb97e0274156c74d64da221ce28a57dc25 5708056 workmux_0.1.286.orig.tar.xz
+ 29691997144ae155e2db209653976ae5d75e2b9bb82c7cfe445e7352a31d24f8023d19d2c0dee990f29db426673b9c946dc343c03c0aaca0a8fd98a2864dabe9 1512 workmux_0.1.286-1+jammy.debian.tar.xz
+
+Package: xh
+Format: 3.0 (quilt)
+Binary: xh
+Architecture: any
+Version: 0.26.3-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ducaale/xh
+Directory: pool/jammy/xh
+Package-List:
+ xh deb utils optional arch=any
+Files:
+ 0ab9e12aa139236fc668854f93ca5ee8 826 xh_0.26.3-1+jammy.dsc
+ f4f24a54b5d4499af87967127e81f211 3340280 xh_0.26.3.orig.tar.xz
+ 48174f6a301dbfd3e9900ad07ef76cdb 1512 xh_0.26.3-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 6f6d1f5332b4d05b140adb99960beed61ef0ad8e 826 xh_0.26.3-1+jammy.dsc
+ e546c305db6a4898e82ad2c2473f86cd92f2f18c 3340280 xh_0.26.3.orig.tar.xz
+ e972c24b8d17b16796627de2c72ebf40adc16897 1512 xh_0.26.3-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ 4f49699017759db5346fbf49922430f3e95df771ab52d949611d9a7bd0975156 826 xh_0.26.3-1+jammy.dsc
+ ebd8a7af00b9e7f2318620bb9ecbd080f40c5b58498139b46845759e8ff44433 3340280 xh_0.26.3.orig.tar.xz
+ 1dfa5e056f02b8d4bc13bb388954ecd5a1e5c3d4413cd23926471ce1224c2ab8 1512 xh_0.26.3-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ c9e0f4c27ab21101b3858fea0fd6466cb045cf4a1c499969b557f89c8ec98ffe893c0bbec05601a6234c2ca6118d265988a5a77b96b81801fb7e17215a99eaf5 826 xh_0.26.3-1+jammy.dsc
+ 52c263ca319806287f052c4bc4995a5e8edec113cda3602a94cf066ef92d3817638db95b54f9393aa91e3abd4686a6b232e090044b89699b950b9e12cbe67449 3340280 xh_0.26.3.orig.tar.xz
+ fec791b64cfc2279f85af435941b2e4cb0aafed2594dada7c60da4432b8babc8f109bd6a27511e86b58a6cb34aceb3871c5452314bcab1ea0e48ac0b7ee5e20c 1512 xh_0.26.3-1+jammy.debian.tar.xz
+
+Package: yq-go
+Format: 3.0 (quilt)
+Binary: yq-go
+Architecture: any
+Version: 4.54.3-1+jammy
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/mikefarah/yq
+Directory: pool/jammy/yq
+Package-List:
+ yq-go deb utils optional arch=any
+Files:
+ e1908568e199e5ceb4d7d62563bff3b0 855 yq-go_4.54.3-1+jammy.dsc
+ 57e3486aea0e9fc9672e5b39ff586295 4796860 yq-go_4.54.3.orig.tar.xz
+ 306c77b2ad317ff3ebf751890528e2fd 1532 yq-go_4.54.3-1+jammy.debian.tar.xz
+Checksums-Sha1:
+ 7e0149d6de85504eb2375174f7d64cecd9497bdf 855 yq-go_4.54.3-1+jammy.dsc
+ 7c90ad792c097fcb24ab72579d05a479ddeaeea0 4796860 yq-go_4.54.3.orig.tar.xz
+ 4d6cc9b435249e041a00fbf83c4ce9067b8cb69e 1532 yq-go_4.54.3-1+jammy.debian.tar.xz
+Checksums-Sha256:
+ d1db3ab8ec56663175bc8083036fbcd4992ccf34776a3a88bc4b38c396067d93 855 yq-go_4.54.3-1+jammy.dsc
+ 3270742d4bca2a28bef89d96ab5120a8620d4043a4b5fe1b69bec5e3ec98f1d7 4796860 yq-go_4.54.3.orig.tar.xz
+ aded93e7dd68956d3e35959ed86f021771044ed773ecf49ed699224193016ec1 1532 yq-go_4.54.3-1+jammy.debian.tar.xz
+Checksums-Sha512:
+ 976676974ae1dc240b9ebf18d8e71313210ca4ff3923907e2dd8945a3571d510d6648f52320b51161da0ef5ad6bdd8b96864a21f02604cd0301abc8a5e679b56 855 yq-go_4.54.3-1+jammy.dsc
+ 68b555d2a66d0953d15b07c196fa4cd3c75c132e4690b4cc6d497ec66c3f7d907c03b6aa45078d478d772ee7835b0a2cabfb45b043190aed1b7a797355e6abef 4796860 yq-go_4.54.3.orig.tar.xz
+ 539720c9dd9577660e6fc849d2e9603aa5c81067423705c4f2c2314a35cd2f124db8c98a9191db1432045361ee342a105764406bd981c46398ddcd2c51744772 1532 yq-go_4.54.3-1+jammy.debian.tar.xz
+
+Package: zellij
+Format: 3.0 (quilt)
+Binary: zellij
+Architecture: any
+Version: 0.45.1-1+bullseye
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/zellij-org/zellij
+Directory: pool/jammy/zellij
+Package-List:
+ zellij deb utils optional arch=any
+Files:
+ 9605012e0b70327ddcda9f99a7d702cf 881 zellij_0.45.1-1+bullseye.dsc
+ aa657ed4532371922e77c125d549775c 8054396 zellij_0.45.1.orig.tar.xz
+ 5a33668d1373c56466e155a09d10908f 1540 zellij_0.45.1-1+bullseye.debian.tar.xz
+Checksums-Sha1:
+ 9766c71dc759d9a9166b99c9884096e1e1fb942e 881 zellij_0.45.1-1+bullseye.dsc
+ 87ade7297dba2e9c4992532717f9b9b3ed77d10a 8054396 zellij_0.45.1.orig.tar.xz
+ e8f76ce21f25c0edfd8186487fc7be433daf65f9 1540 zellij_0.45.1-1+bullseye.debian.tar.xz
+Checksums-Sha256:
+ b87e38d17b53f60ed651277c774367e6df97bdb2282816aef8d7b8625df75e7c 881 zellij_0.45.1-1+bullseye.dsc
+ e1e0ec5831257c49ba9133bb111f8053aac1b58d76d3aa6f5ae01b3219af3140 8054396 zellij_0.45.1.orig.tar.xz
+ 644b1fa27d06c5deee2f66fb25d01ac0e107906fc224b608a5b71677555426e4 1540 zellij_0.45.1-1+bullseye.debian.tar.xz
+Checksums-Sha512:
+ 20d132e36f25b06f8b8e2bfdf2cb3912f5a7e8785b303ac5c2f255b24cb13b028afaad282f20daf09a37e47d88044b3cbd9e1acc8cbd95ce125e5fcb6a5b1315 881 zellij_0.45.1-1+bullseye.dsc
+ 81a20bb2aeccb82fff52dd3b5fe38680011c9298a1e54ad7db5619fa53358c615aea8712eb10db7062d8db8c7e7d9a5317db7a9bbe56428e4fbd73de23709f4b 8054396 zellij_0.45.1.orig.tar.xz
+ bcdbc745a1074d13364e20e014b23859cd6c5a71506b3088e6b8b4b58ad9fece30ec1826a97fad7e8ad555ad9a02814d508c5a818e14590b287358649072aa81 1540 zellij_0.45.1-1+bullseye.debian.tar.xz
+
