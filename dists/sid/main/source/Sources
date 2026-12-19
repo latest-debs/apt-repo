@@ -1,0 +1,1595 @@
+Package: act
+Format: 3.0 (quilt)
+Binary: act
+Architecture: any
+Version: 0.2.99-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/nektos/act
+Directory: pool/sid/act
+Package-List:
+ act deb utils optional arch=any
+Files:
+ be2340c7fef6ae855e50b8e392d7abe1 827 act_0.2.99-1+sid.dsc
+ c8ad0d01753003db0bcc6fe3db982126 6255536 act_0.2.99.orig.tar.xz
+ f482c85a0732a6c54b5df5c3c5da80ce 1532 act_0.2.99-1+sid.debian.tar.xz
+Checksums-Sha1:
+ fd925f10f4f7068fd434d9f5fef06666142886e0 827 act_0.2.99-1+sid.dsc
+ 338f1d2bd7912c1407646069332c0284cd7ae1d2 6255536 act_0.2.99.orig.tar.xz
+ c5c9885f9d9404addbf5f730e75006ece60bc4c7 1532 act_0.2.99-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 2bb7182e98b6929a1286237259442d30f51b1af3b2fdd3ddd07c3be2be12eb85 827 act_0.2.99-1+sid.dsc
+ 3a1224b64cf66a0f8d4137a1d395cb24708c31b59d4484b0ecf1a327d5b5f85b 6255536 act_0.2.99.orig.tar.xz
+ e7e51e15e368a537229b8e4ed344ad76a75d4135e782dbed50151617729170c0 1532 act_0.2.99-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 6c6e0f7e5dc51d4d8605519e598d6da29c71e509459647e34c65089b9ed8e37ec35f164a78e4576c6cbb118d2fc333af7a1a50bdc700411a2efdfb60140a761f 827 act_0.2.99-1+sid.dsc
+ e7f60694acc1359fd5fe86ab578bcf24a07e2e114bf1910d8adbddb46b8b492bac8ca4f94b69bd12a586c50485cff3917e0364d05e877dcafbc94e15509bb6e5 6255536 act_0.2.99.orig.tar.xz
+ abf32b5726eeec8910d62266e657d5911fc6530899bd439e7ec29cf2a18835f64c8c85382bd0cdf0fe40651925e37b7d890fcfda052ba70bced5bcb0bed7fc80 1532 act_0.2.99-1+sid.debian.tar.xz
+
+Package: atuin
+Format: 3.0 (quilt)
+Binary: atuin
+Architecture: any
+Version: 18.29.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/atuinsh/atuin
+Directory: pool/sid/atuin
+Package-List:
+ atuin deb utils optional arch=any
+Files:
+ d1f47204ca2014524a3d9d1700089837 858 atuin_18.29.0-1+sid.dsc
+ 3e62e84fb14882074bcf66bf450ae331 21188508 atuin_18.29.0.orig.tar.xz
+ 3656cba649824e37d808a970b6b525d2 1492 atuin_18.29.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ e919fa3d3dbaf1306f66d87d4268b1c6787c275c 858 atuin_18.29.0-1+sid.dsc
+ 9e5616f0dcc7b8a4493b45308a2ec162424dc8ac 21188508 atuin_18.29.0.orig.tar.xz
+ 485852874713252b1d41b51384dce7430b196de4 1492 atuin_18.29.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 23e68abd7da36220c5dca84e3f4cdcf7ce18c7770b772c0085288662299af748 858 atuin_18.29.0-1+sid.dsc
+ 34304cacc336846666bc3de71c77ee48677591c2f3d3db2537fa1bd4307f4b3a 21188508 atuin_18.29.0.orig.tar.xz
+ bffaa8ae14527eda046b18975a905bc606280ef772639770335802f2775f5bd2 1492 atuin_18.29.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ b3e9e0865fa6a94663d0dd03a2c055ce346a6a0da9fc1c6e95956282357f132e2418ca2b9880272dc429693bebf894484d5540d2f4ad480cc024695cdfa1eb43 858 atuin_18.29.0-1+sid.dsc
+ d1e375b52fdc2cce14f0c61ced8bf0cf5b1ac4bb734dbbecdc90b60ba3b2751241cab2bedd8e2454c4494602e8db909d0df83b3811fff4e2b5b2231b72ee774c 21188508 atuin_18.29.0.orig.tar.xz
+ 598a4314c4cf6154c7b6542df03940c2cb6f8079acaed0dd7926ea301184c2253c98a2b2be5e7ba5e88dddc6be7695de546cbb1e4fd76f4b65519d954797bffc 1492 atuin_18.29.0-1+sid.debian.tar.xz
+
+Package: bottom
+Format: 3.0 (quilt)
+Binary: bottom
+Architecture: any
+Version: 0.15.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ClementTsang/bottom
+Directory: pool/sid/bottom
+Package-List:
+ bottom deb utils optional arch=any
+Files:
+ b67d5829cc361b77d96d120372fa224d 863 bottom_0.15.0-1+sid.dsc
+ 20479fefc3d443dde2d3f8a65ecfde66 1508912 bottom_0.15.0.orig.tar.xz
+ 921157496e85234608de719a4d70614b 1532 bottom_0.15.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 5fc3052c73db1d6bdaa947bf8559c895dfcd15ae 863 bottom_0.15.0-1+sid.dsc
+ a4430f1490fd9d620bf1aa7a00978e1f5273b34b 1508912 bottom_0.15.0.orig.tar.xz
+ 85fdd98b62a9ffb5cac08732cb4df5d894bf45a8 1532 bottom_0.15.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 263813bb59bd27e24ab45a22e9926c574403ccaf88540cc97fec67d198cfcaa2 863 bottom_0.15.0-1+sid.dsc
+ 4335137ea6daebd341ece130c5d1def5fb1b7ccb763be230300e2d2989267f27 1508912 bottom_0.15.0.orig.tar.xz
+ 1468ab0150ce8f51cb6b9dde77f9a7fdd2bf9484c7647f78bb5ee04f72080c6a 1532 bottom_0.15.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ e8603240349e5f7959892beb64a98c1fbcab472ec26eb2075fcf0e1360e02ef33c83b7e1a1d365aaea4642e2a66dc499fe86a310b46a7960d9b3cd7e63fcd36c 863 bottom_0.15.0-1+sid.dsc
+ 041156a0dd148ec64d29d89c10f02c4b4c68b36ad765809844b5846d079b59af86b4b6c3bb0ba281787e0227f75181358737d46c0dfe7a26c47bd67f3714dcb3 1508912 bottom_0.15.0.orig.tar.xz
+ 87fcf7d512d72a3c6285f1afa82ff280ea3335223b267d51330011d51ffa309ce455a0179af61bc3255cc33b72dccb8d8293dc52a381312c9205634dc15ce9f8 1532 bottom_0.15.0-1+sid.debian.tar.xz
+
+Package: buf
+Format: 3.0 (quilt)
+Binary: buf
+Architecture: any
+Version: 1.76.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bufbuild/buf
+Directory: pool/sid/buf
+Package-List:
+ buf deb utils optional arch=any
+Files:
+ 5de9e9916032e65c9689a085fa8c2c66 832 buf_1.76.0-1+sid.dsc
+ 4512589a968679e0d382ebd24492cd54 25222608 buf_1.76.0.orig.tar.xz
+ 8646a74676cebc835f49faac2dd16085 4636 buf_1.76.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 4f38138ec9b5db0fc80684a88d96d7d01adcd86c 832 buf_1.76.0-1+sid.dsc
+ f5d551d60291714be0140180f47c197fa8699c51 25222608 buf_1.76.0.orig.tar.xz
+ 1d036bddfa3a541904855ff645ee897d5238128c 4636 buf_1.76.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ e4ec1447813bd9cf33ab2ae3b5115946075c2b0be6bae0998dfc008ef57e9f2d 832 buf_1.76.0-1+sid.dsc
+ b03de2bd171ea79e03b404ba46f903f0e9b1f9ffd47ed2f165cc407f03599dbb 25222608 buf_1.76.0.orig.tar.xz
+ c7bd360ecb7aa35cd531e518faa52c910dcc3ac62f185d00eb06e86fbf5624d0 4636 buf_1.76.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 444cb09409686ac97b1df202aaeb6aa4eff579062b4ed3b6654fcf6242af67edae01a37d2f6907eb8cf429f92a94bde95f03a9d2f8286b915a8af23acb8cc308 832 buf_1.76.0-1+sid.dsc
+ 8a7a7a7c625a2b5b4c848bdcafc60f7c7dd2a6a1e534309f1aea50951333197b60b801b839a348db5f77042ed62e2d1198e736a8b4cb0d23d38bafc30e96c983 25222608 buf_1.76.0.orig.tar.xz
+ fac2ec3b18ab9ccdd9d2a8e67d1c29e28de17964ee42c4aa0cb7d1ab87209b5a77d1f38f626b898e76062705844e554e60211f2f0fd59993e688da628e5d9d06 4636 buf_1.76.0-1+sid.debian.tar.xz
+
+Package: bun
+Format: 3.0 (quilt)
+Binary: bun
+Architecture: any
+Version: 1.5.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/oven-sh/bun
+Directory: pool/sid/bun
+Package-List:
+ bun deb utils optional arch=any
+Files:
+ 90f0910eecee66536d9ea7cd3bbf8f52 824 bun_1.5.0-1+sid.dsc
+ ccb2c12d137d0d1d1f139acd7217908f 60350036 bun_1.5.0.orig.tar.xz
+ 5ed1e642ae8a3a43cbe1aacfc7b3ddcf 5628 bun_1.5.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ d895a9058a15e4135ad69184357ada80bfd67427 824 bun_1.5.0-1+sid.dsc
+ 977ed58cd744b6ab8156910daa131439696f4f20 60350036 bun_1.5.0.orig.tar.xz
+ 29b93a38b0f3ee1e82db16124783131207f1a180 5628 bun_1.5.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ cfe02746fd63139fcedd1408941c51ea387b06c004e493c5e052d47cd37bfd75 824 bun_1.5.0-1+sid.dsc
+ e635aedc46a2dded3b3a1c79ccb0ec35681d4768791fc34be2660ab0a419ab15 60350036 bun_1.5.0.orig.tar.xz
+ aa274b046355a6b52fae334a4e4d460e80552d5f5449b12925eede2a7d67b0e7 5628 bun_1.5.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 461513e0d0d45f09dec9085b6fda9e5cbf2492908a11c3507df159b152a7feca1c7fad7897e8975b51a337b518027a7f9448bedc0213f151f99bf0de45e5d733 824 bun_1.5.0-1+sid.dsc
+ 697ca64ef6a78c76302914f499fe73e5911c298c2703a7bfdad5e33c22691517fac51b312ba987f106fa43b0b849f1276252dad2a6f5a90ecce423dd68330c7b 60350036 bun_1.5.0.orig.tar.xz
+ f31295ce1c3c9792f2e07e4ba0accd3fb307188cc23cc3a5171b7a169168e69e1bbfca8d9625f14ba4232e1858cc8cc00bf2d4f3a0336d6e8f2488f446c1f1ea 5628 bun_1.5.0-1+sid.debian.tar.xz
+
+Package: dasel
+Format: 3.0 (quilt)
+Binary: dasel
+Architecture: any
+Version: 3.11.2-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/TomWright/dasel
+Directory: pool/sid/dasel
+Package-List:
+ dasel deb utils optional arch=any
+Files:
+ 0d8116eb3a36907a629e4af9407741aa 850 dasel_3.11.2-1+sid.dsc
+ e716947f9a5c9752338a421531c165b8 3049000 dasel_3.11.2.orig.tar.xz
+ f18615a32f1f7d68642b5d585e6d3aad 1504 dasel_3.11.2-1+sid.debian.tar.xz
+Checksums-Sha1:
+ a66fe442624fe1008e2b15fccf0081dd63fb3fad 850 dasel_3.11.2-1+sid.dsc
+ bdb76e5e6532100910c27df2afaee39072cc70a1 3049000 dasel_3.11.2.orig.tar.xz
+ 6fbc9324eb27bae7dc4a232d3b6f326f1db906e8 1504 dasel_3.11.2-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 4845382793a0dd3dd7f44ff48595410d9b7394f5d0e29bcbbf499c0eed48b149 850 dasel_3.11.2-1+sid.dsc
+ 2037ca5d1cfe67165b4c54a8530b15557760fea7af735baff7aad9172da7d9b1 3049000 dasel_3.11.2.orig.tar.xz
+ 9a8411359922979e514a04affb6af1e8883702c2ca3080e2b3100c8dd5c10bf8 1504 dasel_3.11.2-1+sid.debian.tar.xz
+Checksums-Sha512:
+ e486486ec04e3e901ea6a0f8c1add193f156f9257b3c97028b12491a45671c4dec6aec1c76dee841fb36cd295aed39383d812666ac9b4696c88108fe814632f8 850 dasel_3.11.2-1+sid.dsc
+ 54fc23130b5d54a33ac09cabcc479658b8382fcfef8f4fb489b85549555f0fd2c81261a195cc187699445e0ff24fc63d8db727dcffca9b8be0736e588fa68b60 3049000 dasel_3.11.2.orig.tar.xz
+ 4d206b0ac400cdee1d70111a182dfd72dfbee173fb50e1d3c42e81afef457968b5bbcbf2ab7ab47add81d5dbb48e718397bcc2fc278e51f5eccb8d9121180ed5 1504 dasel_3.11.2-1+sid.debian.tar.xz
+
+Package: deno
+Format: 3.0 (quilt)
+Binary: deno
+Architecture: any
+Version: 2.9.9-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/denoland/deno
+Directory: pool/sid/deno
+Package-List:
+ deno deb utils optional arch=any
+Files:
+ 5f1b5ed141b86f88aac1c5ca22c07d09 835 deno_2.9.9-1+sid.dsc
+ d98805fb7c63e262c80eac149c58c9c4 31498992 deno_2.9.9.orig.tar.xz
+ c103fc1320748defa57895985d59c9c9 1504 deno_2.9.9-1+sid.debian.tar.xz
+Checksums-Sha1:
+ b6933e34300c6e1e8f5d1d1a9cccf77b822903c3 835 deno_2.9.9-1+sid.dsc
+ 5eb4f9e8afc8c2034eb51337b3813117e0afe359 31498992 deno_2.9.9.orig.tar.xz
+ 3e417c6ed99277f592a01f9627ca01d716e821a9 1504 deno_2.9.9-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 18e6ba271acfb5335ea27ff7083d49c996f5ae2af51540e51e29ef830c89aa18 835 deno_2.9.9-1+sid.dsc
+ 109b9245370ccecb4ca785daa322bac2f11deb1576ea29a585e7b6168a32782a 31498992 deno_2.9.9.orig.tar.xz
+ 760c24a7006207fa76ed58cba3c08ea0f070e39909a19fa037923436776a1ec2 1504 deno_2.9.9-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 13283e46fab8ba691ea6aee56132d591d7a57b6aafd07d54ce62efed43718a69909ca6ac56f11c0fcfb433606e203c23d32218469155d202f5484178adf2f4ee 835 deno_2.9.9-1+sid.dsc
+ 027c51d3f582e65ef0c5134becc574c6a2ae165c31109965787c2e07c563a103b39e8e449a628081fe1b46be6ead27e333129fa701eea57c278a8df27f681cbf 31498992 deno_2.9.9.orig.tar.xz
+ f084d9212399c1b5705657f8da70fce0002061ff027409f7669552508a75d3cac187875a22a1b42aa3cc482228fef0191ba4449593f5e4e9c8f7de0b05eaf011 1504 deno_2.9.9-1+sid.debian.tar.xz
+
+Package: difftastic
+Format: 3.0 (quilt)
+Binary: difftastic
+Architecture: any
+Version: 0.72.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/Wilfred/difftastic
+Directory: pool/sid/difftastic
+Package-List:
+ difftastic deb utils optional arch=any
+Files:
+ 6d198147a9bbc2bef22828e7af9857f3 898 difftastic_0.72.0-1+sid.dsc
+ 97601abbe85c7f393193d7702391fe2c 6054392 difftastic_0.72.0.orig.tar.xz
+ 4036e10e70f361fcf98707876dbcba2b 1556 difftastic_0.72.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ dae66fe79a03f95a5fc7a9851a66fa4f8111658d 898 difftastic_0.72.0-1+sid.dsc
+ 3f62ad38a25647e08e46588deb4e07b7f42aeae2 6054392 difftastic_0.72.0.orig.tar.xz
+ 69666d4cef71977694cc1cb6189f64fce24f35e3 1556 difftastic_0.72.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 10c15958ef4b4cfb0a75cb006d806162db21e7371a2268fca91c02df1d254c8f 898 difftastic_0.72.0-1+sid.dsc
+ 6694b8aae25969ea808a036ac01074721240067edabf80d0f4205e88af429848 6054392 difftastic_0.72.0.orig.tar.xz
+ d86e0c0fc04f03b430334d442d634070233ce812628dc06ba63274e1a4a49c75 1556 difftastic_0.72.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 3642a0e24596880cd271c81417a5fb04114a3edbebc06cb3e0eff97d59c57b6caadf0d5b01b32c87f7450e3521bc06055629a5165fa6feee18a3dd0f6d004de6 898 difftastic_0.72.0-1+sid.dsc
+ ed63c219d238ac617a6843a21d3dd8d3fb38cd66bdc2d79f443ea716f1cb24da047f4bbdd3d033290fa668677b3f9ae20267f8a7892af12c7d328851db187b96 6054392 difftastic_0.72.0.orig.tar.xz
+ 4e590a2d30e87549e89abb760c773eddc6a587ef95edeed05b8004d09394fc4e6d380aa7009f95ffb0aa4b14dc5963c1fbb1a5dc659d1e64b23b136c575cf15b 1556 difftastic_0.72.0-1+sid.debian.tar.xz
+
+Package: dive
+Format: 3.0 (quilt)
+Binary: dive
+Architecture: any
+Version: 0.13.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/wagoodman/dive
+Directory: pool/sid/dive
+Package-List:
+ dive deb utils optional arch=any
+Files:
+ 04878167af92863505625ba4e9ee7a9b 840 dive_0.13.1-1+sid.dsc
+ 2ede6672c8387396f396162582071441 3073748 dive_0.13.1.orig.tar.xz
+ f5d81b6ac2b0a604113fc0d5dda62b68 1528 dive_0.13.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 6b7533e7abde67ca2098f51520ac35cdf81ab9d0 840 dive_0.13.1-1+sid.dsc
+ e1ac8b3ce3eaa306a90f62b14730f6a21d2a2d94 3073748 dive_0.13.1.orig.tar.xz
+ 45ae1faefad6fba1cd0794b88bded96365a4d28e 1528 dive_0.13.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ f8211662d661aa50f7afda271d692d41c1a02aa0b42c333e3faa5048d6918658 840 dive_0.13.1-1+sid.dsc
+ ac8075d4513288b156b857c05ae75bc75e2d9dc82a2a8827b32a01b8e9135ac9 3073748 dive_0.13.1.orig.tar.xz
+ 1f73f824636409856290f7145a29429069dc381a8ef62703c27b5d1381972beb 1528 dive_0.13.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 0e5642cc50b2086831d647547996ac5a434ba3d72b6ebf9411f080412029725f130ae6971000c0bb7c3f49f5ed0a8cb0eaaed843602a87441080e9c45f2ad9c8 840 dive_0.13.1-1+sid.dsc
+ 253e386c8f590b4c9839dd03cb71e9d12550d00dfa2d8cea408b5dafbd0e86e839b622549fafa1423f43b3e867fdcf2d218748aa8539f4128e14490147af1c72 3073748 dive_0.13.1.orig.tar.xz
+ aac9cb34ce3570278aab699f706766e87ce1c06aa8760833ba181648ad8ad344b1b45b3be50e062615548413cc5ccea9ef7afe0a12c6702e8686efbefd611690 1528 dive_0.13.1-1+sid.debian.tar.xz
+
+Package: du-dust
+Format: 3.0 (quilt)
+Binary: du-dust
+Architecture: any
+Version: 1.2.8-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bootandy/dust
+Directory: pool/sid/du-dust
+Package-List:
+ du-dust deb utils optional arch=any
+Files:
+ 7d46f6f6e1def0cb901cbab6071546fb 856 du-dust_1.2.8-1+sid.dsc
+ cde77bb23442e7e365f2945674b810ba 897940 du-dust_1.2.8.orig.tar.xz
+ 27be64c5d883a5e78420f56b86ee53b2 4632 du-dust_1.2.8-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 7410dd462a07b99c14b40a9ee945f77fa9392711 856 du-dust_1.2.8-1+sid.dsc
+ b63eea1afb39e6471567dea44a68cd5409301cb0 897940 du-dust_1.2.8.orig.tar.xz
+ faefa45be46ddfd6d7cc37f38ed9b97c31e6b5a1 4632 du-dust_1.2.8-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 6f6c9a379997f00d6fb78b4c039ee058a83556dbd31b966e49d03ebd14d4234f 856 du-dust_1.2.8-1+sid.dsc
+ 68e69e1e68e0f242c90dc5eca5b62befa5e6c1a7eb1f8876c56364abeb8f6ef0 897940 du-dust_1.2.8.orig.tar.xz
+ 4650a135b5f85c1cecd1d159dc9ce465dea40bdc9549a2dead2819bd01aa41fb 4632 du-dust_1.2.8-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 20889ff1025e49aa3fce91c9e18b8de5cf798dd6cf43bafb2dc83c66b773f892c4ab1f8779c22178211fceb4d8ec20823c5b131e1df1cfc7aa8cac3ad80772aa 856 du-dust_1.2.8-1+sid.dsc
+ e71b07350ae58cace1eb6d68b32f8c2f9e3e5afd7ed73b73b22b1f41b23c977ba705f96968a493c34c6a24d14d5ee513354dc45601d0d39ffdf5fbef202c093b 897940 du-dust_1.2.8.orig.tar.xz
+ 728c1b02498d57bcbc11fdf6b595167da700894ba12bbc399e033df0c00bfa42fce9ad47f57854cbb3fea995b18eb747b81963aefc70dde44e9e9696035ccc0e 4632 du-dust_1.2.8-1+sid.debian.tar.xz
+
+Package: duckdb
+Format: 3.0 (quilt)
+Binary: duckdb
+Architecture: any
+Version: 1.5.6-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/duckdb/duckdb
+Directory: pool/sid/duckdb
+Package-List:
+ duckdb deb utils optional arch=any
+Files:
+ a9348af6e3b19b31120ea1b553f8b31c 853 duckdb_1.5.6-1+sid.dsc
+ ad4a47846be5e4ecfe100bba77c520d4 14734172 duckdb_1.5.6.orig.tar.xz
+ 73edf5a1bc5069ee63e645cdc5fd7eb1 1504 duckdb_1.5.6-1+sid.debian.tar.xz
+Checksums-Sha1:
+ c3cc99dc81c07fb73b69aa14b9d1ef87b3e2ecf3 853 duckdb_1.5.6-1+sid.dsc
+ 8cf4527eea04fa71482825a23fb7efc725b2ba3d 14734172 duckdb_1.5.6.orig.tar.xz
+ b22f357dc576a66bc3c7c4f30cc5aa4f0788d127 1504 duckdb_1.5.6-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 9614a398fb8651e9260710769f5d46a4af4288b7796053e0fac062b25f125924 853 duckdb_1.5.6-1+sid.dsc
+ f3447995c7ecb38f43ae783219c478ac81395fc305f493be4465d96f35104793 14734172 duckdb_1.5.6.orig.tar.xz
+ c31caea82e3027737ca50e8c5e364b0b44018a06e361be02f0d4770a5537958a 1504 duckdb_1.5.6-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 001c78614838dc2731cc8a88b1878781c7eaf6d9ccda114c1d9516ffcff6fdd7133e4f8059a37f0c7e5bcdde08d4f60173d1b85458158471c5c3633317c60174 853 duckdb_1.5.6-1+sid.dsc
+ 129be9a529b4a06595d07d1b58fcfe3d5a1d605a6a4567dbffc77f27be5a87188793ee49573b37cfcad9bf4acc3481fcea7b9e2ffb48cb7e02cb03302cc9468a 14734172 duckdb_1.5.6.orig.tar.xz
+ 1b95f01e2b1c4123b18658e06db0351302b9fd0946c05d41ff8f26f762525640efc5d7c1ca0a7a5ac5d0205a54f8dccdb21a787530b5cbdff5f88f1b867e77b7 1504 duckdb_1.5.6-1+sid.debian.tar.xz
+
+Package: eza
+Format: 3.0 (quilt)
+Binary: eza
+Architecture: any
+Version: 0.23.5-3+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/eza-community/eza
+Directory: pool/sid/eza
+Package-List:
+ eza deb utils optional arch=any
+Files:
+ d87b2e4c25328553fda5f2d068ec4a49 831 eza_0.23.5-3+sid.dsc
+ 54552fc8935a845a0cd4f7dd06b7ce1f 990064 eza_0.23.5.orig.tar.xz
+ e528dc9ab146e018f9c9e1b1f4659dac 5476 eza_0.23.5-3+sid.debian.tar.xz
+Checksums-Sha1:
+ 1ed62867eab49ff8ff5cb14d8aa887953a2185d4 831 eza_0.23.5-3+sid.dsc
+ 218af2ed965a084a807778b4846c68cdeebbfa5c 990064 eza_0.23.5.orig.tar.xz
+ 1949f5f1171d593f780aeadab41de073b623fd1b 5476 eza_0.23.5-3+sid.debian.tar.xz
+Checksums-Sha256:
+ 93371212cf8a63fb66c81d13e082bb43a3226bae75d8069d8eafab2ad84a0169 831 eza_0.23.5-3+sid.dsc
+ f9f453250c78ac468cd085804d122321280abc32b426bb8abfdf65cf11745034 990064 eza_0.23.5.orig.tar.xz
+ ebadd43ee54780f876d9e201e406f57a545310c302d2c893a2058e8077259523 5476 eza_0.23.5-3+sid.debian.tar.xz
+Checksums-Sha512:
+ 54653e2b97a10484ec7fed2738872af119fbbcf5188bcb9fe01b063d1ba866bcac968e5a25aac131d06dc0286764171cc0c32f23d518dacbb4c2482d8613d36a 831 eza_0.23.5-3+sid.dsc
+ 7dd0ddf5d1f4448eef90281cb36fb535715c007ac4305e1452a0899dd94f06c82daf79c64d4f35184ddf5df3561d99fe066f49c662f39eab5100ef820b52776c 990064 eza_0.23.5.orig.tar.xz
+ e319e16b7c4fa6693f42c1006800912b409eaa254e56446da501fb9a7413b983e671f736f1b42ab805e58aff249f404d85b1f77b66328c8a3aafb06f4157743f 5476 eza_0.23.5-3+sid.debian.tar.xz
+
+Package: fastfetch
+Format: 3.0 (quilt)
+Binary: fastfetch
+Architecture: any
+Version: 2.73.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Directory: pool/sid/fastfetch
+Package-List:
+ fastfetch deb utils optional arch=any
+Files:
+ 7d5ac987dced9dea6cedc5e4a94fb755 891 fastfetch_2.73.0-1+sid.dsc
+ f6137102e50d8f1099002ee3046da29b 933208 fastfetch_2.73.0.orig.tar.xz
+ 8362aad440e956be6e9d294e61a35d9a 1544 fastfetch_2.73.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 109eaf871fa7ba82fe50d074cd6bbd565be7dbec 891 fastfetch_2.73.0-1+sid.dsc
+ 649e7fb7298250674a0d6fb7adfc9ecc4d46e0e7 933208 fastfetch_2.73.0.orig.tar.xz
+ a8382b8e8d11f472a2d66e1ed72d4a588b54776f 1544 fastfetch_2.73.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 318ff4416944d3ead08a61cdd4931e002d8373d20eb1980823816dc75e4d08af 891 fastfetch_2.73.0-1+sid.dsc
+ b28ee50ba45f14911b4a9df59e7a87d3a27c31a2bd9808a50e4357ade37c7b41 933208 fastfetch_2.73.0.orig.tar.xz
+ 3436fdd6689de95807ef4344cbce6ce3ec4628fda5eb3c6129d299c137dd9fba 1544 fastfetch_2.73.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 81779038a19a15ec43b8fabe277c25b443a851a23ce8b815dd8a9d0e700031b9fcb4cb4d577d5a834b5c6513060d66123b89c49a0cb8b7954e4abf88e0c3aae9 891 fastfetch_2.73.0-1+sid.dsc
+ d33453642fb4d7470df9b2601e74b15d96cc188ae9a26345c0cd441ef6ec4a5206abd159c002c32bbf1ba25177b274298c806bfcaae52ae29d7f01f2913ee773 933208 fastfetch_2.73.0.orig.tar.xz
+ 1252617d6005a177051882b54415205535c2cdf7b8e6d5519a90c3be166ce30fb576faa0926d0f920d6721c26ad27a812a83dddfce48f8c1c8a70e66f393f5af 1544 fastfetch_2.73.0-1+sid.debian.tar.xz
+
+Package: fd
+Format: 3.0 (quilt)
+Binary: fd
+Architecture: any
+Version: 10.5.2-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/fd
+Directory: pool/sid/fd
+Package-List:
+ fd deb utils optional arch=any
+Files:
+ 0b4cb0e73e12b1a9fbb93b5eb6d1f39e 818 fd_10.5.2-1+sid.dsc
+ 0474992702f0462a321b63fd88e571d3 1274196 fd_10.5.2.orig.tar.xz
+ fac24c9605b9dec9218eb48dc511d4a3 5052 fd_10.5.2-1+sid.debian.tar.xz
+Checksums-Sha1:
+ da42b4788743a1f877f205a7094490c8916c808b 818 fd_10.5.2-1+sid.dsc
+ 6f4e24f4ef8d44f93dce243ec348e0d7b850fe2b 1274196 fd_10.5.2.orig.tar.xz
+ 73555f0d2f06bd12e4db827a885ebc1677b83151 5052 fd_10.5.2-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 784220dad014eaff2ada01bcdff1464a4dda65cfd9a4acb5c428cd17b3f58b0c 818 fd_10.5.2-1+sid.dsc
+ f1dc53e715c4dcc67a01c8c8faacb7782a69026efe29d3673419cba73269a9f7 1274196 fd_10.5.2.orig.tar.xz
+ 3be46358157d29e1476269a4ceae668209f75441b16a6552e35b30df53de6086 5052 fd_10.5.2-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 71d428e53a3178719532cdcb060f10a7bb1555d1fc23abfc675a21356c650d059b4c890da7ec1d58a7d7c371ed286d93018919c3f8614c6e02976e7a6413fd36 818 fd_10.5.2-1+sid.dsc
+ fe7803f6d4f31b53ce267de9c29095a0fccc74fb1d7e8a211bc41ed8a3bcf72187e1d7b6416399261e264e0c9eb7e35a57804a11c7520f08fd60dc4a1b02c968 1274196 fd_10.5.2.orig.tar.xz
+ c796bd6df1973b7c79907d48bd3ac696ba84fa79bea18c860662c6f882f073de2c69c4f5b86d4678cb152554417b8450b01fe9a4116b444440c070c99658f2bb 5052 fd_10.5.2-1+sid.debian.tar.xz
+
+Package: fish
+Format: 3.0 (quilt)
+Binary: fish
+Architecture: any
+Version: 4.9.3-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fish-shell/fish-shell
+Directory: pool/sid/fish
+Package-List:
+ fish deb utils optional arch=any
+Files:
+ ebe04a205e5f5a81baad6eac99f48d83 840 fish_4.9.3-1+sid.dsc
+ fd941ff8dc98e8a932cf23daee004552 3216356 fish_4.9.3.orig.tar.xz
+ c1553c24c89e107d7d3f569fa625528d 1300 fish_4.9.3-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 196e31ef2209ee5815f246630271738f7d8c05d1 840 fish_4.9.3-1+sid.dsc
+ 0304d271135dcdf919104002ff4f428484b180a4 3216356 fish_4.9.3.orig.tar.xz
+ e002804dbfa3b061180e1a2197705ae31ac1c865 1300 fish_4.9.3-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 17ed4626ecfda43c2e581c786ff9f21a36f66652110053e9cea8350c1ae5de0f 840 fish_4.9.3-1+sid.dsc
+ 522fe794b1f0988555cee2b84f4db0be52810bf8e85727a24c90999c07a139c7 3216356 fish_4.9.3.orig.tar.xz
+ 969f16c63e76f7c9c7921c27b64e5888876fb5f18d297f74d3756ef671216fb9 1300 fish_4.9.3-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 357abf32ae8700e88ab2fb0b6c9196b64275b021fce16d605e9f44e75f5c1536cbdd54024f3aa9863f7edc2cd404e807cb0a2f7a4fd33579bc4042930639e8cc 840 fish_4.9.3-1+sid.dsc
+ 5cb1f2614d38169a261007e9c2e944f5eb56ed2ccccdfddd3f457a3079948910ed5b9f11fbe354db362c31d2b40d2a2f65c9d7c91ef41841e94d5af94f4ab278 3216356 fish_4.9.3.orig.tar.xz
+ 18b844e4ba595ba0ded26f43af6ab5d8fc3e7d5e969566e5ffe6296270c094a1d4aeb4e9730f8c700c7ffb0e47b8cffff2dc711a0ddeeeb9bba4d8f5cb40c81d 1300 fish_4.9.3-1+sid.debian.tar.xz
+
+Package: fresh-editor
+Format: 3.0 (quilt)
+Binary: fresh-editor
+Architecture: any
+Version: 0.5.13-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sinelaw/fresh
+Directory: pool/sid/fresh-editor
+Package-List:
+ fresh-editor deb utils optional arch=any
+Files:
+ daf67f5f297d4974e167b81b690cc38b 917 fresh-editor_0.5.13-1+sid.dsc
+ 9263f230a5eb13430e99c9b9eff9e40d 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 69c0a17c9ce659b5b045f451de153435 12236 fresh-editor_0.5.13-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 79a78f4a30ff859d76abba202443afa166352fb9 917 fresh-editor_0.5.13-1+sid.dsc
+ 57af51481c48097e09395a3546a4ffc547477203 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 08e2f6e72932292379ebe604af3f8c7cc9453a73 12236 fresh-editor_0.5.13-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 487dd771d3ed581bd91cdc961e41ca74b174a45c842ad567e9e522710935681d 917 fresh-editor_0.5.13-1+sid.dsc
+ b62fbfc891a522ab5a706a9b649e2aaae81d7222f26a10071093fbae5932b345 17263272 fresh-editor_0.5.13.orig.tar.xz
+ f937c46e9cb68774c2d1a3716264665d7bff02392e49656fa5682b6d3feb3bff 12236 fresh-editor_0.5.13-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 23252763e37021e1ab2f78efe27e991c2c36fa52ba23481dae4c1078e38221ba41a6d5d69196c35b63ab53f221999b3be41e629f74579267ef2558b13df56902 917 fresh-editor_0.5.13-1+sid.dsc
+ 067d6bcd12d50ba7818d6b084a4dea15e742f957cc4aa355bcfecdd2ef41ece12d4f9dc9b4a9979293626b993dc6a4eddb1e5760ea496accd8454ab7c0c46c50 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 5620f68123effe92a69e5530fa6ea2a84d809ff136d318559f9177abb928b3ab12b68b48f31350aad6efc6176f2a1573a65274bb8a203330784a5b3d16de5906 12236 fresh-editor_0.5.13-1+sid.debian.tar.xz
+
+Package: fzf
+Format: 3.0 (quilt)
+Binary: fzf
+Architecture: any
+Version: 0.76.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/junegunn/fzf
+Directory: pool/sid/fzf
+Package-List:
+ fzf deb utils optional arch=any
+Files:
+ c4f683457b4673f36b197101bfa690f9 829 fzf_0.76.0-1+sid.dsc
+ 452d972314f6cabe146933b480769af1 1825084 fzf_0.76.0.orig.tar.xz
+ eb07852b78adffd7b52cf7065b23c172 1504 fzf_0.76.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 3df813da8b35b6c5ff8e31cc2005390e7b4b9158 829 fzf_0.76.0-1+sid.dsc
+ e8a57029a36fe85ab08f7b8f113845dd2c921d51 1825084 fzf_0.76.0.orig.tar.xz
+ d871c8181184a82e2e6d48c839f7f4224d675024 1504 fzf_0.76.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ b473f1c8f55f0b908bb1d8c138d7ef1569de63314d81d933eebcedc7bd54d153 829 fzf_0.76.0-1+sid.dsc
+ 3990f72eef963c98f40c410282cd4a2def96b78bee44285ad3a374291a7f2690 1825084 fzf_0.76.0.orig.tar.xz
+ 85c9cc0ad6b47e357167f691f59e597644dac5a4ac9dd47f2b86dc4444938d7e 1504 fzf_0.76.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 28860661b00e3b75ce4c892663bf7201fc94712f263909934c9949d9a8b5f6b64c42b90e31d750303699484b6fe721cb745221335a5f68ff902b433d8d376108 829 fzf_0.76.0-1+sid.dsc
+ 94433f3eb196f782bb391ba313c6587133bea5d5e1fd4058fda98e9859499572794dcb1c38d1ffeea65bb9720f82ce54c4154cf9cef918cdeb7fc40690a1a059 1825084 fzf_0.76.0.orig.tar.xz
+ 6af111d6eff99c67e0713f3754b4c67ec41389281178c161ca24787198d351fa886de587307d9700f369ce2b18fe0e8b271044ee20574c4a30e826af553efe1a 1504 fzf_0.76.0-1+sid.debian.tar.xz
+
+Package: gh
+Format: 3.0 (quilt)
+Binary: gh
+Architecture: any
+Version: 2.108.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/cli/cli
+Directory: pool/sid/gh
+Package-List:
+ gh deb utils optional arch=any
+Files:
+ 60b9f8347932ad98a0292243eea38e39 825 gh_2.108.0-1+sid.dsc
+ 22bc1a1a65de88dfdbcffa437e238c32 11064616 gh_2.108.0.orig.tar.xz
+ dae46fc3e1d3c22afe55b46e7be54fc9 1496 gh_2.108.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 0ce79157f5d1c728e6e3c6e6006d582e22aeef12 825 gh_2.108.0-1+sid.dsc
+ e760056ab05396cd2f12aae9c74f42ecc7a7453b 11064616 gh_2.108.0.orig.tar.xz
+ 2435e20860712a49513841e216dbfe634412acda 1496 gh_2.108.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ e95b2eb20e29806f0d714c7a34e7bf194eb93dc9369556dec2362429d3be2c6e 825 gh_2.108.0-1+sid.dsc
+ 8e1b29cd5acb4b7b700d759ef002ae3837089af4b2e60686562893fbb40f0ee0 11064616 gh_2.108.0.orig.tar.xz
+ 1a8740d6f87270521e90bc3bc2ebc8a84536b60f8bbd3243d1b7e60f7eb769dc 1496 gh_2.108.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ b582f361adb1af44ee6e1424e2fa22f542f6134580576ef5c7b7eae576b32d4c394fbdf62ec7952bf8c64072c7158b9d9d38edd83f61dc0e9a8dd99abdf92776 825 gh_2.108.0-1+sid.dsc
+ bf3d47d2646c33432fdfea988c2837c002c1f1085637ab73328bbdd7a82a2bd8ef5cd3fcb3f928577673ab8f79d222cc1801dc675c5b3a63feeb2da6068f68d2 11064616 gh_2.108.0.orig.tar.xz
+ b6eb209852f043615c9425aca6118fbcc2c3422f124b5fd1f06523bb4f4dbce5827f7212a5848df3f0a917e3e514153ed53fd3232c72fb850a71116f1a05918a 1496 gh_2.108.0-1+sid.debian.tar.xz
+
+Package: git-delta
+Format: 3.0 (quilt)
+Binary: git-delta
+Architecture: any
+Version: 0.25.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dandavison/delta
+Directory: pool/sid/git-delta
+Package-List:
+ git-delta deb utils optional arch=any
+Files:
+ c5a5d2c7f7a68d96ca13169b977e8fcc 887 git-delta_0.25.0-1+sid.dsc
+ 9094f21a5c589367f032dab76d8bfa40 6417172 git-delta_0.25.0.orig.tar.xz
+ fbadf6c6b1d6db632ec820acd8ef0413 1496 git-delta_0.25.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ a7c6004152054a2325886f77907421708bdef3e0 887 git-delta_0.25.0-1+sid.dsc
+ 265ba47477f5efd693398b4c0529c8bb27a61cae 6417172 git-delta_0.25.0.orig.tar.xz
+ c7d4ba59057048dcffe4852a056ac4c2d1062cb7 1496 git-delta_0.25.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 4108fa434899db0381e0c04613beab9360ecbed58a9338b728785dffcf58f4c7 887 git-delta_0.25.0-1+sid.dsc
+ c2c14ed6651c614e440f7d9404303812f0fbcdfc393e5e28287e012487b1d0c7 6417172 git-delta_0.25.0.orig.tar.xz
+ e785d827e50ca044a28773184c390eed8de1da5540fbc7fa036ba35bcf543e69 1496 git-delta_0.25.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ aa3a6668364f2930e665df3d7a69af115476bed05e2780ba6342dcecc6c64e43d8bb3bb67c8c97b1936e83c952bd65ef317f375691778eb46f2a1821500cbf81 887 git-delta_0.25.0-1+sid.dsc
+ 46be572184ce98993a6ea3fee0af50b06a9810481b65c0912b2233fe6da1d13f3cbb6c20e6c9d1692561f51309c727ea8a9ed348e4bb331502b0caaec208d7e8 6417172 git-delta_0.25.0.orig.tar.xz
+ b9be85ca27967cf7f4c0ecb75b0990731df20736113b9ddd44daf056987934f8e68855e2b15a43c34fe842a74b2fcb52376b1906b1d999d1293fd719d5efc602 1496 git-delta_0.25.0-1+sid.debian.tar.xz
+
+Package: gitui
+Format: 3.0 (quilt)
+Binary: gitui
+Architecture: any
+Version: 0.28.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/gitui-org/gitui
+Directory: pool/sid/gitui
+Package-List:
+ gitui deb utils optional arch=any
+Files:
+ 479fc56b9a41c5c1d0771043f10c212f 850 gitui_0.28.1-1+sid.dsc
+ 196477a63be033085efad1b2930ea219 5410300 gitui_0.28.1.orig.tar.xz
+ e29867ae8a5bcd82b10d8ab83f07daf8 1496 gitui_0.28.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 1245d2d46232323ada78fcc011e0a5029ccf1015 850 gitui_0.28.1-1+sid.dsc
+ 1310de9399d8177f6841532b7cb1a12fb077052c 5410300 gitui_0.28.1.orig.tar.xz
+ 0099dea5c9a2d85c60dcc1d1c968336175cee286 1496 gitui_0.28.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 97f9888496735dc238e34018e17ba4b00148c8dd4755fe4a1e692fe461a7f6b3 850 gitui_0.28.1-1+sid.dsc
+ 65d069197b3d88fbcfc3af3e7d6c377f73fd07516acee7b0d7c79a3988cdc68b 5410300 gitui_0.28.1.orig.tar.xz
+ a74fd5c284e37639045fa1d1546444bb0806099b7be01a2098679c7629ddaae5 1496 gitui_0.28.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ f8a801b59d740d083c72404123dc888a4110f354806f9abdfa9fbf893dd9dc23a477658d695eb76b9365116184a7cffefd199bd898c37c6e9b12b1e039f0e15f 850 gitui_0.28.1-1+sid.dsc
+ 13d1af268168e0964ec587dcb5b34e8a583360b8ea69b807ea04583007de839352c56fd4d2038a53173df022f272f5c710ada5907522d71388f3c9947ca502ac 5410300 gitui_0.28.1.orig.tar.xz
+ d4d48f91238ce8a7cdddf10d9a6c2c7c4addc9ccc9eaf4e5347276d1826f290bb40e1c48e776908826e3fdb208863fbbc9796319c0b7cd6060b4963725e7c2ca 1496 gitui_0.28.1-1+sid.debian.tar.xz
+
+Package: gum
+Format: 3.0 (quilt)
+Binary: gum
+Architecture: any
+Version: 2.0.2-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/charmbracelet/gum
+Directory: pool/sid/gum
+Package-List:
+ gum deb utils optional arch=any
+Files:
+ a9191a7f139bd6ca22b167d24e7d21df 827 gum_2.0.2-1+sid.dsc
+ acd2847071193b9e2d50bc5068e65a77 3716380 gum_2.0.2.orig.tar.xz
+ 42cd1b5e2fc08caf740ac43f537f1225 1508 gum_2.0.2-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 7d4f4aca3ee9fa65efc51580c3ed7f3c7e9c154a 827 gum_2.0.2-1+sid.dsc
+ d85da27594f39310992cee10080070a93c619362 3716380 gum_2.0.2.orig.tar.xz
+ 24defe126c9c7452a468eaea835ef5bb8e790522 1508 gum_2.0.2-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 0f93ce47820c7640c44e099f87f02bc31b39f42d38cbcb1fd955c7a251246eaa 827 gum_2.0.2-1+sid.dsc
+ 27ffbd26418ce73e609076de00198144075dd40d7d33d8dfdbb358b02e7c607e 3716380 gum_2.0.2.orig.tar.xz
+ 2cfc839a1b8a97602f9222247b59eca3e221bfb99c60100b0eaae9bd23926886 1508 gum_2.0.2-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 5f471e7b24b283ab56f19cff5ff625b4d328e0f4b871fee69a27f4fefad6e5f162df39464277bc5588769653d6b7ea869b38fb9a6f90ecbf7c00443751e7582f 827 gum_2.0.2-1+sid.dsc
+ 8ef8723f7bfa6b0bf88f06c182f4a4c383eefda75dc5a60a63cde7224a4acc7169bd899d448aa26db0164c35c8a0bfe4eff080c20839f4faa8b74748ef6443e8 3716380 gum_2.0.2.orig.tar.xz
+ ee68360fcc29d022e4befddf5289490889b951b9a538cd882801be32d0e3400710fd48151040fa81b1db0583ffb1e879bc618024ee5e3267902692ceb75d7008 1508 gum_2.0.2-1+sid.debian.tar.xz
+
+Package: helix
+Format: 3.0 (quilt)
+Binary: helix
+Architecture: any
+Version: 25.07.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/helix-editor/helix
+Directory: pool/sid/helix
+Package-List:
+ helix deb utils optional arch=any
+Files:
+ 998a8c71583c12a0b64c0d640edcde60 863 helix_25.07.1-1+sid.dsc
+ f1265595f268a9b3b6e7188bcaa44e19 16626744 helix_25.07.1.orig.tar.xz
+ bb3f2e86e479cfe034840c74cf33f41a 5944 helix_25.07.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 292b7776fc39a44a42cdd9d15ada063572d2a08c 863 helix_25.07.1-1+sid.dsc
+ f5b72284e8e8dc920109a04c63a4c1ba8e82902e 16626744 helix_25.07.1.orig.tar.xz
+ cf5bd5c3c16e2840f1fadaf210d528a13b46ce35 5944 helix_25.07.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 3c8d6c5c3caf3c25ef0a9c2ef403e5aea98550381d051f7de7ca031a944bb30d 863 helix_25.07.1-1+sid.dsc
+ 48a5f56b2107e64bf97d98d2252906864422e47b5a1af200f8d71ffd61a47cf8 16626744 helix_25.07.1.orig.tar.xz
+ 82c6486cdf9fbb8076707fd34e44698acdaeee9e244dfcefb1e9448c4c7bbc4e 5944 helix_25.07.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 27b9ab89e92778e37a7ed43664cacb202aa14304748fa23f7e58f7d2b46f8d72f26bf2b72f80b1455d1f4d644e603ae10315eb3ffea8380da3619e939e0febcf 863 helix_25.07.1-1+sid.dsc
+ 2124c182824b82d7de4369123dbc40c53ccdd0c7c3aae5dafe3e7b6958216c9313fb933e60ab07c558393041ccbd122ecce6bdd52365c74eca3c3b03092cb9b4 16626744 helix_25.07.1.orig.tar.xz
+ f32f33f17cb36f59562d2d86367971c4202a7e2aac31fb4dadca5fd1941e361b546c3f575a493c3fe6eddc1b00cef94b25e5398fc5efc9da1d8ced3c5b35ca40 5944 helix_25.07.1-1+sid.debian.tar.xz
+
+Package: herdr
+Format: 3.0 (quilt)
+Binary: herdr
+Architecture: any
+Version: 0.9.5-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/herdrdev/herdr
+Directory: pool/sid/herdr
+Package-List:
+ herdr deb utils optional arch=any
+Files:
+ 85bfde18273a14edade0844dea42f54c 842 herdr_0.9.5-1+sid.dsc
+ b90306ec4085a8ce9af8e9d585e9f551 7509304 herdr_0.9.5.orig.tar.xz
+ 19ee3e7708f31447745fd623ba0c0eb7 4628 herdr_0.9.5-1+sid.debian.tar.xz
+Checksums-Sha1:
+ e690003fcb0004cae9154860f2226c7ea2212b8d 842 herdr_0.9.5-1+sid.dsc
+ 2008893f13fa1dbb596abc9e1f07d18c42ef7177 7509304 herdr_0.9.5.orig.tar.xz
+ c32807edbe46b15715818a74aa0a0ae9e685ae08 4628 herdr_0.9.5-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 2fe16503a89627de0fb671a944ea332ba6da99dc50fc88cb4c1a2661d4f7c9ac 842 herdr_0.9.5-1+sid.dsc
+ 0256a692ae2ac32bf45eede3fd359757726fac74b4319aa7847bcc29486a02f8 7509304 herdr_0.9.5.orig.tar.xz
+ ee87dbb4eeb611bf5ea05bfbfb5ca84751b53b7a2a19eb3be03dcce4eff26af9 4628 herdr_0.9.5-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 5b32f22be5472bc2275e2133163b3e9a31ffd4e4e12372c99b9aefb89b564505a443a1beeee8ca22d3ff88d010362235c8a602f56dc57ace5e03a588134295f5 842 herdr_0.9.5-1+sid.dsc
+ d9283fcb665ec9d599efe309bfb62ed08b3ec699da960f2421d351cfa35f9c4cf87c486ddb3c2fd77daa5b177575a2f533945391a9f88dca35f18ada25542d93 7509304 herdr_0.9.5.orig.tar.xz
+ 9d0ff7c91e388abea5c471f4622839cb43dc4adedb70ddee0d9e45ffbd5e37eb4e181928d4777bf1196d3bda3de20419d11adf4c391708828a800d72f0c8a8cf 4628 herdr_0.9.5-1+sid.debian.tar.xz
+
+Package: hexyl
+Format: 3.0 (quilt)
+Binary: hexyl
+Architecture: any
+Version: 0.17.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/hexyl
+Directory: pool/sid/hexyl
+Package-List:
+ hexyl deb utils optional arch=any
+Files:
+ 7e15b76fc8e347b0b9863547f88622a6 845 hexyl_0.17.0-1+sid.dsc
+ aded8e65d4faf9f64eb01372296600c2 426480 hexyl_0.17.0.orig.tar.xz
+ 5f87e1b47e6ae46486ba660b05c6706a 5044 hexyl_0.17.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 59882c21ff60d41ac5b1e513a7522ccc78782b9a 845 hexyl_0.17.0-1+sid.dsc
+ 9eb039c1656092373c46223e1def0ef0e7871459 426480 hexyl_0.17.0.orig.tar.xz
+ 7c8c69eb2c74f6d4d36f0255020efd84d1d6fce1 5044 hexyl_0.17.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 8f7fe8f6ea2a3a166dd8b803723b4f755af4bfcc8070618d28cbb65e895c7c78 845 hexyl_0.17.0-1+sid.dsc
+ b5b1d9627cee4c43eb426992e07f3aa6f23ed64b0e7047b06e6a8db768878977 426480 hexyl_0.17.0.orig.tar.xz
+ 4ca7ab444d5e1fdad5d0a272cb8c64afa6d9957462224eaaf0b3583f402517e5 5044 hexyl_0.17.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ b889379058f93e445a83dfe6e1b2bbcfeb494de5f1d609f48d51980d545c32bf6ac4979b623db020c71b060a076055ffe7ccc73cdabb92fec3f6b42100cd7f00 845 hexyl_0.17.0-1+sid.dsc
+ 2e9ca6f0ae52a475c2ce89c8f05cdd6636d1f81d647d7d7f4b4421825f48b5a187b8a758c67e0833a84adb07cd089420661b97848d9e4e2e578e4fbb81d87921 426480 hexyl_0.17.0.orig.tar.xz
+ ea31ef38fd48b22e41a5aa92c8e093f7e6dad7ab7792ce01f0fd006bdbaf43dc7797f3b59d97ee96fdb67fe9e20fbdea016e5cbb8f9fb727d750804282a8df9b 5044 hexyl_0.17.0-1+sid.debian.tar.xz
+
+Package: hyperfine
+Format: 3.0 (quilt)
+Binary: hyperfine
+Architecture: any
+Version: 2.0.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/hyperfine
+Directory: pool/sid/hyperfine
+Package-List:
+ hyperfine deb utils optional arch=any
+Files:
+ cd7348bd7a650d97b1787b998ba3a3ef 878 hyperfine_2.0.0-1+sid.dsc
+ 63d5e6fabd9b0f654a27e5aa7c2bbf98 516428 hyperfine_2.0.0.orig.tar.xz
+ 4bed6c52521373c4427c2c5e7b16de0e 5080 hyperfine_2.0.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ b98db6421904e6fd4b171b3baf043c09416381b4 878 hyperfine_2.0.0-1+sid.dsc
+ de01c1c7f870d48186f508f76700a868ebeaa248 516428 hyperfine_2.0.0.orig.tar.xz
+ 742d4e75d2c0867300cff8ba4719a0e45368aafb 5080 hyperfine_2.0.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 356ba112e880119e867bc36fca6b2318a62a89792f23b8faf24e202d1d97df16 878 hyperfine_2.0.0-1+sid.dsc
+ 34541ccfb2fe402dcdf1182a1658bb986a62a206dd91e940ce51680e9effd90b 516428 hyperfine_2.0.0.orig.tar.xz
+ 99714074aefa48d81717f33a391eba09bca8e25a3b355459bf47ca18b03eb8fb 5080 hyperfine_2.0.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ cf38d31a9fde64e41f0489a5bdb7b1dff9d23bf0640ac2beb24574755720c6f57d61d378da1d9fab5a47ba9dc5af86a378bbb155656ee1176f5eb39528139e48 878 hyperfine_2.0.0-1+sid.dsc
+ 5ed1e1c001002793eeb504e6fda49dd145228b539a2b98d782c0c00352ea8109fb23bdef216a29e5646f1193ab281e0a500e96f5e39bc2f0eab8b12a20838f3c 516428 hyperfine_2.0.0.orig.tar.xz
+ a6ba0115077ae34a57070cdb34d054995c6f9efa5f9028ee236bdc38f29e8660787d11e317efd1335dc97325de5ab539bcc71a307fad0b04aa76716d3f662ba9 5080 hyperfine_2.0.0-1+sid.debian.tar.xz
+
+Package: jj
+Format: 3.0 (quilt)
+Binary: jj
+Architecture: any
+Version: 0.48.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jj-vcs/jj
+Directory: pool/sid/jj
+Package-List:
+ jj deb utils optional arch=any
+Files:
+ 5c8a83479e3f5d298c5bc80df545e94c 817 jj_0.48.0-1+sid.dsc
+ b98bdd7095778fa255e5beb3beedeb57 8341312 jj_0.48.0.orig.tar.xz
+ b9cb2047ae58c37b90053d50b14afb65 4624 jj_0.48.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 932ba38c3d843377580ee7b758aa74bb0ef1ee10 817 jj_0.48.0-1+sid.dsc
+ a6b40559477a91ad0593dbc1d39a6008381dbaca 8341312 jj_0.48.0.orig.tar.xz
+ 2a3dfebe208490ed00468c08461a269d23bf00a1 4624 jj_0.48.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 7732a0c70ba2c23681b1052e70f4adbe6d664b4a99ca32e026454b8316aaa504 817 jj_0.48.0-1+sid.dsc
+ d8841e6bc49953abe355a6d2f6a41e0e364888b757d7d4ec402712287d01c53b 8341312 jj_0.48.0.orig.tar.xz
+ 2fa852391e0698b823d45a7a7fa92935e075109ffae7a68de5758a623a477af3 4624 jj_0.48.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ cfb6288f53d96b4e2a03152d61bf07ecbf7e99d6649cca549e596c1d056f4a117fac5c06d272afb5b5693394256c1892b1ac604f0e496bff885a03a0a8aad1a5 817 jj_0.48.0-1+sid.dsc
+ f8518239777b9d32ece2653cc2b8caee78da23c916e4611263d703ee134df5340782d48960f70783168f54ed98e7d8a29cac780dcbc1bb3f4e5fd23f9c217637 8341312 jj_0.48.0.orig.tar.xz
+ 5cce6e017806485176f7e690aa2aa4e34f07a2e414dde22c676d3ae9e5490d4df3047fa5c5ebcdfd5711e1042c2cd55af59c7090e3e5a0ac81fa3e5840b96197 4624 jj_0.48.0-1+sid.debian.tar.xz
+
+Package: joshuto
+Format: 3.0 (quilt)
+Binary: joshuto
+Architecture: any
+Version: 0.9.9-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/kamiyaa/joshuto
+Directory: pool/sid/joshuto
+Package-List:
+ joshuto deb utils optional arch=any
+Files:
+ 6b25246115f4069e0110b19362696e9e 861 joshuto_0.9.9-1+sid.dsc
+ d543d48e311dab96a863cbd4e7741731 2512856 joshuto_0.9.9.orig.tar.xz
+ 9a7fb66f23bd1b7a3484200df415d340 3432 joshuto_0.9.9-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 9160f1c84b7dd79d36b9ffd0e45fb2a71dc96156 861 joshuto_0.9.9-1+sid.dsc
+ c4851a6f903f5891b3b1d6e3f63017e1fc014c05 2512856 joshuto_0.9.9.orig.tar.xz
+ a1a1e05e9c99f2376ad282440ef7616e552d234c 3432 joshuto_0.9.9-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 82c345899685d7f4d7916602fcae1c4cd49ebf6697b9073c28338d9f1a2a7b0b 861 joshuto_0.9.9-1+sid.dsc
+ 9d489fad1a36977b532ae03ab1ff484ff87eaf681a5c8198f182ae0a96512ee7 2512856 joshuto_0.9.9.orig.tar.xz
+ c94180273e6192f89e5a75fc54e993458d108a181de0d2daa56ac209b3322dd6 3432 joshuto_0.9.9-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 3b8bb050f588dee32b96170be21b07bea1eca29b75052b65f09cb0e50d0eb6a74c114adf9ca2675853fc5f1bbc53c48cc7847b00130180c5602c5c4a7b13c460 861 joshuto_0.9.9-1+sid.dsc
+ 70c70c154c3e9eb76d350beac70c5c1e9b4fd565e2abc9a6b43223b146006ff3363ac71dcf4b046f2716c5e87016a2b686b9d116bff29e1a6e9381530be14d3f 2512856 joshuto_0.9.9.orig.tar.xz
+ 31a6707bad632e24b35846a2ad36270b801b9b457a15cc9044e32ccd1fb5db1eaff8f9c31460956bd875cd906fb2f4dfa5212aae761922709b41e0d21ac0a7ae 3432 joshuto_0.9.9-1+sid.debian.tar.xz
+
+Package: just
+Format: 3.0 (quilt)
+Binary: just
+Architecture: any
+Version: 1.59.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/casey/just
+Directory: pool/sid/just
+Package-List:
+ just deb utils optional arch=any
+Files:
+ 3181f317d15b82844308baad13306554 836 just_1.59.0-1+sid.dsc
+ 722f7f535e38569e0910ffc05332cfae 1842448 just_1.59.0.orig.tar.xz
+ eb5bc1b1209a06348356c4993213f44c 3572 just_1.59.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 8e3c65311c8512d798b269e05f2d280d20be68b4 836 just_1.59.0-1+sid.dsc
+ 6e19e73cee432d5965c49c71ada93f3701f72e23 1842448 just_1.59.0.orig.tar.xz
+ d21f0837fd35ec3f1def4e7cae11f2681b3ac974 3572 just_1.59.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 1644301607ce2af74fa29ab30c1c9c7790705c0b3552193c2cd103b0fb23e5c3 836 just_1.59.0-1+sid.dsc
+ 49af341aef3210f6780a3a0834591077d9db0cb528872df19e960e1241c682fb 1842448 just_1.59.0.orig.tar.xz
+ a85d33f4f4d0fa853b4f328a1209e6b69fa48fbaa3149821d86c0a476d4fecee 3572 just_1.59.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 4c032dd3854716612ed9b821e9845aa4e55c288cf07fc069f82e7de6b83b5d0e1c6d7f158df94a3ea6e5bc951603dea492f054e7779fe078ce0c03dd2124a211 836 just_1.59.0-1+sid.dsc
+ 69423cb9b500bf1f114c9e01ccafedf4dba380577bcc201b0433870dd79bfb4e8823102dfacbcf005fe1be7c748e5c981af0d26d6e335830fa773869872aa7dc 1842448 just_1.59.0.orig.tar.xz
+ 562c22f3997d553e1db492cf12987b115b3223ddc846c72d1f47c6d5d6dc1d8894cb8bc06a5a873410f94c9da26c984b40829448bf3d14249d2271dea9e13345 3572 just_1.59.0-1+sid.debian.tar.xz
+
+Package: k6
+Format: 3.0 (quilt)
+Binary: k6
+Architecture: any
+Version: 2.4.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/grafana/k6
+Directory: pool/sid/k6
+Package-List:
+ k6 deb utils optional arch=any
+Files:
+ 8f4c226dd2666ad6148e370f1c2c2bec 817 k6_2.4.0-1+sid.dsc
+ ebb1fd1c8873fa588294963733abe195 26474856 k6_2.4.0.orig.tar.xz
+ d1fb753c5010f5e5f5aa4dcef777b163 11900 k6_2.4.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 4cc9d0899800ad74480fc2aae717f0a93c044dd8 817 k6_2.4.0-1+sid.dsc
+ bf3b5da6fe1c45124dd8c45b4a44c068b342a1ca 26474856 k6_2.4.0.orig.tar.xz
+ 5e75727616f3ba435c86b1744a9f3f4f603fd29d 11900 k6_2.4.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ dd093af4a7b4ec4cff0d439ea8985053352e7d3851b25d01401702670945f038 817 k6_2.4.0-1+sid.dsc
+ b8275ffea5e166d70cf2dea20e6cd1f5adda1cc0f3c5813e74ad915942e89b85 26474856 k6_2.4.0.orig.tar.xz
+ 616f29330f7331fbdca4d2e91fce8595cf11e1d41b63cc5f36abf69b66445b3c 11900 k6_2.4.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 47b001619ee9c34bcedf00eaa5b0571accce1de39fab1d5f5510a9ca73509bf6f6624657057ca87c893ef87ba3da421763ada731e7c4a6c325d8538dc725bcd2 817 k6_2.4.0-1+sid.dsc
+ 61fd9c7603af09185c72177f2a6c150791f02ee0a9834551960bd12ae1fc2d77b3ec2601ac7071d695e8c5f17417f8ab0393c307392c6b8d34b3be5cf04cdaa4 26474856 k6_2.4.0.orig.tar.xz
+ 95f7a17b1e24206b44e43729179327b6f0927f1dc5a7e17ab404b5bd1928337e1389bd35f4e2505e71da95b05207f9574bca3c33b04e56c4ccffee84987dd05d 11900 k6_2.4.0-1+sid.debian.tar.xz
+
+Package: lazygit
+Format: 3.0 (quilt)
+Binary: lazygit
+Architecture: any
+Version: 0.68.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jesseduffield/lazygit
+Directory: pool/sid/lazygit
+Package-List:
+ lazygit deb utils optional arch=any
+Files:
+ 436d182efcfa9ee07c2026554dd3d5c1 874 lazygit_0.68.0-1+sid.dsc
+ 570b43d1a61c1963b4b7112b71a4ceaf 5833144 lazygit_0.68.0.orig.tar.xz
+ 4c0e960720b40c51f681255fafbc5457 1508 lazygit_0.68.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ d8151bb88dd6ed268ede51e1735f4eb3f494db3e 874 lazygit_0.68.0-1+sid.dsc
+ 3bb1966fc237f1062233fcb1b086e74737737f40 5833144 lazygit_0.68.0.orig.tar.xz
+ 88e3a599591987af9500902139104d476c930147 1508 lazygit_0.68.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 4ec9ae9bbe585a39451395dd1850d038eb26462430e01c6cd163608b749e4f20 874 lazygit_0.68.0-1+sid.dsc
+ 7e95d42d8fec894c8058035a7c9a1d8bb56c3ed55bfb16a43409cf202336b045 5833144 lazygit_0.68.0.orig.tar.xz
+ 90edd631b8c5b62737aad75d5564af03861fe2d2e302764bf1ead98c18882084 1508 lazygit_0.68.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 383be12de92385b7b2f9d7421b145db3025a1907f75d076566f48323d0c4e5be742a98bba4397a25366e52a921734ff9007247cf676f637311e4dced2ac37bd8 874 lazygit_0.68.0-1+sid.dsc
+ 3dd4dc3baed957c0e6b100b74f42c19013b65da3bf1ae13d3c562743fa6b7efc199134fb67adae398b91c8c6b34e0bdd6c001a8e077fd02ef64b63d9133f490b 5833144 lazygit_0.68.0.orig.tar.xz
+ c332dfad749ce9d2a3d5c18816a060ec81ee7cd57c59ff37b03993a08300f1d8a25e96c7c2ec62480120861c4b6159aa0256521a5115c1f1729d07e1beb65327 1508 lazygit_0.68.0-1+sid.debian.tar.xz
+
+Package: lf
+Format: 3.0 (quilt)
+Binary: lf
+Architecture: any
+Version: 42-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/gokcehan/lf
+Directory: pool/sid/lf
+Package-List:
+ lf deb utils optional arch=any
+Files:
+ 20b3a622921a5faad5813fd2082113ce 791 lf_42-1+sid.dsc
+ df6b204542e2d44930f35f516c4771cc 1815876 lf_42.orig.tar.xz
+ 20be69b86d41f700afa8c65d311411ba 1496 lf_42-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 36db643346d05e5fc2bc9715d47d55ec2d72dfd3 791 lf_42-1+sid.dsc
+ 86dac4b93f8bdd305d349033f4173d853e0c3b81 1815876 lf_42.orig.tar.xz
+ c906f0dadb4fd7c04dc6a9323698b884353adc83 1496 lf_42-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 4b4d9e6122f9382c54275abdb5dfc9bbdce65274e53a4601efcf0d5085dc900b 791 lf_42-1+sid.dsc
+ 3f479b85724e7bc9845ddabe1c7890d1b4daa6404d287ef6e70e64e94b341fd9 1815876 lf_42.orig.tar.xz
+ edf36f8ec1cf5a076f994b2df271cb9193c9e158028f7eef5d06b322de16c527 1496 lf_42-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 70143cb8509d3cd5e6513a2a1b334ba84fa89c2db21675e054400a332c355b70bc6fd4e5fb7bb1752ac35c4d376c32975182ca0163ef9a5174dd5999e513358c 791 lf_42-1+sid.dsc
+ 582597d854991498145e9fb3559e9da25671a16d1e3cfbfbba3dcd3be5c4dce6be76db77dfd253cb121731dacc8bea99dbd5c6ccddab163d2170b41685e4f0bd 1815876 lf_42.orig.tar.xz
+ ce46587abd6a62b3541b5af950b9495ba9a81028432ba7152318a030aaa8585a1f2d7ada4a6bb10f328820ca2bb3cf9ebe1a3a9b18a3c82abcc8425e2f3bf6ba 1496 lf_42-1+sid.debian.tar.xz
+
+Package: mise
+Format: 3.0 (quilt)
+Binary: mise
+Architecture: any
+Version: 2026.12.12-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jdx/mise
+Directory: pool/sid/mise
+Package-List:
+ mise deb utils optional arch=any
+Files:
+ 4c669323f549295c531a3638bffa1dee 865 mise_2026.12.12-1+sid.dsc
+ 1e05f4da7e9937f468ddbae1bd40705d 42304408 mise_2026.12.12.orig.tar.xz
+ d66a214e4827bc84a408bf88756759f5 1500 mise_2026.12.12-1+sid.debian.tar.xz
+Checksums-Sha1:
+ d9a02e700d2d4d1f2a29ecc915b4c37c5ad90a93 865 mise_2026.12.12-1+sid.dsc
+ 85d938d97cf585ae3c7c453c756093a01b0b6b02 42304408 mise_2026.12.12.orig.tar.xz
+ 47c2d32ebbde744f93dae56dfaab18ffd023153a 1500 mise_2026.12.12-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 1ccc7e11758ccc0a1a2f66af871485cac5965d5784330c01812175665d2d9fb8 865 mise_2026.12.12-1+sid.dsc
+ e928c7b2c0dd57f4157b71075bfcada9b5049283479bca7059c91bdf1de14bc5 42304408 mise_2026.12.12.orig.tar.xz
+ 9f27ff457f0c292fa671ecb0794ee0e8dae95ee2f8298271a74e8bd7fb3847cd 1500 mise_2026.12.12-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 864518253dfcc82e85bf240428f01c9d256af1db4bf04c9d70a1167e6028cc1b450e21c42d34a4abd3a9ddff9a03993298cc590c9ff89a7e2db766384ae43c7d 865 mise_2026.12.12-1+sid.dsc
+ b0d496c9758941842a70c82185555222e46cd0215a6907a37495ba0897cb4c12ed9038c0a330c43c8d983badd96ce8b9f8dfb73e22ca2ef00fd374243adf5011 42304408 mise_2026.12.12.orig.tar.xz
+ c4565a398923c005c0b925cdbcc14140222b5c3a4747ed5877001e486fb5ab97cc7a6813e545b1699aac52b4daae927f046d6565ac0a474a8eb767789984bf63 1500 mise_2026.12.12-1+sid.debian.tar.xz
+
+Package: neovim
+Format: 3.0 (quilt)
+Binary: neovim
+Architecture: any
+Version: 0.13.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/neovim/neovim
+Directory: pool/sid/neovim
+Package-List:
+ neovim deb utils optional arch=any
+Files:
+ 4a2ba4264f7d69eee7890d4fc7fd5b47 857 neovim_0.13.0-1+sid.dsc
+ f233e9957b0805bbbb2a2daba114f743 8883528 neovim_0.13.0.orig.tar.xz
+ d604df6c49d058fa31b0b026014d39e5 6264 neovim_0.13.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 704140886ccbaffa34aefb87da52ee897cdad781 857 neovim_0.13.0-1+sid.dsc
+ 68befb6fe62dfde696395c888708f81c015918a5 8883528 neovim_0.13.0.orig.tar.xz
+ b945e8d0839553dff53030ada4ac3b12ffc98599 6264 neovim_0.13.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ ea506f2f12d55f769c6a5cdd54919394a80dacbcf5a507e0cb3b5679154d7576 857 neovim_0.13.0-1+sid.dsc
+ e0058577819d5d13c332a02f30c4c879d63546345b0c5b5b41dc7dd83f34416e 8883528 neovim_0.13.0.orig.tar.xz
+ b834d4d40c3655e855f6f81e0a8e7e4e6f9a2d4e88cf781e7ca367c40c240679 6264 neovim_0.13.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ de34f6aa04fcf1632169ec964eecf3ff38534679640f4e22b1903018d78c39df1995276fd5ba16c9dc606520e5985595f8b6559ce6174d00d30fdb47f7f1a88a 857 neovim_0.13.0-1+sid.dsc
+ b0c53b0e0d3e990ae775b4a3b7a1279c2fde8056bd72875ec46cbb53b67b53a87767e8cde65061ad99d588c04816d43af5f091b7cc9f1c56d7eef66fdfe24abf 8883528 neovim_0.13.0.orig.tar.xz
+ 3b08f2201d8a3163c6d77312796c924938e9ad86001469fe44f2fb50e382ef28107446f16d3c37f99018eca8c8c466e7cbe0499c3e8780de2de554db82bbc7ed 6264 neovim_0.13.0-1+sid.debian.tar.xz
+
+Package: nushell
+Format: 3.0 (quilt)
+Binary: nushell
+Architecture: any
+Version: 0.117.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/nushell/nushell
+Directory: pool/sid/nushell
+Package-List:
+ nushell deb utils optional arch=any
+Files:
+ 336498e6343fe8d3980c6df701e94c58 878 nushell_0.117.0-1+sid.dsc
+ c7bbe39e95bb81e4a0a0844672448045 50361344 nushell_0.117.0.orig.tar.xz
+ f4b233eb437d4bb9166e14828fbcf1c4 1504 nushell_0.117.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 6b7c424046d56ff53a70728a4f9827a78214dad3 878 nushell_0.117.0-1+sid.dsc
+ c9d006e8fa99bf9b945d240ebd10b0bbbfb2af5f 50361344 nushell_0.117.0.orig.tar.xz
+ 0d2c203c15d09906b4c25682a07838ad215228ff 1504 nushell_0.117.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 85ecedb5b479de0404a10b2c54349b37c0fae1200302d6f83ec2297fe899c2e4 878 nushell_0.117.0-1+sid.dsc
+ 810c06ac64ec993ad7aa6db4861a2436b5362a3056ec427ad0828c9fa2ec56f0 50361344 nushell_0.117.0.orig.tar.xz
+ 0020e49dc455e683f0f49b13094bcfa81893bce582e35d5ad51099ce5dedb772 1504 nushell_0.117.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ e48977d840ececc10482d93ed1b147b3a50f31ac96ca5b88bb5e1016de677a8b56561a2092bb5503230182bcf8aa37f8127b12bdc48d8318302226f452c85e6e 878 nushell_0.117.0-1+sid.dsc
+ bf9d3ca07e96e612e0e7170dc690ff3481ee6869b67d1e0d61d9219da361b3c5107e33eec692524dbeaca7098719bf1ac5fb4e6d9b33cbf52b1c5fc1fcbafcb9 50361344 nushell_0.117.0.orig.tar.xz
+ 615cbe172ca776eafae59ecb65d9d5c46af9bb488a534b8307ad135125e6133ed617e0808b2e2b1f31729955308e4b09f4d664832a6f6d3bd5ee81a81c4becf3 1504 nushell_0.117.0-1+sid.debian.tar.xz
+
+Package: oh-my-posh
+Format: 3.0 (quilt)
+Binary: oh-my-posh
+Architecture: any
+Version: 33.4.2-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/JanDeDobbeleer/oh-my-posh
+Directory: pool/sid/oh-my-posh
+Package-List:
+ oh-my-posh deb utils optional arch=any
+Files:
+ 6b67267f06b9984c2557cab1a6d4fa31 905 oh-my-posh_33.4.2-1+sid.dsc
+ a558c7f88f31555875e31d54460d1123 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ 13018886dbc44f898a5d58c3740ed58f 1496 oh-my-posh_33.4.2-1+sid.debian.tar.xz
+Checksums-Sha1:
+ a8f472f4b832fd47178f80d218c61b64b67d04fb 905 oh-my-posh_33.4.2-1+sid.dsc
+ 6d45ed030f55e91aaf09e610d6476f7aa332199c 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ 222b157c0a6f01ca428916d0c72e4e8b82922c2a 1496 oh-my-posh_33.4.2-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 7e8aaea55b84237150acc327e027e69d698b5a01a3b0ed7fb5d6e81e2cde3928 905 oh-my-posh_33.4.2-1+sid.dsc
+ b362c50df10a6cc0d72b6f883c1b28229e40117fd3b138a7ddd3d8c96b07fa24 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ 8668ba9a0a0d871ea28208c4a62bacf91656b8b0654d41bf83a20aa2561225c3 1496 oh-my-posh_33.4.2-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 9b3046f63c3bc3476a9ba72e044edf5fb44ea4955703f3dc6ddd44d4059a73b381b4b18ddf47bbb5f088d90724c9d4a78f079f252283902deeef249a3a40a6e2 905 oh-my-posh_33.4.2-1+sid.dsc
+ d459e989d9ca157a1bd6c0049025acc1b9cc38fdc27f50a46ff40dd2ca7bb575c989dda99e7601849e4e39b4263efa8e8371a19e7c15f94f5522df602cddc201 4352732 oh-my-posh_33.4.2.orig.tar.xz
+ edfbe31da2b8517af32d2c64fd43c9bfa3a753a416d7d6cf458c613386ee0cf4a40700fd7ace2a76b1988a7631e4f7206af27ccaf4227228048bfbb07582c207 1496 oh-my-posh_33.4.2-1+sid.debian.tar.xz
+
+Package: pnpm
+Format: 3.0 (quilt)
+Binary: pnpm
+Architecture: any
+Version: 12.30.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/pnpm/pnpm
+Directory: pool/sid/pnpm
+Package-List:
+ pnpm deb utils optional arch=any
+Files:
+ cdfcb4f0bf44e7d73d3cc46f62237a75 845 pnpm_12.30.1-1+sid.dsc
+ eec470001b863a07b564a6c945400a3a 19185796 pnpm_12.30.1.orig.tar.xz
+ 4dfe9dcd84e13b38210576b808dbbaad 1596 pnpm_12.30.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 8a14a0f9dab358dbc375b01ba04c8cb73ee00039 845 pnpm_12.30.1-1+sid.dsc
+ 7e1481287dc2f6480c6833420ca510b16d62fcfb 19185796 pnpm_12.30.1.orig.tar.xz
+ d207ec5870350bc3034d69fcd248a1c96ade0b75 1596 pnpm_12.30.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 5611f3d75d77ac2e562ca31fac797eb28f8b1814d293667f378c757f2771a90c 845 pnpm_12.30.1-1+sid.dsc
+ a9d8d9000555f676f1e2718310e66a9c4a0756dcb15e1842a2069c2fd35113d0 19185796 pnpm_12.30.1.orig.tar.xz
+ 5616bae988fea180404e303dec356650f7d5134356a575bc25dc5e8d88f11a2f 1596 pnpm_12.30.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ edd264e8929bf134ca6cdf88bc9cbce0bdf9840a9513fae1a6c05ee9c2ab8c4edf4947f7d8768c83de2cbffcbf610040c03ac79ec7d6e0084a1cc26cffaff55e 845 pnpm_12.30.1-1+sid.dsc
+ 362abc5fbca98b4985348c7c6e282456a376c42e596c08a4b7469e4ed2671835ee807ae978e3c985d26c2c92c5c8474c5dd4139de3829ce843cc0839a97b1e5b 19185796 pnpm_12.30.1.orig.tar.xz
+ 98639701e074a17984db9412edf8d6747d97c90068bea9663371c9fabf2f0e23d20d859aa49430514820704f779d29297787cd61fee1c00e632bb791ad40c7e1 1596 pnpm_12.30.1-1+sid.debian.tar.xz
+
+Package: rclone
+Format: 3.0 (quilt)
+Binary: rclone
+Architecture: any
+Version: 1.76.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/rclone/rclone
+Directory: pool/sid/rclone
+Package-List:
+ rclone deb utils optional arch=any
+Files:
+ 5c8c0b494be74bb05f30fe31b6362aee 860 rclone_1.76.1-1+sid.dsc
+ 9a36ce9746d4346bbec99e9eead997f3 21070560 rclone_1.76.1.orig.tar.xz
+ 7229f04993144770d2cf2afc6f0713aa 1560 rclone_1.76.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ a8347dded542fd71e4adeef2a28fe11de1dcaaa4 860 rclone_1.76.1-1+sid.dsc
+ 0e6f8bca585935b339cf8fa4e66b1d123c08ce1c 21070560 rclone_1.76.1.orig.tar.xz
+ d660acbb7f02dbf9bf8909060e813794cb749b68 1560 rclone_1.76.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ f50561061ecf2087fe96179482943bc3fd8f19b569c051c15cccc50c589d0206 860 rclone_1.76.1-1+sid.dsc
+ d5b3efff661652714366d3d6bf94ba65f77bd095c31e70088ad6bbf6a6d2c05f 21070560 rclone_1.76.1.orig.tar.xz
+ 8bff5950266a8c17446f8b42566886b6ece4080b89d8e46c705cd771d5a8a118 1560 rclone_1.76.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ cc0edaf2b5df7d2b4a578b5af2224ba157bbdefed2489b64fa3848c0a493343739ef749f241988fb129abfd6be0034717f385a4f185171fc3092e848298c19af 860 rclone_1.76.1-1+sid.dsc
+ 986642d833a420bc8346ce941d396d66a82a452a4590449ec7d858c18c166f6a8703e4d268b263a0e119fa0d4f528b080b63cc6358f969a7a3d02671c87ad909 21070560 rclone_1.76.1.orig.tar.xz
+ 9ef24f33c5783345858af6f972e4d7503f412022a90687479577f10f0b2c393aec3279bb7337ad0cd3de6c3c63a28ad07a1ee35bf495f1355b9dde2df24afddd 1560 rclone_1.76.1-1+sid.debian.tar.xz
+
+Package: ruff
+Format: 3.0 (quilt)
+Binary: ruff
+Architecture: any
+Version: 0.17.8-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/ruff
+Directory: pool/sid/ruff
+Package-List:
+ ruff deb utils optional arch=any
+Files:
+ a1c0b63f3d095502b14157711f6b4d16 840 ruff_0.17.8-1+sid.dsc
+ e98225dab177948087557c29a08818d6 7375832 ruff_0.17.8.orig.tar.xz
+ 79fcaa3765c014da709c28173a64c22e 2636 ruff_0.17.8-1+sid.debian.tar.xz
+Checksums-Sha1:
+ a70d128bf4d9ed8de7dc4e63e179996205d3845a 840 ruff_0.17.8-1+sid.dsc
+ ce06ab4194b90dfca52d05730001419668de6ce4 7375832 ruff_0.17.8.orig.tar.xz
+ cedd50aa0a86908a91c46f31202950b46b9e4749 2636 ruff_0.17.8-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 3d22a92210b0eb695c4f3b6959b4ea9df2b65188b6da743fab02e5e1254c41ea 840 ruff_0.17.8-1+sid.dsc
+ 5402cb8f63535cb83a1e3b01f9b7829c860a80b0488fe7c5e7ea1c88c2a3ebc3 7375832 ruff_0.17.8.orig.tar.xz
+ 82c6deb8e8eaef1f9eb0b17f0a635e6187e645942725ea6fbe425921e8c0d144 2636 ruff_0.17.8-1+sid.debian.tar.xz
+Checksums-Sha512:
+ dcb0828080fc9086945af9533c9d9ddea8ae852d3095bf41c4506a03440e147b2c01f05fe7b8e5d20164ecdc2fbaf1a717b749e1f546028e3da4fb555ae174bc 840 ruff_0.17.8-1+sid.dsc
+ 0dc9fe13344bb90deec7352dbe3ef7e3eec09943b8d7da29e1247bcaaf0f69073e50505c69381ed378ae01d79b638c866b45fe1a0eddc0694e4e6ae127fe98ad 7375832 ruff_0.17.8.orig.tar.xz
+ 76118b57b791992a376ef8758f51a688af37fc2efd0efb74987ba18d9d82296c580df3ef42560bec254ce66ffa45490bef60bcfa2b57e8ca489368efc5fdbfb1 2636 ruff_0.17.8-1+sid.debian.tar.xz
+
+Package: scc
+Format: 3.0 (quilt)
+Binary: scc
+Architecture: any
+Version: 4.1.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/boyter/scc
+Directory: pool/sid/scc
+Package-List:
+ scc deb utils optional arch=any
+Files:
+ 23c9a4434767a1b7b41e2d73beaa0140 820 scc_4.1.0-1+sid.dsc
+ d22aba192ad7cf4b4693f9c006c1dd9c 5248316 scc_4.1.0.orig.tar.xz
+ 0bf3e889a7c5ffb26aea414f6a32018c 1552 scc_4.1.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 272124f3879a9608485fd58708c3ddfb1cc29530 820 scc_4.1.0-1+sid.dsc
+ 60e85ce96cd0822dbdf98fc09bbdf30b8932acf7 5248316 scc_4.1.0.orig.tar.xz
+ 10ba8cea5e8633387accbb04ddfa55e6657fdc84 1552 scc_4.1.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 8378ae87b8d9950b70c551b3a09080dbeba88a574c4eb15e34ab15d66ef9a2d2 820 scc_4.1.0-1+sid.dsc
+ 5dbf5126510f07fc5f1d1c5db312087d6ac5b62189ce5b6a14644d0ad653cdec 5248316 scc_4.1.0.orig.tar.xz
+ 734c7aab120bf158ed7716cad33ebce510ebeb893cd4cc3e0039fe0a38e25e52 1552 scc_4.1.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ e4e0ec3cbec9ca55ff406d50d125e106a8e65cfbabaf2aa02bdf8365e7a7fa8921af820d0a4a1082454671c557db506d83a8be327772f47031924902d46290aa 820 scc_4.1.0-1+sid.dsc
+ 5da1f17346e3d9f17c3f7832bbfcdae802c6a4ff4df45346c866f1354f9ab9acdc436f01db2516a82c69bad59ac8850f2b671da9cc9997d6c3161482f9d42385 5248316 scc_4.1.0.orig.tar.xz
+ 8a6e7ca827aa17c99e03b49432d2fcc5627aa7a19bd76cc503fa0fa23051b79bc8ede7a28f7586d10c579fdf57ccfdaba399a522456cf2d68e7100fd81a190e7 1552 scc_4.1.0-1+sid.debian.tar.xz
+
+Package: sd
+Format: 3.0 (quilt)
+Binary: sd
+Architecture: any
+Version: 1.1.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/chmln/sd
+Directory: pool/sid/sd
+Package-List:
+ sd deb utils optional arch=any
+Files:
+ a312b6baf001d843d88e1ace5cb11329 806 sd_1.1.0-1+sid.dsc
+ d58c50fbacda8f3d5187f38d1b466b0e 733380 sd_1.1.0.orig.tar.xz
+ a08d626b38b9520ff24f9d650dbca69a 1512 sd_1.1.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 585f83f760734445a2b4b192ccac9f2acb2d2ad2 806 sd_1.1.0-1+sid.dsc
+ f50a278120e84e14908e257cfaf446a44e4f8631 733380 sd_1.1.0.orig.tar.xz
+ abbbae43c229d4beef477deb930c1758710d03e5 1512 sd_1.1.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ a71e538d4dc925a493a8873c04e70b676bc2db743eccdfff803c3c0401c927b9 806 sd_1.1.0-1+sid.dsc
+ 1a67c719d6f001a41a1eb315696f25eda2b02aa8830b794fdcc493cdcd3318ac 733380 sd_1.1.0.orig.tar.xz
+ 7d4038f0dbeb1ec189c7d1993561594bde54eac11808fd5389695b9b95254a87 1512 sd_1.1.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ aca4aa71a5da7c944088826a527d7ef5d9cffa866d1735eb71ada63104c9e7cd507d2828745fa9c9ac27d8ff474351f1b20fa4c0f3a9bc29b391d68255f50778 806 sd_1.1.0-1+sid.dsc
+ 4b49a08fc20e472e38fe90f920c4afd971dcee19f97886e4fdbe323ea725c35b01ac805cf2134b81d950646f20b9ed16fe5b916a4f77330820d4ea42f812a867 733380 sd_1.1.0.orig.tar.xz
+ bc9a6c93d2366a3df039ea7bfe4b8b2c55ff7ce15866d2f767d80ef954cc9a6cd1f08c91e4da4a715204ee1c113198c2f34ee98afc95b3b528b3abce6fa8059b 1512 sd_1.1.0-1+sid.debian.tar.xz
+
+Package: starship
+Format: 3.0 (quilt)
+Binary: starship
+Architecture: any
+Version: 1.28.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/starship/starship
+Directory: pool/sid/starship
+Package-List:
+ starship deb utils optional arch=any
+Files:
+ 7a15bf1f73f47a8e94be531b2d7a9d58 879 starship_1.28.0-1+sid.dsc
+ 0a0d6c9d199f38fc60dce2a3ce5bd3a5 3410412 starship_1.28.0.orig.tar.xz
+ 48079ae31a65f1717d02289513a7603b 1364 starship_1.28.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 70036a532d5af1c46eca9ad3dedb3e3c5ffc10aa 879 starship_1.28.0-1+sid.dsc
+ a8e9a1c086ff130f18c228a28cee7960f79b3cfd 3410412 starship_1.28.0.orig.tar.xz
+ 9b59e1820f91ef6660e2e488b9e51b9a37171dcc 1364 starship_1.28.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 50ff49533603964c8a57ac460c0e4dbf81796230ee56c8c9f7cb4914dd108c71 879 starship_1.28.0-1+sid.dsc
+ cadd88c3037dd941794c8df007aa35341d39963c27e756109d3764cf338a771e 3410412 starship_1.28.0.orig.tar.xz
+ 02f57fe4fb54a4793a34de0d5e360a010f7c009fea3585fd8ac3e74ca6c5c372 1364 starship_1.28.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ bfe2b0261af0001a9220797f3cb144226bcf129a9aabcd9eef863ac94d18eaa74beae66723ff122b9883e9fbf3a8dfeaf7796abd29390b38edfe3c2fd024c2b5 879 starship_1.28.0-1+sid.dsc
+ fc70e57edc3b8f1ff9b406fc37d6efdb17cd9224b53088395ede78329b80edb8515c7cc9807bd6aa13cce46331f2df8266e5a7916df31aa128d6b4331424f777 3410412 starship_1.28.0.orig.tar.xz
+ 84ac5bf09f199d364881f2562c009d52e4c790cec069f81d196315d46e9ba2d97cde74810dd0f3f5f0bd7153988a3705901019431c8d36f4d2d07a00d8c9b065 1364 starship_1.28.0-1+sid.debian.tar.xz
+
+Package: superfile
+Format: 3.0 (quilt)
+Binary: superfile
+Architecture: any
+Version: 1.6.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/yorukot/superfile
+Directory: pool/sid/superfile
+Package-List:
+ superfile deb utils optional arch=any
+Files:
+ 0304d203b921b2e9210b79f68293605e 884 superfile_1.6.0-1+sid.dsc
+ 56b7815f7309902dee750b3b46cd38c9 11618916 superfile_1.6.0.orig.tar.xz
+ cde878b569f92480a1f449d7e0449867 1548 superfile_1.6.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ e77ca27daf6f6b42fe1b7977a5cfc519898e23c6 884 superfile_1.6.0-1+sid.dsc
+ 20e665724c2692751239db75534b9929b9e4ee76 11618916 superfile_1.6.0.orig.tar.xz
+ 1f06b938d1abfe724a7e4639835aa6e05edd3f87 1548 superfile_1.6.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 2be3de85cfb1e22a441775c95745c4cb8c7abf823a6c076498a6af8be8418ada 884 superfile_1.6.0-1+sid.dsc
+ 8687ef07bbd9faa3a8ce4153029da8a4ea9878c13e1b8b4f65ecd668cc5ea7f2 11618916 superfile_1.6.0.orig.tar.xz
+ 3f6c47a4e79cf6fd71b2f46b4e0c1d80263cbb9c327ffdaf4e2ec93f894a3157 1548 superfile_1.6.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ dfafc8e1c2ac4bc782c208f0f3146083c84a46d521eec6293269aee49e1bdaba8dca187c1559ac051b2a449f114dfaeb7ba1a19ddc84729f845d8cd3a437e927 884 superfile_1.6.0-1+sid.dsc
+ be3f7089bd31e57c8fbff1900368026131d1e4adda8950540590c03bde6da7ec9f07005410c9ef087a7d142e7b62f8c42ba951e07345485709733e79547a57b8 11618916 superfile_1.6.0.orig.tar.xz
+ 4d5dd13e05864a465b024feae074ad9890178f652bbac6529090be70fb0902a65efec1baa95ef9d9e9f44ebeda6469b9486db2989b883f1cd6f8093810f3f673 1548 superfile_1.6.0-1+sid.debian.tar.xz
+
+Package: trivy
+Format: 3.0 (quilt)
+Binary: trivy
+Architecture: any
+Version: 0.77.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/aquasecurity/trivy
+Directory: pool/sid/trivy
+Package-List:
+ trivy deb utils optional arch=any
+Files:
+ 1ec72e93302341feeafd2709d8d3c20c 856 trivy_0.77.0-1+sid.dsc
+ 2aa43d6fafffb0760c6fe398fcd7e1e1 35620048 trivy_0.77.0.orig.tar.xz
+ 728d6f48e9ba6aed219a0970305fea74 1012 trivy_0.77.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 7cc96debceccb2b12ab1d61a4e3e573f6f7fbf31 856 trivy_0.77.0-1+sid.dsc
+ 7ffbb15543c29f96a7388ce15162bf7b3be71286 35620048 trivy_0.77.0.orig.tar.xz
+ 569289084c28a8d5cecefbce059400c5c9b3fed8 1012 trivy_0.77.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 2612d4c5d23bab3b2933a32a746c3ed3e35c81a8002ead0c2744519a1489a9c6 856 trivy_0.77.0-1+sid.dsc
+ c83f40f1834b32842b8104022282c62a3dc308f9c9c24a8d273b1c035869b1ee 35620048 trivy_0.77.0.orig.tar.xz
+ 830c2c4dc6f65a19bda4ac9957ce4966c4d5e5a676fc63bd86685ff9ab8870c6 1012 trivy_0.77.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 7f042014b1f0fe7df30a145b565007edfa36c511885c3d8ed29c7f5cbef8978a5e69cb7eabb705c3ffb5c12e2daa011de87a27d724abbecdb3d843b06d50de01 856 trivy_0.77.0-1+sid.dsc
+ 834720b9db855b1493bd0478c556c29f84925b3f984f6de0d9b44f543c3a16c098ded6940fa6b3d0cfeb5931c830325d057c894b9f8c87b7665b49430cacddc4 35620048 trivy_0.77.0.orig.tar.xz
+ fd4626daece958f082ac8876347039a1a3a2be6ca64d45f61efb8a4186f4138b30b997dc609a72dabe93ac9e8d8ff4e9bbf17706ea56a05554ae087114490b29 1012 trivy_0.77.0-1+sid.debian.tar.xz
+
+Package: uncloud
+Format: 3.0 (quilt)
+Binary: uncloud
+Architecture: any
+Version: 0.22.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/psviderski/uncloud
+Directory: pool/sid/uncloud
+Package-List:
+ uncloud deb utils optional arch=any
+Files:
+ 307371f02da0e04859f67d42ed240aa8 874 uncloud_0.22.0-1+sid.dsc
+ 07df0236b6720a4c7a6a95d074423ba5 18648160 uncloud_0.22.0.orig.tar.xz
+ 7a2704e1cb7c21f2f72d050fe7a057f2 4636 uncloud_0.22.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ e15f935649ad5dfd380b02c2b539cfe463b37f15 874 uncloud_0.22.0-1+sid.dsc
+ 56471ac48d4a06937346063db4d78ccad17388e3 18648160 uncloud_0.22.0.orig.tar.xz
+ d2ae8ee547cae814bbaa6bddb73e1c3754192488 4636 uncloud_0.22.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ f7b0c974b12b4ceb7960c832de4a0eb15471b5aff44fd3d9958486307f95a6b4 874 uncloud_0.22.0-1+sid.dsc
+ a772e8fd7fa828c65d138ba25268b202a39fe1bdcc1ef79c14ecc983a0f6e329 18648160 uncloud_0.22.0.orig.tar.xz
+ 07168e13748cbed587239507864c66d46fe45e3576c8cf447ab40a6975abb6ca 4636 uncloud_0.22.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 37494d7b0b65f4e77602ee3a92a39131ecbda07d8a078c59186a8e49d4baaea82a60b25afc1616c3f489b856aa0a2cc64ae78cf53e6692c019dfeefe8a20fc04 874 uncloud_0.22.0-1+sid.dsc
+ 3bf51df98d782c799d772b29e15c021261d58ad1525f33667cb43a3a76e0bde661f484d5778b03d90cdcca5831b6c328c7b89b4c71055a292b37947ecf2171fe 18648160 uncloud_0.22.0.orig.tar.xz
+ ace3e5bbe65b9d76124df3626a54d55a448e685f65e128850b685c9f968f5386069c8f654950ccae6aca6fe998c4186e1a0691b0d8731a69040ca43715f41197 4636 uncloud_0.22.0-1+sid.debian.tar.xz
+
+Package: uv
+Format: 3.0 (quilt)
+Binary: uv
+Architecture: any
+Version: 0.14.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/uv
+Directory: pool/sid/uv
+Package-List:
+ uv deb utils optional arch=any
+Files:
+ f404bda1b264c02c46e5ea9b26ff33db 823 uv_0.14.0-1+sid.dsc
+ a10410a42e82a0510751107279a8b8c2 12140556 uv_0.14.0.orig.tar.xz
+ d7bbc11834ac7457aafb37b9e4b495a7 5104 uv_0.14.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 64ce51d86aac698fad6944d8ac8b56b1d545ed47 823 uv_0.14.0-1+sid.dsc
+ 808d2f0014a6c74ccc0d16ba0cc5e2aa6f9157b4 12140556 uv_0.14.0.orig.tar.xz
+ 9a6cf9a6bb7d7940cbbd5abfbad1a1fd278914b4 5104 uv_0.14.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ e90f5c92d7d96be93c0b60d0d4dc4fdce155d0b95257116b5c6d4fd940524374 823 uv_0.14.0-1+sid.dsc
+ a5c577c342c2e0a7fa17f53dd5b83435fc3eda9866be2ef246bd2ff07611abc8 12140556 uv_0.14.0.orig.tar.xz
+ c2d8e0e9f0d6186749663bd6817acd4370e0831c05f64baac54166623ec686b4 5104 uv_0.14.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ c616c9b658e54c56b92580449cde8b2877eed7d81c708137955732cf348def777cd6b8c83e29069f29cdd1d35345438bff6f09349aabda9070734b7b395a6911 823 uv_0.14.0-1+sid.dsc
+ 410a3978540900f53e9fa7bd4ecc7aa452169a2973441269519f79c1ad673e3a84d4769fb7f5555f64f9b8a15e345a4a08b4ee787ffaa27943cc89aef3ecbf69 12140556 uv_0.14.0.orig.tar.xz
+ 1793dcb48569195541e2726bce84a193d610f2119c931280858e3dd51145840360159d32d037531fd9c354c133a8c109f6df8c41839eced699b784243788e8f1 5104 uv_0.14.0-1+sid.debian.tar.xz
+
+Package: vhs
+Format: 3.0 (quilt)
+Binary: vhs
+Architecture: any
+Version: 0.12.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/charmbracelet/vhs
+Directory: pool/sid/vhs
+Package-List:
+ vhs deb utils optional arch=any
+Files:
+ c5152b9c7a0e1e7825006ffd50f98c2f 834 vhs_0.12.1-1+sid.dsc
+ 97093731c1a7c3f38fc3fec7076931aa 7566560 vhs_0.12.1.orig.tar.xz
+ 217266423e7ad2c569d63baec21f4aaa 1536 vhs_0.12.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 436cf0340ccd44750e909079ab440acb0cf404ae 834 vhs_0.12.1-1+sid.dsc
+ a0b7f3e06d9d444096885146672f8058cfc5c48e 7566560 vhs_0.12.1.orig.tar.xz
+ 10ad3c09a1da9365fa281b7bac55f182781abab8 1536 vhs_0.12.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ ae33b9a2104327abf0c37962189036e62f89e03b4be873a7d6fb012037a8b505 834 vhs_0.12.1-1+sid.dsc
+ a48a9d59bc1daa9256942777c93123ccf7d137b04ce47bed0e7e5cf19b87ec57 7566560 vhs_0.12.1.orig.tar.xz
+ a2faa61d2a52ce8e334b2006dd7978f0a6d7079916c530cf37d36b3d33021486 1536 vhs_0.12.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 3de1d064e9b02a4bc97e4ba14d5b3427f2d73c033b25f7e44fb842059186dadcdedbafe723f7af523f131dc65e1e66aad1455e550371a9c6e3cc64811cc839e5 834 vhs_0.12.1-1+sid.dsc
+ 011f3e9e1300391cbc3438df1365fee6686d835fa41db80126c7b83357c168c3c77d32d87e8989d04821d046a427e5648b76b663ba93b05aaca0a4979478f1a0 7566560 vhs_0.12.1.orig.tar.xz
+ 962ac718ec9d55aeae18938540fa159f508f6d924418d4fca72ba1ce69f71664d4fd471f74c687c7f9ca758225b843eb235daa283c49b1ae274e76e6ed3f2eac 1536 vhs_0.12.1-1+sid.debian.tar.xz
+
+Package: vicinae
+Format: 3.0 (quilt)
+Binary: vicinae
+Architecture: any
+Version: 0.31.2-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/vicinaehq/vicinae
+Directory: pool/sid/vicinae
+Package-List:
+ vicinae deb utils optional arch=any
+Files:
+ 251026ba28bdde598bc21c5c477d34b0 876 vicinae_0.31.2-1+sid.dsc
+ a90003af58c38dbae734c4cc6e9a73ab 30182412 vicinae_0.31.2.orig.tar.xz
+ eb8fe8e2c36818a495954a94c07c95ca 12232 vicinae_0.31.2-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 32c3bf4d1244246174bcc16b32f8aa97faad4eab 876 vicinae_0.31.2-1+sid.dsc
+ 73f84a2bc918d91b5b4ffe9fc6119dd752d280a4 30182412 vicinae_0.31.2.orig.tar.xz
+ 23fb1193563bde9f812c9fb01f02862c8cd994c7 12232 vicinae_0.31.2-1+sid.debian.tar.xz
+Checksums-Sha256:
+ b4a2d7884b4ef5f1b82ec5acdb743ef47b4a7f3f40c958e4936d3f23fae512b9 876 vicinae_0.31.2-1+sid.dsc
+ df230d41e8848b0678c7573dec29136166376dc2f3ccd8f0020da9e824999a50 30182412 vicinae_0.31.2.orig.tar.xz
+ ac3ec734849f621096f627cea52b5673925aef3e7efb62f9083543fb0c743281 12232 vicinae_0.31.2-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 9321dff9c44173449e6b9ecf8427ebfcc66f80fb639a4a495217dfb61693376b29b5469651cb4ffb7237eaa43256516a39b950001558bc133d95a5a82cd84bc6 876 vicinae_0.31.2-1+sid.dsc
+ 18370a979bed6dd65ee764f80cdea87ebff872fd3148d268b59c3d0fb1dfed4c0191598e06ad4028f556ea6de352647d095614145c92c9614fd7af97cec750fc 30182412 vicinae_0.31.2.orig.tar.xz
+ f633b80d05006dba91bf428c44efb8e49078aaadf6d900d5668071036af9b773ed72ab56db9da076ea35dbb8f28dfee3b226c3233a5fc0788b9d700694578433 12232 vicinae_0.31.2-1+sid.debian.tar.xz
+
+Package: vite-plus
+Format: 3.0 (quilt)
+Binary: vite-plus
+Architecture: any
+Version: 1.11.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/voidzero-dev/vite-plus
+Directory: pool/sid/vite-plus
+Package-List:
+ vite-plus deb utils optional arch=any
+Files:
+ e084009a17ad00fc356c3b85cc74c444 893 vite-plus_1.11.1-1+sid.dsc
+ cd2dfb397e5c6eae447a3cb29ef3b93a 3546656 vite-plus_1.11.1.orig.tar.xz
+ 5922347d0ce51ee7d7ff80c11b0bd744 1520 vite-plus_1.11.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 8a8fffdc2de49d368d0d482aeed58e10ad81a7ee 893 vite-plus_1.11.1-1+sid.dsc
+ f02af17810fcddb9008a165fd3ee10b215ce623b 3546656 vite-plus_1.11.1.orig.tar.xz
+ 586309527ac7650e2c85e63af851a06eba2888df 1520 vite-plus_1.11.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 00082ff7506d8916a532afb8ae317ffba57c9fe1d0398aa49145015741c93f58 893 vite-plus_1.11.1-1+sid.dsc
+ 5c9feb30965fdd27b8babe09f29092b96f6e53505399a5d2030b70e7ac8dd9ba 3546656 vite-plus_1.11.1.orig.tar.xz
+ abec29a97159e47899899c19e7f4713b51892bf4ced95539698031e3fe1f40d4 1520 vite-plus_1.11.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ dff4bc9f24e30e3d28629ff61c3b3d4beef7981274b5efdc8d8ca00367c2a3da25b69ba2622fe71b0e5a2b6eece0d575df53653f3529a0841e1edf087dbeb9b6 893 vite-plus_1.11.1-1+sid.dsc
+ 941f62a9533b0840609413e074cb3c8d40e95a2e72545c4344ad6bcda0228e1457500f324ce0a873b91b0fffb1b80fcd203f9691ef771df2b84c39ecf9b28073 3546656 vite-plus_1.11.1.orig.tar.xz
+ 9a0b7b6552d2a9544e773d3cf5712a07a82f0b78c6ce18c757d8cf173475739cb17680d68910c6ba78e6082bb367296cece8d749fd5fa04f1c3c556dc57e91ad 1520 vite-plus_1.11.1-1+sid.debian.tar.xz
+
+Package: watchexec
+Format: 3.0 (quilt)
+Binary: watchexec
+Architecture: any
+Version: 2.8.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/watchexec/watchexec
+Directory: pool/sid/watchexec
+Package-List:
+ watchexec deb utils optional arch=any
+Files:
+ 400c6669890fc234d398a5bde6e42aef 883 watchexec_2.8.0-1+sid.dsc
+ 713a891ff2a50aa05908cba96e41650f 2913648 watchexec_2.8.0.orig.tar.xz
+ ae45c1d9823d63e9328c452f0100a794 4628 watchexec_2.8.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ ea202c609ccb836ffba376970b0cf2dab2232d1f 883 watchexec_2.8.0-1+sid.dsc
+ 15891d021e7c203322ad5cc4896e92b6a18741a7 2913648 watchexec_2.8.0.orig.tar.xz
+ 3a89108c05c8520bc3449565bcbb6245aaa5a6cc 4628 watchexec_2.8.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ cd9be5ae89ce6c28ddd1a2662e9b946f53230107dc579ae69011d37eecd63f43 883 watchexec_2.8.0-1+sid.dsc
+ 89e815c453f955ffd63b2acc1f908461ac4f9e151774382a6474e89d595ca3e8 2913648 watchexec_2.8.0.orig.tar.xz
+ bf75a94ffea806cec5bcefbc81cf4b5e8ceea5a02ecfbc9dba59f42dbb2b8939 4628 watchexec_2.8.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ fb11aa9829ef9ee8869d5bee70052e645178cb4ec6021aa57d4240651db9652c0fbfc793379dbf276d30b7e714efd8e672d0539176a61756fdcaab827e58d757 883 watchexec_2.8.0-1+sid.dsc
+ 3682504b694e6643705a726d0b15024367c0a6674e836bcd8ee4329b3d92b31bde0235c3e1896672564ed4b1094ed801c33b3e73510721f4803a06f87175f3b5 2913648 watchexec_2.8.0.orig.tar.xz
+ c762dc0086be1250333a745b8523dda099ea9bd063852d1c517c06ab3afcea6995d0bf38ae2b4f3e38a31263f3f3c46e5b09d483d3fd6cbf965c3457e66abe99 4628 watchexec_2.8.0-1+sid.debian.tar.xz
+
+Package: workmux
+Format: 3.0 (quilt)
+Binary: workmux
+Architecture: any
+Version: 0.1.289-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/raine/workmux
+Directory: pool/sid/workmux
+Package-List:
+ workmux deb utils optional arch=any
+Files:
+ c7267613bfe9e525d455c3f944c63ebb 873 workmux_0.1.289-1+sid.dsc
+ d2ca8202a1c36a4004c4ff8508c6b5bc 5732868 workmux_0.1.289.orig.tar.xz
+ 2c994f1fb1041768b1c46549bc03435e 1508 workmux_0.1.289-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 773e81d12645c6cda7fa58572a914cc1561f6078 873 workmux_0.1.289-1+sid.dsc
+ cca6c83635ba7e534f13228a8b34b5dc26efbaae 5732868 workmux_0.1.289.orig.tar.xz
+ edcdc5f7c4b1f6685a08696c0bb336823f3c2433 1508 workmux_0.1.289-1+sid.debian.tar.xz
+Checksums-Sha256:
+ f0bd621dd1eccf3f9702451715ecb77de5914501a40a5c8085c3645534444faf 873 workmux_0.1.289-1+sid.dsc
+ f1aa1347dfe355ed544079bb6ed811814721ca67202535ad42e662d318e74d83 5732868 workmux_0.1.289.orig.tar.xz
+ 0d2380ba6d0d9de295bd4c78821b5c96bf721c4a098ed1baff96560a806c574d 1508 workmux_0.1.289-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 8ab14d877076e9eae1e40b6fc77242589a68c3317f32959c9adc1ec82109d67b916faf7e78c522e062ded40e07c075b7a067c668f636f0944c0ad0d43fabde6a 873 workmux_0.1.289-1+sid.dsc
+ bac21212ed833b1d732bd29dcfa423e9348cf9eb7c2412bddcf752bb8f7a0d290821242c65fc588f184a7c90ab76567b06b39f2ed38b82e512f9498fe71174f1 5732868 workmux_0.1.289.orig.tar.xz
+ 5a23efb6f9b7a27019292a40c0756c3d37d1f77fed5dfbdf665b409cb468d575bf30c5ea4e58fe06976b48dfeb387399e87dc373d00b67c813e77ed673b2b5b0 1508 workmux_0.1.289-1+sid.debian.tar.xz
+
+Package: xh
+Format: 3.0 (quilt)
+Binary: xh
+Architecture: any
+Version: 0.26.3-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ducaale/xh
+Directory: pool/sid/xh
+Package-List:
+ xh deb utils optional arch=any
+Files:
+ aa413000b8f1f6341e70a37779e9bc6c 818 xh_0.26.3-1+sid.dsc
+ f4f24a54b5d4499af87967127e81f211 3340280 xh_0.26.3.orig.tar.xz
+ 8593f0692bb9cc1c9ebe3d8957b38613 1508 xh_0.26.3-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 418134cba1743fcd2df839a9df1139a3d457630e 818 xh_0.26.3-1+sid.dsc
+ e546c305db6a4898e82ad2c2473f86cd92f2f18c 3340280 xh_0.26.3.orig.tar.xz
+ 214fd601868be95d3e7a9731bb19f718e45851de 1508 xh_0.26.3-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 249f3d1695cdc168cb3ccf7cdaf96f95e7156475a454117816e0dc54a94c6837 818 xh_0.26.3-1+sid.dsc
+ ebd8a7af00b9e7f2318620bb9ecbd080f40c5b58498139b46845759e8ff44433 3340280 xh_0.26.3.orig.tar.xz
+ aab498d8795ae58822329d75cc869490a1bf4291194defe35057f360e61f26a3 1508 xh_0.26.3-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 27398e7dfa16723bb1022c3297376b90ff51adcaa888fea3214c2bb2054147e7828527eb4e2ce5ab43b99e84291187297b95f833490e903afe290bce1be983b5 818 xh_0.26.3-1+sid.dsc
+ 52c263ca319806287f052c4bc4995a5e8edec113cda3602a94cf066ef92d3817638db95b54f9393aa91e3abd4686a6b232e090044b89699b950b9e12cbe67449 3340280 xh_0.26.3.orig.tar.xz
+ cddbf7df0abd66c852dae046a868389054380c8b0dad7847fb26576d915536075c83410031141a4b54461e4afc6723eebda2fbef78dff4f4b6b63b6cd973655a 1508 xh_0.26.3-1+sid.debian.tar.xz
+
+Package: yazi
+Format: 3.0 (quilt)
+Binary: yazi
+Architecture: any
+Version: 26.9.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sxyazi/yazi
+Directory: pool/sid/yazi
+Package-List:
+ yazi deb utils optional arch=any
+Files:
+ a8dae1fcff27345a53e2317b5d295e3a 840 yazi_26.9.1-1+sid.dsc
+ e005d2c42179cd82ea5fef32690d3fbd 10301888 yazi_26.9.1.orig.tar.xz
+ 00a7176bfc9ac57dd87077e65af8dd39 1520 yazi_26.9.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 22f9c53848a86a66e7102cfbe8b534427daf0465 840 yazi_26.9.1-1+sid.dsc
+ 6f94af913bf0ddef0b739ef39937a663e3ebefb1 10301888 yazi_26.9.1.orig.tar.xz
+ fac84dc15ebbaa5d9fffd42e8c87d6e70b2fa8a5 1520 yazi_26.9.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ ec50d23ab9896cdd3e9fa9c7036e865e88c2b07c0037f20cbd16acd55ff3bbc1 840 yazi_26.9.1-1+sid.dsc
+ d2c6a0d0157a5563f575c998a82e16779a2ddc3c916bcb11e4375c338991ea30 10301888 yazi_26.9.1.orig.tar.xz
+ 958f0f2b6fd95e2cd2330f22bf64ae52a404bf47a8830ff87782e94f84de73b2 1520 yazi_26.9.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ 2346390d855e0ca78394605258b30039cdfa7b6ef4fe79bfc69dffad9f75e5b052fdee5ab1cf690078e7d80c392f3a31a504810e3633a1170f65715e269c606d 840 yazi_26.9.1-1+sid.dsc
+ da9c27bfda09d0bd5c87ae9185dfccc691ceb0e53a732dc51f64a260971b829985c52e4de8f9158dce1e86df698286faa174cb43b029f93916c1bc27c1d3258c 10301888 yazi_26.9.1.orig.tar.xz
+ b57197c496108ff7864ab81dac6f40d95e26258e07ee52050cee4b24b8c17e4fbc87b2bf8c54f6ea3c312aa675cf521eae37962482339f00d9b7f1ba3cfe38e0 1520 yazi_26.9.1-1+sid.debian.tar.xz
+
+Package: yq-go
+Format: 3.0 (quilt)
+Binary: yq-go
+Architecture: any
+Version: 4.55.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/mikefarah/yq
+Directory: pool/sid/yq
+Package-List:
+ yq-go deb utils optional arch=any
+Files:
+ fadaf0b05afd7a3e712b8e9a8d0853b9 847 yq-go_4.55.1-1+sid.dsc
+ fcccf0f84fb4a868c2bf55ced3fcfc28 4804008 yq-go_4.55.1.orig.tar.xz
+ c5f896bf08c3b25d31852c866d10b48a 1532 yq-go_4.55.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 57d77c2b7f4174878de97aa5026ce3fbc1c30c1e 847 yq-go_4.55.1-1+sid.dsc
+ 150979c9c0f7b8361fcc7dd654f229ef16918e2b 4804008 yq-go_4.55.1.orig.tar.xz
+ fddfa8688f6e0d5b2ab8a9144582767ecedc115e 1532 yq-go_4.55.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 30e6f02e53f683147be516b121c73d8fd672df556d54512010931a830a37a7d1 847 yq-go_4.55.1-1+sid.dsc
+ 754ce9473da95288b8d82e8e696bb445dcf3e71ca6e38280124d8a1e0c74337e 4804008 yq-go_4.55.1.orig.tar.xz
+ bd9705e82980c6852f730f9f7afd43098fce1558db75d0448c53fece2bfa3ecb 1532 yq-go_4.55.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ a01a7e9379aefc223e9db8cbc8fc887e191841ad4d080136ef33354ce23db078fcf126d4e73beba0895dfee5e9caec707d87f28c85ceeb5139ddea446fb9ba8a 847 yq-go_4.55.1-1+sid.dsc
+ 1c5bffdc256b6bcbd39207c03e6c3cfd993975cac6fb12ee9666d2c06a39cc22a63fbe7ee2dac1f2a694d254566923debb0847fce3f50c8d3ec1a6e9df7610a1 4804008 yq-go_4.55.1.orig.tar.xz
+ 35ff77774876735df2c0c03b3600d7efa5f0729fc6c6f75913c1eeb0491065cc6b18f206a42fe29d127b163f1f6f64701d27607492d731e79071b5e6867d2992 1532 yq-go_4.55.1-1+sid.debian.tar.xz
+
+Package: zed
+Format: 3.0 (quilt)
+Binary: zed
+Architecture: any
+Version: 1.33.0-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/zed-industries/zed
+Directory: pool/sid/zed
+Package-List:
+ zed deb utils optional arch=any
+Files:
+ 5fc702709dfd8b76dbab853c6ef40f97 838 zed_1.33.0-1+sid.dsc
+ 5250ce3120f2a38263911c989fb0cca8 71109608 zed_1.33.0.orig.tar.xz
+ d259d13646eff79af0b04f2b1483ab3d 4472 zed_1.33.0-1+sid.debian.tar.xz
+Checksums-Sha1:
+ 10232652f17dcd65d39bd2c1f808b8b70886a346 838 zed_1.33.0-1+sid.dsc
+ 55d2571f97eb54a9896dc31d66b1bff9389dc418 71109608 zed_1.33.0.orig.tar.xz
+ b69ae41dc3367b0eb12cf54972f646fa63fb35eb 4472 zed_1.33.0-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 736840e150285f0143b8d745d0661c282fec6f6e3fcf64f8b4743d9e52d6de5b 838 zed_1.33.0-1+sid.dsc
+ 4d6d6626bb1d9f7630bb18834f87c3b1e4af165daf30353b0ea83a9105502002 71109608 zed_1.33.0.orig.tar.xz
+ f1eb66594d844fc6a378a8a17489b7a408241f55c70b2239aaf5f85dc3451aa1 4472 zed_1.33.0-1+sid.debian.tar.xz
+Checksums-Sha512:
+ f6898dd57bce599a83f0230676bba2835997ec97f720b400fc82c38816150b16ad569e91f72297955c32ec5366ba945486a2bc5ed74890e1ec5862135718092d 838 zed_1.33.0-1+sid.dsc
+ 764ca3b18fb01b02dea6dce965be1034d8815dbaf5ec0520047a924a57f63dde9d220e9d275103ae9c5ddccdfc95c21d07c24f84de7655f5cdb5d760b33306a9 71109608 zed_1.33.0.orig.tar.xz
+ 5e2858f2663b21677dba10b7b2da35432130aea83272d6a4cff1183e086e67bc9bb93e79e37688fe9d9cacd11468c359eba0bd43c135317071b2d0f1146aac5a 4472 zed_1.33.0-1+sid.debian.tar.xz
+
+Package: zellij
+Format: 3.0 (quilt)
+Binary: zellij
+Architecture: any
+Version: 0.45.1-1+sid
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/zellij-org/zellij
+Directory: pool/sid/zellij
+Package-List:
+ zellij deb utils optional arch=any
+Files:
+ 7c0b70287b47326a069eb9e684f879f8 861 zellij_0.45.1-1+sid.dsc
+ aa657ed4532371922e77c125d549775c 8054396 zellij_0.45.1.orig.tar.xz
+ 78e9510356ce69e993028bac11c32083 1536 zellij_0.45.1-1+sid.debian.tar.xz
+Checksums-Sha1:
+ a55a117065f0aa990f4679f36e48d352c0962725 861 zellij_0.45.1-1+sid.dsc
+ 87ade7297dba2e9c4992532717f9b9b3ed77d10a 8054396 zellij_0.45.1.orig.tar.xz
+ d72a9ecf470ba59229d70643c4bda5f537c9f6b1 1536 zellij_0.45.1-1+sid.debian.tar.xz
+Checksums-Sha256:
+ 0ac93bb872acdcb69b0676e7f3c68c6db6c510a26e2e920a4ea7b75fbf178da5 861 zellij_0.45.1-1+sid.dsc
+ e1e0ec5831257c49ba9133bb111f8053aac1b58d76d3aa6f5ae01b3219af3140 8054396 zellij_0.45.1.orig.tar.xz
+ 9fbd4386132beb685eecaa8244958a08618b2b65441910bfa94562478bb8950d 1536 zellij_0.45.1-1+sid.debian.tar.xz
+Checksums-Sha512:
+ a2cf3c76d2ab837b8051730913a7d40650bb3f239fa145c7bf346b7a3efcbc431e7b90ff486deae45f4c4172910611204d645a8ed434dd77a2b542be88e5dc35 861 zellij_0.45.1-1+sid.dsc
+ 81a20bb2aeccb82fff52dd3b5fe38680011c9298a1e54ad7db5619fa53358c615aea8712eb10db7062d8db8c7e7d9a5317db7a9bbe56428e4fbd73de23709f4b 8054396 zellij_0.45.1.orig.tar.xz
+ 6343aae83b69e27c638fb802df5cd30489e9154192e2a60c4498c95d96b80ee2a39e748e2ba6ebed0d1bcaad2c9f351828487537bda899e312b04395a1d17dd5 1536 zellij_0.45.1-1+sid.debian.tar.xz
+
