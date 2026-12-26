@@ -1,0 +1,1624 @@
+Package: act
+Format: 3.0 (quilt)
+Binary: act
+Architecture: any
+Version: 0.2.99-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/nektos/act
+Directory: pool/resolute/act
+Package-List:
+ act deb utils optional arch=any
+Files:
+ b847ec9a647f3e0d3a24f45031894e64 839 act_0.2.99-1+trixie.dsc
+ c8ad0d01753003db0bcc6fe3db982126 6255536 act_0.2.99.orig.tar.xz
+ e44f5ed85740c81e40db4eab976dd900 1536 act_0.2.99-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 0dc6be901f57040aee4b8027b900b7fcf3da8a20 839 act_0.2.99-1+trixie.dsc
+ 338f1d2bd7912c1407646069332c0284cd7ae1d2 6255536 act_0.2.99.orig.tar.xz
+ 9783cba3a8b88545bfa030034bd8e838cbbc8ed6 1536 act_0.2.99-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 9b663a215cdade2becc359e1a27ce89cadf228684686ca0cc7e624b58c0109ca 839 act_0.2.99-1+trixie.dsc
+ 3a1224b64cf66a0f8d4137a1d395cb24708c31b59d4484b0ecf1a327d5b5f85b 6255536 act_0.2.99.orig.tar.xz
+ 7f5d8a10ee94e03dade7f7d1a3d457c1889e0e9e1a9f872583ab7f96478ce7ee 1536 act_0.2.99-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 868664aa5fb97256f8ae4c67baaf93508e68199f561ff47cbdaa20eb958055334a7060fc3b492934584e1fea9fdde74c1fceb28dfa6ec993a5f8c3d6d095c794 839 act_0.2.99-1+trixie.dsc
+ e7f60694acc1359fd5fe86ab578bcf24a07e2e114bf1910d8adbddb46b8b492bac8ca4f94b69bd12a586c50485cff3917e0364d05e877dcafbc94e15509bb6e5 6255536 act_0.2.99.orig.tar.xz
+ 8899518504d5c37b81188925b2941ef1722930a7045bcbf0f469420ab3a3febed0798b1a2636c06930fd0686d144e6de981ea78a47dd99332d80f1f3da4ab189 1536 act_0.2.99-1+trixie.debian.tar.xz
+
+Package: atuin
+Format: 3.0 (quilt)
+Binary: atuin
+Architecture: any
+Version: 18.29.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/atuinsh/atuin
+Directory: pool/resolute/atuin
+Package-List:
+ atuin deb utils optional arch=any
+Files:
+ 16f8f3875cd46770b49f3273fc6f57e9 878 atuin_18.29.0-1+resolute.dsc
+ 3e62e84fb14882074bcf66bf450ae331 21188508 atuin_18.29.0.orig.tar.xz
+ b1c2b546619b52d3e0802be88ccc5774 1496 atuin_18.29.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 139fc615c0d1ced8562e18b7ab0987acaa2515aa 878 atuin_18.29.0-1+resolute.dsc
+ 9e5616f0dcc7b8a4493b45308a2ec162424dc8ac 21188508 atuin_18.29.0.orig.tar.xz
+ b88ed7db5ecbeb0ceb6a3803f63e060fabee70ef 1496 atuin_18.29.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ d4fe81ed277855df189c6e961e7ef4355173a986366c97c67eb1406a031e7493 878 atuin_18.29.0-1+resolute.dsc
+ 34304cacc336846666bc3de71c77ee48677591c2f3d3db2537fa1bd4307f4b3a 21188508 atuin_18.29.0.orig.tar.xz
+ ef0dfbc98cbab0cbd364173adf4ef28dc6c88ae6de62bc61759a8e07f5e4a4e5 1496 atuin_18.29.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 03ab247904ace6860874aa325bc803c831878d31d82ebaa6895d10d02dcae91ffd9f70b82ad94e8992a1d4661c3592a751416738a32ca11e96120593779bdabf 878 atuin_18.29.0-1+resolute.dsc
+ d1e375b52fdc2cce14f0c61ced8bf0cf5b1ac4bb734dbbecdc90b60ba3b2751241cab2bedd8e2454c4494602e8db909d0df83b3811fff4e2b5b2231b72ee774c 21188508 atuin_18.29.0.orig.tar.xz
+ 6e3257af99b7f5bbd5451aec8e490297db5f4fe6f81a81cbf86db6d201e0301c5ad58eb70dee4115ecf5a96d21ee2cccb9d3fa861a68cbdd4da62e86ec316a5c 1496 atuin_18.29.0-1+resolute.debian.tar.xz
+
+Package: bottom
+Format: 3.0 (quilt)
+Binary: bottom
+Architecture: any
+Version: 0.16.1-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ClementTsang/bottom
+Directory: pool/resolute/bottom
+Package-List:
+ bottom deb utils optional arch=any
+Files:
+ a77f7c9e3f49fb94588290b0aa312b2b 883 bottom_0.16.1-1+resolute.dsc
+ f0dd63377d6be65bbb738a2503118d05 1607692 bottom_0.16.1.orig.tar.xz
+ a1d50eb69b4c7d628795f9f6dcadaf52 1532 bottom_0.16.1-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ bd2784d2bd05746997e929c8b7cfc2c834d81ab7 883 bottom_0.16.1-1+resolute.dsc
+ 5977c3e35d71fde73a514e5f397a06d161273e69 1607692 bottom_0.16.1.orig.tar.xz
+ d5b20fd773ed9fd42b6fa479df9e867b920b9ee3 1532 bottom_0.16.1-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ f9dda849d285a9552b8077f63cfd29ce4f554f4f13ea4430ef1c81876e73ca82 883 bottom_0.16.1-1+resolute.dsc
+ 80b95b9482c2d4452bf28ef5c12f29b50b96f1f2b925eff8cf07fc739a4e34ac 1607692 bottom_0.16.1.orig.tar.xz
+ 89bc83aa21a193b9212717bffdf7bc61f7ead426b9ca42427112e4c3fd29067f 1532 bottom_0.16.1-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ ac240fb3ce6a363a3ed1be38da43275420e81c094ae0e2654e9dad40f840a14b6dea5fbbe4e316ed13872a5f12d2c5ed51cc39dc16074854a3f7fe5c975a2701 883 bottom_0.16.1-1+resolute.dsc
+ ac7558b9caa75c2e67511efe5a4f67988943de54d9c5840d037837743367dde6ffa87ce1211c76d1d514ee9d17f924412d59dc0fce5840b2889f73539d46d132 1607692 bottom_0.16.1.orig.tar.xz
+ 44f00abf3337e7c3745f367a8f08e9fb9d6a840c37b5467ec716fb6237a88f9b016b35faf6861b2c709816c03e3391f62c7874b733523db95ce73ea5e4f21acd 1532 bottom_0.16.1-1+resolute.debian.tar.xz
+
+Package: buf
+Format: 3.0 (quilt)
+Binary: buf
+Architecture: any
+Version: 1.76.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bufbuild/buf
+Directory: pool/resolute/buf
+Package-List:
+ buf deb utils optional arch=any
+Files:
+ 9aa34e168e57a0daf36577aa50b12e05 852 buf_1.76.0-1+resolute.dsc
+ 4512589a968679e0d382ebd24492cd54 25222608 buf_1.76.0.orig.tar.xz
+ 409b2de521a33f3c38024166779ddece 4640 buf_1.76.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ eeda986a271e7b28fc34001abeafdc26fa0ae55c 852 buf_1.76.0-1+resolute.dsc
+ f5d551d60291714be0140180f47c197fa8699c51 25222608 buf_1.76.0.orig.tar.xz
+ f50d995d01a4f05938333a0349966d268f7883d9 4640 buf_1.76.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ d2667eccc15e2a66b25405f849ce3dab6b1235c074ef105c9bd7da923b3fe9f8 852 buf_1.76.0-1+resolute.dsc
+ b03de2bd171ea79e03b404ba46f903f0e9b1f9ffd47ed2f165cc407f03599dbb 25222608 buf_1.76.0.orig.tar.xz
+ 8d9f55697e3d8e5b298580d70bb67b6fefec1f0623c3b9a141aa6372a5163e56 4640 buf_1.76.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ d27e9fe50166e98c0dbb495a7d59181fcfdc5aec4036e5f695646bff40b56275dbbc0b35278fa3c96f18e6a5953b074367de4366943de7625f72399779374fef 852 buf_1.76.0-1+resolute.dsc
+ 8a7a7a7c625a2b5b4c848bdcafc60f7c7dd2a6a1e534309f1aea50951333197b60b801b839a348db5f77042ed62e2d1198e736a8b4cb0d23d38bafc30e96c983 25222608 buf_1.76.0.orig.tar.xz
+ 0ddb92e6d0626cc549a03c83ccda7352fb383940f65700d34d23aa6b5effaad17be635e6a73049289cf8347800a077464cd69c1c7eba0cec06429ebcc8d3edac 4640 buf_1.76.0-1+resolute.debian.tar.xz
+
+Package: bun
+Format: 3.0 (quilt)
+Binary: bun
+Architecture: any
+Version: 1.5.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/oven-sh/bun
+Directory: pool/resolute/bun
+Package-List:
+ bun deb utils optional arch=any
+Files:
+ 6a3b30d559eae7d211056e61be0e66ff 844 bun_1.5.0-1+resolute.dsc
+ ccb2c12d137d0d1d1f139acd7217908f 60350036 bun_1.5.0.orig.tar.xz
+ ae2bf81888140e131b40e9d1e7325202 5624 bun_1.5.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 3ac038aeb36e937d0e9731c12bb885051e1e0d30 844 bun_1.5.0-1+resolute.dsc
+ 977ed58cd744b6ab8156910daa131439696f4f20 60350036 bun_1.5.0.orig.tar.xz
+ 543181eb36fe5630c72cf47c0c79d781c017cb42 5624 bun_1.5.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ e7f8da61fe4f39ab8c435c8f6144301ca3edba8af2db29337cab9f47b1b9b048 844 bun_1.5.0-1+resolute.dsc
+ e635aedc46a2dded3b3a1c79ccb0ec35681d4768791fc34be2660ab0a419ab15 60350036 bun_1.5.0.orig.tar.xz
+ e2ee220073bd86a35d6273f6c85a72b5a538f1b880b3e4e0917ff47772ce8c13 5624 bun_1.5.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 213bd7ad59d192d5b8cb229633ba8b8c4b7e13aa6ad75b1327c1b67477a40ec76d195be08e59046e68ae6ba683bdf6a68a17f72fbf59469e37d5db5fedffd237 844 bun_1.5.0-1+resolute.dsc
+ 697ca64ef6a78c76302914f499fe73e5911c298c2703a7bfdad5e33c22691517fac51b312ba987f106fa43b0b849f1276252dad2a6f5a90ecce423dd68330c7b 60350036 bun_1.5.0.orig.tar.xz
+ c6a48d90e65f392f8289e7995b0a12f5c6231b2f278cfa63e122e845449f884d9131f13796ba90a70fcb8f599a8deed1fd1c88c54b9fe7c060a0e6b8b4d50c3f 5624 bun_1.5.0-1+resolute.debian.tar.xz
+
+Package: dasel
+Format: 3.0 (quilt)
+Binary: dasel
+Architecture: any
+Version: 3.11.2-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/TomWright/dasel
+Directory: pool/resolute/dasel
+Package-List:
+ dasel deb utils optional arch=any
+Files:
+ a7a90d2a8aa183d4cd79ef9063ca27b3 862 dasel_3.11.2-1+trixie.dsc
+ e716947f9a5c9752338a421531c165b8 3049000 dasel_3.11.2.orig.tar.xz
+ 5bf91fbb16d97fc64434c47b7246808e 1512 dasel_3.11.2-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 96fb5bffe13446c6760d899fb834184ce893bdb4 862 dasel_3.11.2-1+trixie.dsc
+ bdb76e5e6532100910c27df2afaee39072cc70a1 3049000 dasel_3.11.2.orig.tar.xz
+ 55726f30367e0ec1230f013853c74dcc3ee64103 1512 dasel_3.11.2-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 429025b029fb0036f807d810491f4ea4389bb46d53ce3e9a18d67724384c487e 862 dasel_3.11.2-1+trixie.dsc
+ 2037ca5d1cfe67165b4c54a8530b15557760fea7af735baff7aad9172da7d9b1 3049000 dasel_3.11.2.orig.tar.xz
+ f2993cccdfedfbf9a3afc140738b9b3495b3e31b4185cbdb0fdb6a8c4a36ab4d 1512 dasel_3.11.2-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ e7c5dea226389cbe030a0b55bf567cc91d437e5221473c9f8b13daf0797cc310d0800fab440a2020d6e40fe3033917e0a91434bd346753404c4ec083c477565e 862 dasel_3.11.2-1+trixie.dsc
+ 54fc23130b5d54a33ac09cabcc479658b8382fcfef8f4fb489b85549555f0fd2c81261a195cc187699445e0ff24fc63d8db727dcffca9b8be0736e588fa68b60 3049000 dasel_3.11.2.orig.tar.xz
+ 26d01eb5e1567b3aca3cc644159ddb9ec4ccdf06164bdb6a8cec5b493b0f8ce5616a9c2faacb9b563a64c5eb4187a999d03acbcef5b61a9eeff9f27dee66ecc9 1512 dasel_3.11.2-1+trixie.debian.tar.xz
+
+Package: deno
+Format: 3.0 (quilt)
+Binary: deno
+Architecture: any
+Version: 2.9.10-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/denoland/deno
+Directory: pool/resolute/deno
+Package-List:
+ deno deb utils optional arch=any
+Files:
+ 874fc498cdf9da13c63bac5b5b361cbd 862 deno_2.9.10-1+resolute.dsc
+ 89908d9f672027f18556ef773a2cb1bb 31401352 deno_2.9.10.orig.tar.xz
+ 06922863afc736f92de0f292c0ede5a9 1504 deno_2.9.10-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 9bb88730476eb0528278f1d7769f52eb2a1bbd30 862 deno_2.9.10-1+resolute.dsc
+ 2eaffee3362daf389457966d56065f535bb93c2b 31401352 deno_2.9.10.orig.tar.xz
+ 5fb6463303972c7667c7d68ed660dba337cb0d54 1504 deno_2.9.10-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 996cb5a09ef750c08a17eca9416a19b9f448fe86221f90c69b5c214e827c721c 862 deno_2.9.10-1+resolute.dsc
+ 3258badecc60c5024b7c252daf12ab367d24c3f4a41266f4c9e4ef9c10ee2deb 31401352 deno_2.9.10.orig.tar.xz
+ b33680b102178959e9236da89caff18ad9b01901a0575022ee2cef647db60e83 1504 deno_2.9.10-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ c0e852304e30af4ff35fc6307f8ae4d52516560b7c562e82bb00def628c41f5dd6426b6d64d8a2adcdd1e103a0456b181286ada8d3f693bbf220ddcd0ad9e8de 862 deno_2.9.10-1+resolute.dsc
+ 146e3a03d84488e0d912999e16299f41e345e213b9ddfff6f6cfe946366e7634d4e01f9521645a3bcd2f1e6bb384fe474714d45c7df431f469726bf50176094b 31401352 deno_2.9.10.orig.tar.xz
+ 5f221f821bb241b78da49d95188755045944a957a8e196758a05b21ea5ad8f0e2245759b37ae320ce6d9deced42ecd9c6e62f68fb62263179fc103c5ee6e6ab6 1504 deno_2.9.10-1+resolute.debian.tar.xz
+
+Package: difftastic
+Format: 3.0 (quilt)
+Binary: difftastic
+Architecture: any
+Version: 0.72.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/Wilfred/difftastic
+Directory: pool/resolute/difftastic
+Package-List:
+ difftastic deb utils optional arch=any
+Files:
+ e5e6c48219e57ff62ceb36a4025681b3 910 difftastic_0.72.0-1+trixie.dsc
+ 97601abbe85c7f393193d7702391fe2c 6054392 difftastic_0.72.0.orig.tar.xz
+ 200afbb7a20e081ac9aef5e39454d7a3 1560 difftastic_0.72.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 99bfd3918ac4f64211d190dc1bee318214cdfed1 910 difftastic_0.72.0-1+trixie.dsc
+ 3f62ad38a25647e08e46588deb4e07b7f42aeae2 6054392 difftastic_0.72.0.orig.tar.xz
+ d6f937883be6f9a23f5065ba20743b1441b66183 1560 difftastic_0.72.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 1727cdd6bf4026589d703c31e621950d20cc5ddafd7275164937a5dd0a49baec 910 difftastic_0.72.0-1+trixie.dsc
+ 6694b8aae25969ea808a036ac01074721240067edabf80d0f4205e88af429848 6054392 difftastic_0.72.0.orig.tar.xz
+ e8ee6225b752a924e04c47a352ef07ffbfa0af49600b16f8cce6b453f6c1e92b 1560 difftastic_0.72.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 78ad735d6a3cafd2b20dda1871064d420b78776875ceb38cd00bc66e73afb590003647134181293d009d9afc83378af469789f85e8db4f8c815d5918ee8f355d 910 difftastic_0.72.0-1+trixie.dsc
+ ed63c219d238ac617a6843a21d3dd8d3fb38cd66bdc2d79f443ea716f1cb24da047f4bbdd3d033290fa668677b3f9ae20267f8a7892af12c7d328851db187b96 6054392 difftastic_0.72.0.orig.tar.xz
+ 9cccc3bdb728d1c91a5ffa7dc571e7d7d8247cb6c13206d659c5fe54e059f808747eac37c31730a16fdd55573a730c73f96d44a60d875d737418d14c5521b06d 1560 difftastic_0.72.0-1+trixie.debian.tar.xz
+
+Package: dive
+Format: 3.0 (quilt)
+Binary: dive
+Architecture: any
+Version: 0.13.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/wagoodman/dive
+Directory: pool/resolute/dive
+Package-List:
+ dive deb utils optional arch=any
+Files:
+ 99fd3f6aede439279d81d57e45cae2dc 852 dive_0.13.1-1+trixie.dsc
+ 2ede6672c8387396f396162582071441 3073748 dive_0.13.1.orig.tar.xz
+ cf856591ef4dea8ed4354284e5f981ae 1532 dive_0.13.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 82b1f865022b7703c6f31a476c1857993050783f 852 dive_0.13.1-1+trixie.dsc
+ e1ac8b3ce3eaa306a90f62b14730f6a21d2a2d94 3073748 dive_0.13.1.orig.tar.xz
+ b655c48e32d00305ba91d4f8c348459fc7431a4b 1532 dive_0.13.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ f4a8f4e963af9c1f273ecf3416ee3e5cc7a0e2bce9f54e48c474552ca42883fb 852 dive_0.13.1-1+trixie.dsc
+ ac8075d4513288b156b857c05ae75bc75e2d9dc82a2a8827b32a01b8e9135ac9 3073748 dive_0.13.1.orig.tar.xz
+ 368ea3454f97d02040e2545243c76bbe5d7bd29f30eeac07cd2c01650c310c92 1532 dive_0.13.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 1d73e29f2b211d0183fadb8c83949997eca5780f46133f6d46706c485acfa92517bd26832222fae3d7296028bcdee1a5ba7a862ce85b60a3028df5d52f7b592c 852 dive_0.13.1-1+trixie.dsc
+ 253e386c8f590b4c9839dd03cb71e9d12550d00dfa2d8cea408b5dafbd0e86e839b622549fafa1423f43b3e867fdcf2d218748aa8539f4128e14490147af1c72 3073748 dive_0.13.1.orig.tar.xz
+ 688f98dff1535c802626288631830c123a23f29589447a2993983f3dd557ce7fc147a873a79ed2dde3b73546cce7b8ba923ceb082434b24982892ad1c4f4fff5 1532 dive_0.13.1-1+trixie.debian.tar.xz
+
+Package: du-dust
+Format: 3.0 (quilt)
+Binary: du-dust
+Architecture: any
+Version: 1.2.8-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bootandy/dust
+Directory: pool/resolute/du-dust
+Package-List:
+ du-dust deb utils optional arch=any
+Files:
+ ac630c8ad0025ea5b583116e7ec31307 876 du-dust_1.2.8-1+resolute.dsc
+ cde77bb23442e7e365f2945674b810ba 897940 du-dust_1.2.8.orig.tar.xz
+ 8f9c624004015ef858af53f84d8ba508 4632 du-dust_1.2.8-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 0ba945a814f4fd8a2c1484b1cf6771bca6dba95d 876 du-dust_1.2.8-1+resolute.dsc
+ b63eea1afb39e6471567dea44a68cd5409301cb0 897940 du-dust_1.2.8.orig.tar.xz
+ 470f803c6e7632052a8364648e46533a38b116ee 4632 du-dust_1.2.8-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ d6b297815a5bbdfb32495f2836f6a91a6f873bac4fa3eb61aac57373a2512043 876 du-dust_1.2.8-1+resolute.dsc
+ 68e69e1e68e0f242c90dc5eca5b62befa5e6c1a7eb1f8876c56364abeb8f6ef0 897940 du-dust_1.2.8.orig.tar.xz
+ 822fd7f733e38d300fccc2fbb7507e3295a90ee453ccd7926650a51d17ccc57f 4632 du-dust_1.2.8-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 40264240e8ec003c6c2b1187aa77757d9945d20a669355a0765be284c55708a7195e3ecd270d9a3bd9d8440e6515109e8318570f8617091ac03f893871869c79 876 du-dust_1.2.8-1+resolute.dsc
+ e71b07350ae58cace1eb6d68b32f8c2f9e3e5afd7ed73b73b22b1f41b23c977ba705f96968a493c34c6a24d14d5ee513354dc45601d0d39ffdf5fbef202c093b 897940 du-dust_1.2.8.orig.tar.xz
+ 66f6e115bf1a2efbd8e2b1caa9ef4f80a8026ac34c008b9755226872a2a97558630132b26f0923b82af701f1620158d63a8f995d3719bfe48d41f2e6a58b99d1 4632 du-dust_1.2.8-1+resolute.debian.tar.xz
+
+Package: duckdb
+Format: 3.0 (quilt)
+Binary: duckdb
+Architecture: any
+Version: 1.5.6-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/duckdb/duckdb
+Directory: pool/resolute/duckdb
+Package-List:
+ duckdb deb utils optional arch=any
+Files:
+ 0c4ff59e79b539c2aba0822ed9183a5f 873 duckdb_1.5.6-1+resolute.dsc
+ ad4a47846be5e4ecfe100bba77c520d4 14734172 duckdb_1.5.6.orig.tar.xz
+ 3440276371af7fa5454d65aeaf6089aa 1504 duckdb_1.5.6-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ f4a38f5b89e78350cf2ef58ab968f5849fbdf68b 873 duckdb_1.5.6-1+resolute.dsc
+ 8cf4527eea04fa71482825a23fb7efc725b2ba3d 14734172 duckdb_1.5.6.orig.tar.xz
+ 5cf214006a350ff5d962ae68c8bb39af22e4ffc8 1504 duckdb_1.5.6-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 5508ac350c84e13f75e65c0b475bdf1f84fbafb886fbe94d70935d5888053f12 873 duckdb_1.5.6-1+resolute.dsc
+ f3447995c7ecb38f43ae783219c478ac81395fc305f493be4465d96f35104793 14734172 duckdb_1.5.6.orig.tar.xz
+ 809f1e36bd4d0c3a3ec9a036628e800457fbf632b1208038cdc43b1cb0a21f44 1504 duckdb_1.5.6-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ e20766f2a56afa852b820fb08e559380441e6f0de4c0aebf38f97009f47836671405c79b3cc3a47257e990cd6ce5d791c2a0020a072e5ddc98a43fbf9aabd8a4 873 duckdb_1.5.6-1+resolute.dsc
+ 129be9a529b4a06595d07d1b58fcfe3d5a1d605a6a4567dbffc77f27be5a87188793ee49573b37cfcad9bf4acc3481fcea7b9e2ffb48cb7e02cb03302cc9468a 14734172 duckdb_1.5.6.orig.tar.xz
+ 57558edfd180952f003f3fefce12941bf6bd8c1e6bee189ee73cd03ca3d7f04927612263ff572771d42e5ffc28db4cd3a6e3e2d425d830fe9d7295f8bcf757de 1504 duckdb_1.5.6-1+resolute.debian.tar.xz
+
+Package: eza
+Format: 3.0 (quilt)
+Binary: eza
+Architecture: any
+Version: 0.23.5-3+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/eza-community/eza
+Directory: pool/resolute/eza
+Package-List:
+ eza deb utils optional arch=any
+Files:
+ d2ba3ec54b4ed56e6c92bc0334ac619a 851 eza_0.23.5-3+resolute.dsc
+ 54552fc8935a845a0cd4f7dd06b7ce1f 990064 eza_0.23.5.orig.tar.xz
+ e38e5127ba2bb45699e3e4da2b94deb6 5476 eza_0.23.5-3+resolute.debian.tar.xz
+Checksums-Sha1:
+ e3e05301ca7e4ede9c26f571aece4d0e35a1dc7b 851 eza_0.23.5-3+resolute.dsc
+ 218af2ed965a084a807778b4846c68cdeebbfa5c 990064 eza_0.23.5.orig.tar.xz
+ ea7a00e0b482587497fadf57bad0008ad1ea8fdd 5476 eza_0.23.5-3+resolute.debian.tar.xz
+Checksums-Sha256:
+ cb7886be3f6cb93e7bcaecd27245731d864e21162a571fafb3d084da92677255 851 eza_0.23.5-3+resolute.dsc
+ f9f453250c78ac468cd085804d122321280abc32b426bb8abfdf65cf11745034 990064 eza_0.23.5.orig.tar.xz
+ 2de0cec5814fdae70ccd722b016011dcd06ec884c60db0e9c1b41bfced1192ba 5476 eza_0.23.5-3+resolute.debian.tar.xz
+Checksums-Sha512:
+ 0c4787304f468437bb8fc08627e595692d7f1b4e781b43703235c92b7c63de9fb2b836e8587ee685f9fd96092e6f9e87df1dd3ec7886a306bbbcc0fc5348a210 851 eza_0.23.5-3+resolute.dsc
+ 7dd0ddf5d1f4448eef90281cb36fb535715c007ac4305e1452a0899dd94f06c82daf79c64d4f35184ddf5df3561d99fe066f49c662f39eab5100ef820b52776c 990064 eza_0.23.5.orig.tar.xz
+ 4c412b2c5d1a328da740da158ee7c6b1174f0d22b5f0fc31196ab54cf5c31b74430a5839f536393b6e489c576732d361bd5408665e71bffde5ba2c7cc94b17c8 5476 eza_0.23.5-3+resolute.debian.tar.xz
+
+Package: fastfetch
+Format: 3.0 (quilt)
+Binary: fastfetch
+Architecture: any
+Version: 2.73.1-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Directory: pool/resolute/fastfetch
+Package-List:
+ fastfetch deb utils optional arch=any
+Files:
+ 84b149e60866767cb7043e6c56d8ce50 911 fastfetch_2.73.1-1+resolute.dsc
+ f5e37df12da4fdbffa087f736fa07119 934596 fastfetch_2.73.1.orig.tar.xz
+ ced7481d3ddba93df958f7d725d32ca3 1548 fastfetch_2.73.1-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 3f564b9ae65d116f90e8e05a9b525ead6a8b2ba0 911 fastfetch_2.73.1-1+resolute.dsc
+ e7fd1a928860b3ec84bec8eab82e00c6a8fdaf58 934596 fastfetch_2.73.1.orig.tar.xz
+ c5995ac6dcd366ef1bf045a7554733fd9d1f1515 1548 fastfetch_2.73.1-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 613dc4597119332b5490e4657f55d57816a6b24523eac69fbac68467c174bd47 911 fastfetch_2.73.1-1+resolute.dsc
+ 66b0384f6b6f1d8272be03c6b2c5c3cd6e34c43b4a4bf5361ae8561a598f9a21 934596 fastfetch_2.73.1.orig.tar.xz
+ 2b2bddc9a5929caedf4e9ddef85c81cd3f54dcc6b7d5388420ea27eca615f206 1548 fastfetch_2.73.1-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 6fb4599e56d252a07abdfb85bf856f7a54c56ea93376c601f5e18d1966c07f3de9ab908c6f1ca8bfe0356cf52dbcabd3dcdef2d5d2effdfc03474e1bdc620621 911 fastfetch_2.73.1-1+resolute.dsc
+ b7c4144c146d1bb0bff7f002239c21e35642cbb5d22881c89723f8e6ede0f148376339f20cfac2a2a0c3e79b7ea3ef87c4c6a87a5ddf7f754f8d561c3ddfe655 934596 fastfetch_2.73.1.orig.tar.xz
+ 8dc2a861650e872e9b6fbf84a2662421e9108a9a8e37f9bc33f24733eeb5020468e514bb36a279ce9831088aeba5f1bd6e99a83ec6789e071022a65b4eccc18b 1548 fastfetch_2.73.1-1+resolute.debian.tar.xz
+
+Package: fd
+Format: 3.0 (quilt)
+Binary: fd
+Architecture: any
+Version: 10.5.2-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/fd
+Directory: pool/resolute/fd
+Package-List:
+ fd deb utils optional arch=any
+Files:
+ 4bcfdaac75d6a926ce0db85970b52f4d 838 fd_10.5.2-1+resolute.dsc
+ 0474992702f0462a321b63fd88e571d3 1274196 fd_10.5.2.orig.tar.xz
+ 781f4a0cb6fe74491375c9ede3646b77 5052 fd_10.5.2-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 1f73942663b1c7eab1c836f656164ef39623f4c5 838 fd_10.5.2-1+resolute.dsc
+ 6f4e24f4ef8d44f93dce243ec348e0d7b850fe2b 1274196 fd_10.5.2.orig.tar.xz
+ adb18d8c6f149f57b3383c2d951375a739c31de8 5052 fd_10.5.2-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 4f2d3f396c52d19e6c84d9256936f8ce1d979b7f5f72129c4d6dedc5a87948b3 838 fd_10.5.2-1+resolute.dsc
+ f1dc53e715c4dcc67a01c8c8faacb7782a69026efe29d3673419cba73269a9f7 1274196 fd_10.5.2.orig.tar.xz
+ fe74a0dc662a5ed438ba2754583a9bb9a5d7046f142716f9d2bdf4e4e2749625 5052 fd_10.5.2-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 81de23d69ca9c946de82677fb846eb3cb2b12e534115f2c8bde5ad44bf6054cbf1189a44ba39c2985c076e7ec97b7ad22bfa0209dc4718b8631ba9c0501f2e78 838 fd_10.5.2-1+resolute.dsc
+ fe7803f6d4f31b53ce267de9c29095a0fccc74fb1d7e8a211bc41ed8a3bcf72187e1d7b6416399261e264e0c9eb7e35a57804a11c7520f08fd60dc4a1b02c968 1274196 fd_10.5.2.orig.tar.xz
+ 8ff59ebdb067c6ae7a968043e32bbda8d0c9662cc0f00c50d6d970c4ce3adf51479c80b65f7d37f20fbdc136173aa59e737f47b5eb1ebe47ebb29d70b92ffa82 5052 fd_10.5.2-1+resolute.debian.tar.xz
+
+Package: fish
+Format: 3.0 (quilt)
+Binary: fish
+Architecture: any
+Version: 4.9.3-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fish-shell/fish-shell
+Directory: pool/resolute/fish
+Package-List:
+ fish deb utils optional arch=any
+Files:
+ 327f5cf27a5cbe4a01443b0a9517cf40 860 fish_4.9.3-1+resolute.dsc
+ fd941ff8dc98e8a932cf23daee004552 3216356 fish_4.9.3.orig.tar.xz
+ f0f2936e8faac02837aaf45a45935b73 1300 fish_4.9.3-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 52a8c2237fb1567596d7c1428e7dfe0688a75694 860 fish_4.9.3-1+resolute.dsc
+ 0304d271135dcdf919104002ff4f428484b180a4 3216356 fish_4.9.3.orig.tar.xz
+ 4d2c77edd99663bc45457ece1efa2ef4e155539f 1300 fish_4.9.3-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ f9f9386e812608aae60ee6284ade54085b86316d67ea98fbb9c4a905ff36b29a 860 fish_4.9.3-1+resolute.dsc
+ 522fe794b1f0988555cee2b84f4db0be52810bf8e85727a24c90999c07a139c7 3216356 fish_4.9.3.orig.tar.xz
+ 9da2ee8626f5bf0c214967adf70c8a6619716580857639ff3fa1c768fb2569cc 1300 fish_4.9.3-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 236a681872067aae6d2b95ddf949ea007ad56904ad2be42f66ea140ad51298ee7683638357196c64c9360e249f4a7e9fd176d2ec781fafe8381f55860a96c0bf 860 fish_4.9.3-1+resolute.dsc
+ 5cb1f2614d38169a261007e9c2e944f5eb56ed2ccccdfddd3f457a3079948910ed5b9f11fbe354db362c31d2b40d2a2f65c9d7c91ef41841e94d5af94f4ab278 3216356 fish_4.9.3.orig.tar.xz
+ e97a9d2c17ef771931a7eaefb4c1044aaecf8b4e60ef538be9cd3f5895f1d68dcaf9d9393b8550a82f0d47a0b7bc496720a6624b6972f0dfb914e9afacc7dcfa 1300 fish_4.9.3-1+resolute.debian.tar.xz
+
+Package: fresh-editor
+Format: 3.0 (quilt)
+Binary: fresh-editor
+Architecture: any
+Version: 0.5.13-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sinelaw/fresh
+Directory: pool/resolute/fresh-editor
+Package-List:
+ fresh-editor deb utils optional arch=any
+Files:
+ 95f74529a37668122fb98b261f3aa938 929 fresh-editor_0.5.13-1+trixie.dsc
+ 9263f230a5eb13430e99c9b9eff9e40d 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 62486c130f31f0417d36904a8f53a517 12236 fresh-editor_0.5.13-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 6fde77a0ce5459b2028e78a78f021df1f1775fc1 929 fresh-editor_0.5.13-1+trixie.dsc
+ 57af51481c48097e09395a3546a4ffc547477203 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 164e982068773504600edb56772ffe4e98549bed 12236 fresh-editor_0.5.13-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 554c10d8ce8e2ca5b462b04b4ecbc3a2b7c92309f61829480b7b0ff5a140e8a5 929 fresh-editor_0.5.13-1+trixie.dsc
+ b62fbfc891a522ab5a706a9b649e2aaae81d7222f26a10071093fbae5932b345 17263272 fresh-editor_0.5.13.orig.tar.xz
+ d26a7a58b23949f30feb92b97090e69ae12a4492e22d61f3d213b9383e6a5afe 12236 fresh-editor_0.5.13-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 2227caf7721fa384694b7e22391a6aaf4d46559b14feab42c92336128fd034359e82121ec394bcc84ce4c8ece209b1c6690c90d1f53285edd80a68c9ebf50eb1 929 fresh-editor_0.5.13-1+trixie.dsc
+ 067d6bcd12d50ba7818d6b084a4dea15e742f957cc4aa355bcfecdd2ef41ece12d4f9dc9b4a9979293626b993dc6a4eddb1e5760ea496accd8454ab7c0c46c50 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 35182b371b5d4ede2a2a4f55db016d2ec841c165db99271b519b7292bdb55255d0b2a768f1ba355a34f0f80366b16f7b2e785f744779b0f4509665dd473786f4 12236 fresh-editor_0.5.13-1+trixie.debian.tar.xz
+
+Package: fzf
+Format: 3.0 (quilt)
+Binary: fzf
+Architecture: any
+Version: 0.76.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/junegunn/fzf
+Directory: pool/resolute/fzf
+Package-List:
+ fzf deb utils optional arch=any
+Files:
+ 7a3ba5b6a173cf228e0e14487eb8ec8b 849 fzf_0.76.0-1+resolute.dsc
+ 452d972314f6cabe146933b480769af1 1825084 fzf_0.76.0.orig.tar.xz
+ c287db258bd26869b773e1156233de1a 1512 fzf_0.76.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 4705cc016efc858844576342bfe4bc0bf1548359 849 fzf_0.76.0-1+resolute.dsc
+ e8a57029a36fe85ab08f7b8f113845dd2c921d51 1825084 fzf_0.76.0.orig.tar.xz
+ 4a497adb713bf78793a745a543e66bdec49694f5 1512 fzf_0.76.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ e8882712ce1ba0c7d78bd399340ad67c1932b0df9f13e60f81da43cc2ab1240e 849 fzf_0.76.0-1+resolute.dsc
+ 3990f72eef963c98f40c410282cd4a2def96b78bee44285ad3a374291a7f2690 1825084 fzf_0.76.0.orig.tar.xz
+ 26f7255e25ec650560952c604bed1c08f6749b1709791172606e55ee5556941e 1512 fzf_0.76.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 7bc4e9f6eb9207989836038faa694e44e0a5cbca2714224831f1d6af8aeed794fdbfcaf5c7b47f718f83560c6de05296507cf2f72f5a3c58cbec0cdcfe58f98f 849 fzf_0.76.0-1+resolute.dsc
+ 94433f3eb196f782bb391ba313c6587133bea5d5e1fd4058fda98e9859499572794dcb1c38d1ffeea65bb9720f82ce54c4154cf9cef918cdeb7fc40690a1a059 1825084 fzf_0.76.0.orig.tar.xz
+ dd2bc02ffed5333422b275ffc6b5ae428971b6b5e2af19280039e257b857681326d4063097e97beccf93f59e72ec579941fabac63ff2159a6cb7a3d7451a5d38 1512 fzf_0.76.0-1+resolute.debian.tar.xz
+
+Package: gh
+Format: 3.0 (quilt)
+Binary: gh
+Architecture: any
+Version: 2.108.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/cli/cli
+Directory: pool/resolute/gh
+Package-List:
+ gh deb utils optional arch=any
+Files:
+ 51dc4e1843265b38e22db9e13ec2c861 837 gh_2.108.0-1+trixie.dsc
+ 22bc1a1a65de88dfdbcffa437e238c32 11064616 gh_2.108.0.orig.tar.xz
+ cc97626ec22050cd52e85b46323b4e7b 1504 gh_2.108.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 5e9b56a1a6fb1ee380fb07d062247fc02a3d2a1b 837 gh_2.108.0-1+trixie.dsc
+ e760056ab05396cd2f12aae9c74f42ecc7a7453b 11064616 gh_2.108.0.orig.tar.xz
+ bfe52e154169524cc2b1469108d7f288af2b4943 1504 gh_2.108.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 39746688e70edfc0440aa65112b2a0a53d675732fec324816a745f2276641069 837 gh_2.108.0-1+trixie.dsc
+ 8e1b29cd5acb4b7b700d759ef002ae3837089af4b2e60686562893fbb40f0ee0 11064616 gh_2.108.0.orig.tar.xz
+ 1d2b0095f584a23db72b03b07c344e1179a5fd4e222bb2f35f1cd291a467e2f4 1504 gh_2.108.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ d21f67c085ec18c102220ac86002be5c1b617749504c5be942aae8181baf2794247b96fb2d7c685096d4c1efa0470f2f59a172b365bc1135a1aa5c930186ed55 837 gh_2.108.0-1+trixie.dsc
+ bf3d47d2646c33432fdfea988c2837c002c1f1085637ab73328bbdd7a82a2bd8ef5cd3fcb3f928577673ab8f79d222cc1801dc675c5b3a63feeb2da6068f68d2 11064616 gh_2.108.0.orig.tar.xz
+ 78feceb81e5176aad9d88518fed30ed3f4da8dce50b69bef67a8cefb5d67228607b9cc2354ac1a2938d30ddc5f63f5f81c97ef0e248be6aa8a22dcdc2f78371e 1504 gh_2.108.0-1+trixie.debian.tar.xz
+
+Package: git-delta
+Format: 3.0 (quilt)
+Binary: git-delta
+Architecture: any
+Version: 0.25.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dandavison/delta
+Directory: pool/resolute/git-delta
+Package-List:
+ git-delta deb utils optional arch=any
+Files:
+ 8d926b1cfdd3bfbf5d9d925cad04995d 907 git-delta_0.25.0-1+resolute.dsc
+ 9094f21a5c589367f032dab76d8bfa40 6417172 git-delta_0.25.0.orig.tar.xz
+ eca58d6451f279bf7d01fdf6f699ba2e 1500 git-delta_0.25.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ a2fc10e5a0fa32aef83ab8f4704f36c751d785ed 907 git-delta_0.25.0-1+resolute.dsc
+ 265ba47477f5efd693398b4c0529c8bb27a61cae 6417172 git-delta_0.25.0.orig.tar.xz
+ a98bf2151fa60737a929dbc9902e5aa23a4fd1ea 1500 git-delta_0.25.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 8995ecd487d220a9490db16f5bc7198c1213331b5575f5db84bfd676883be689 907 git-delta_0.25.0-1+resolute.dsc
+ c2c14ed6651c614e440f7d9404303812f0fbcdfc393e5e28287e012487b1d0c7 6417172 git-delta_0.25.0.orig.tar.xz
+ 01982be369c769b9555297b542bafb5832805cbf2335f37357b307c7bfaf5cd7 1500 git-delta_0.25.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ d6f786bdac933295176a9a4995429c78e20456648e6c63a62edf1db451006691d877131a185504873bf9b990f6fcf0a8b8996a728a7f316d789da41e56410a88 907 git-delta_0.25.0-1+resolute.dsc
+ 46be572184ce98993a6ea3fee0af50b06a9810481b65c0912b2233fe6da1d13f3cbb6c20e6c9d1692561f51309c727ea8a9ed348e4bb331502b0caaec208d7e8 6417172 git-delta_0.25.0.orig.tar.xz
+ 6b1b25f72c15d907155fd4fd18a4b59c47e255c06fc5e71f68623993b02b65e88e8f40c6927e2021ef0d5ea0720cfa27da37ed4cf05c1754dcfa5231e7a626d0 1500 git-delta_0.25.0-1+resolute.debian.tar.xz
+
+Package: gitui
+Format: 3.0 (quilt)
+Binary: gitui
+Architecture: any
+Version: 0.28.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/gitui-org/gitui
+Directory: pool/resolute/gitui
+Package-List:
+ gitui deb utils optional arch=any
+Files:
+ b5288e18cfdd7e46e693436284e2172c 862 gitui_0.28.1-1+trixie.dsc
+ 196477a63be033085efad1b2930ea219 5410300 gitui_0.28.1.orig.tar.xz
+ 7bd6e9dee8771144927457e6f914a85c 1500 gitui_0.28.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 39759aa15983e9a111c87d279a95691b148a717b 862 gitui_0.28.1-1+trixie.dsc
+ 1310de9399d8177f6841532b7cb1a12fb077052c 5410300 gitui_0.28.1.orig.tar.xz
+ 901d354b55794670410a1449c55a485a005be74d 1500 gitui_0.28.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 870ae34ba1083e9390ca02baedc9b3639e1b783e8774180b0cad44ac3940ea2a 862 gitui_0.28.1-1+trixie.dsc
+ 65d069197b3d88fbcfc3af3e7d6c377f73fd07516acee7b0d7c79a3988cdc68b 5410300 gitui_0.28.1.orig.tar.xz
+ d3448830c093855807d8e56a7bf72b6816858e8e92e3175c10af04668545702e 1500 gitui_0.28.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 6107bc60d6a941ed57dbecff8cfb6d8170e1ade3228eb29f686734f9073839a67d1e258598cea59fbbeb23b8cdc14d190c1929ac471df03382ab767f6a16c96f 862 gitui_0.28.1-1+trixie.dsc
+ 13d1af268168e0964ec587dcb5b34e8a583360b8ea69b807ea04583007de839352c56fd4d2038a53173df022f272f5c710ada5907522d71388f3c9947ca502ac 5410300 gitui_0.28.1.orig.tar.xz
+ fdc1c6ecb0a4c091ef6c04cdc90ea339a0d77bcb10b3f215813dae4b9ad86fe544f1eccdbb11979705b3fc0044d57d4f0692e42c8bdf6a10059beebe9ced8bf2 1500 gitui_0.28.1-1+trixie.debian.tar.xz
+
+Package: gum
+Format: 3.0 (quilt)
+Binary: gum
+Architecture: any
+Version: 2.0.2-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/charmbracelet/gum
+Directory: pool/resolute/gum
+Package-List:
+ gum deb utils optional arch=any
+Files:
+ a2841912ae4de03f2b4f4f2340763234 839 gum_2.0.2-1+trixie.dsc
+ acd2847071193b9e2d50bc5068e65a77 3716380 gum_2.0.2.orig.tar.xz
+ 9bf85c4b892d02ab5a9f5c5921c88cf3 1512 gum_2.0.2-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 557939a7c43190dbf403a96d5aed06c8eefddf22 839 gum_2.0.2-1+trixie.dsc
+ d85da27594f39310992cee10080070a93c619362 3716380 gum_2.0.2.orig.tar.xz
+ f0f37975bcc91205f25d5ebf8ddd6f68d9f4a760 1512 gum_2.0.2-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 325fc077e1d31295b29464b4bd661993503c96a0fc685424bd6f17e905194047 839 gum_2.0.2-1+trixie.dsc
+ 27ffbd26418ce73e609076de00198144075dd40d7d33d8dfdbb358b02e7c607e 3716380 gum_2.0.2.orig.tar.xz
+ 81e33acfb1950c489fd9f2f1bc80cceada15daf25e9cc7eef5e1cebd6c96aa74 1512 gum_2.0.2-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ bcbfa3ba0732d02adeabb88d0f36903bf38eb348d13dcb2b36fd0c42ee9236d90701866c61ef2daab239fd3f34e572070703c802bbfade07197ecb9afabed7ad 839 gum_2.0.2-1+trixie.dsc
+ 8ef8723f7bfa6b0bf88f06c182f4a4c383eefda75dc5a60a63cde7224a4acc7169bd899d448aa26db0164c35c8a0bfe4eff080c20839f4faa8b74748ef6443e8 3716380 gum_2.0.2.orig.tar.xz
+ 75838a800bd858c307156a2e73e2e68e65c0ea21c486f93ba5981e880e0dde7bead4dff7a288f7a621b9ed34da8e417b9f8679ae2dbf0353789f51a81105fa30 1512 gum_2.0.2-1+trixie.debian.tar.xz
+
+Package: helix
+Format: 3.0 (quilt)
+Binary: helix
+Architecture: any
+Version: 25.07.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/helix-editor/helix
+Directory: pool/resolute/helix
+Package-List:
+ helix deb utils optional arch=any
+Files:
+ c0f6a0dfe7f4cb8412efe39644a46d26 875 helix_25.07.1-1+trixie.dsc
+ f1265595f268a9b3b6e7188bcaa44e19 16626744 helix_25.07.1.orig.tar.xz
+ e6dfe7e0cf4bde8a7fd183a950d6bef6 5944 helix_25.07.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 14fae9850df6c62ecadefaa0c42c65843d37a227 875 helix_25.07.1-1+trixie.dsc
+ f5b72284e8e8dc920109a04c63a4c1ba8e82902e 16626744 helix_25.07.1.orig.tar.xz
+ 7291703209fb9225f83bda247c1a701f5b677999 5944 helix_25.07.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 4bef1377c7489d5a4a5b5df107e3e22a5a78911ebf32ea1fdf32830521d0cbb8 875 helix_25.07.1-1+trixie.dsc
+ 48a5f56b2107e64bf97d98d2252906864422e47b5a1af200f8d71ffd61a47cf8 16626744 helix_25.07.1.orig.tar.xz
+ 05d6830672aebb7bc125c46f098055484503c995d40e1db9e5a9513d76051223 5944 helix_25.07.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 7fd51595305c2c7b01aa05391388a931edc40e9a4784e47b32ea0eeeda4d5bc873bca2974afcd6f823af167e29ca9518f3dc04cc5f8926f81872163d90166f40 875 helix_25.07.1-1+trixie.dsc
+ 2124c182824b82d7de4369123dbc40c53ccdd0c7c3aae5dafe3e7b6958216c9313fb933e60ab07c558393041ccbd122ecce6bdd52365c74eca3c3b03092cb9b4 16626744 helix_25.07.1.orig.tar.xz
+ 7def73e5fb22c508db6716c911a35fa3d57866c8f570fd7545dcfc8700764c227cd6b9468feb2a672b44282d9637de155d84ca1afe4bab0455c46e9b7cfb4372 5944 helix_25.07.1-1+trixie.debian.tar.xz
+
+Package: herdr
+Format: 3.0 (quilt)
+Binary: herdr
+Architecture: any
+Version: 0.9.5-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/herdrdev/herdr
+Directory: pool/resolute/herdr
+Package-List:
+ herdr deb utils optional arch=any
+Files:
+ 124da5db882cb5ec6a525dc93d62b332 862 herdr_0.9.5-1+resolute.dsc
+ b90306ec4085a8ce9af8e9d585e9f551 7509304 herdr_0.9.5.orig.tar.xz
+ afc8203fb03e17e944d5f5929a1c54f7 4632 herdr_0.9.5-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 05f6c20fb9187181bc38587768096ed46fbba481 862 herdr_0.9.5-1+resolute.dsc
+ 2008893f13fa1dbb596abc9e1f07d18c42ef7177 7509304 herdr_0.9.5.orig.tar.xz
+ d23d70ba987f7723a28f3eea1bae49fe8ac04fbc 4632 herdr_0.9.5-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 3d7ee505a38f606173bfa8108d6afeabac183926553f8bac2a26f2ea177f09cb 862 herdr_0.9.5-1+resolute.dsc
+ 0256a692ae2ac32bf45eede3fd359757726fac74b4319aa7847bcc29486a02f8 7509304 herdr_0.9.5.orig.tar.xz
+ 5da70a8a8de83fed1f653a71914f88e8e2e24d675f5d3be53a6d8fe27630b28b 4632 herdr_0.9.5-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 6365886c99381ddc8ad7b55fafcf9a06ba9f913aa8bd92bb588d62e89444722304dbe9d90add58ff7eab44f781bb9ed4de6a3c764dc7c49b5902d16d336ab8bb 862 herdr_0.9.5-1+resolute.dsc
+ d9283fcb665ec9d599efe309bfb62ed08b3ec699da960f2421d351cfa35f9c4cf87c486ddb3c2fd77daa5b177575a2f533945391a9f88dca35f18ada25542d93 7509304 herdr_0.9.5.orig.tar.xz
+ b3a8572251382c3c2205c24b56890748cd86e719effbbe93c09e8c07cfbc7455931c39dd5de9f5a7398ad39a7e6f61d7ef9023342d886cab7a39bf49f6a4f667 4632 herdr_0.9.5-1+resolute.debian.tar.xz
+
+Package: hexyl
+Format: 3.0 (quilt)
+Binary: hexyl
+Architecture: any
+Version: 0.17.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/hexyl
+Directory: pool/resolute/hexyl
+Package-List:
+ hexyl deb utils optional arch=any
+Files:
+ f7cf231a7920e34303aac38b11349df0 857 hexyl_0.17.0-1+trixie.dsc
+ aded8e65d4faf9f64eb01372296600c2 426480 hexyl_0.17.0.orig.tar.xz
+ c1a635d7b91127b0ff013b099e1e1f8b 5044 hexyl_0.17.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 4bad1f18985493d685f837e55704aa4cbe485626 857 hexyl_0.17.0-1+trixie.dsc
+ 9eb039c1656092373c46223e1def0ef0e7871459 426480 hexyl_0.17.0.orig.tar.xz
+ f8f8650e7ba2d9abb3a2df89808c1296c2df89c8 5044 hexyl_0.17.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ d1577865572e0dd58c9ac40259827162249193eb12778d3a9539d078232a0301 857 hexyl_0.17.0-1+trixie.dsc
+ b5b1d9627cee4c43eb426992e07f3aa6f23ed64b0e7047b06e6a8db768878977 426480 hexyl_0.17.0.orig.tar.xz
+ 494ba4c22c9c062eb4e964257e294e6034f201b26f0f5f07e1eb9cc6251e678d 5044 hexyl_0.17.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 733779a9e57fb7f1762ac33af976eb4893fb3dc740ca16c924209db7f2de1dc3e2ee2a6616e865b0b5bd89c1f6b836ffb26083e5d3364a18582a19892823f514 857 hexyl_0.17.0-1+trixie.dsc
+ 2e9ca6f0ae52a475c2ce89c8f05cdd6636d1f81d647d7d7f4b4421825f48b5a187b8a758c67e0833a84adb07cd089420661b97848d9e4e2e578e4fbb81d87921 426480 hexyl_0.17.0.orig.tar.xz
+ 5ec47905443bbce6be9b553983057974a2078fdddea64a467fec8e2c874886eff6a20987f6fa7b0f80087d90643616c30a921df8271e381e91447e90becb7801 5044 hexyl_0.17.0-1+trixie.debian.tar.xz
+
+Package: hyperfine
+Format: 3.0 (quilt)
+Binary: hyperfine
+Architecture: any
+Version: 2.0.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/hyperfine
+Directory: pool/resolute/hyperfine
+Package-List:
+ hyperfine deb utils optional arch=any
+Files:
+ 851edea7f2826aee325b80b3601f2569 898 hyperfine_2.0.0-1+resolute.dsc
+ 63d5e6fabd9b0f654a27e5aa7c2bbf98 516428 hyperfine_2.0.0.orig.tar.xz
+ fc5d4bfd7e8e17e318b73adedf0fa644 5088 hyperfine_2.0.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 92f30b5da1419499887f277bb0d625b61a0eef50 898 hyperfine_2.0.0-1+resolute.dsc
+ de01c1c7f870d48186f508f76700a868ebeaa248 516428 hyperfine_2.0.0.orig.tar.xz
+ 0f8310be0734ad96ad9edf676b91bb69d24d7b1e 5088 hyperfine_2.0.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ cf7061556e45dfb9c77b2f33a4aa81768c41a08f6f2d15a0214d46b5c8b03769 898 hyperfine_2.0.0-1+resolute.dsc
+ 34541ccfb2fe402dcdf1182a1658bb986a62a206dd91e940ce51680e9effd90b 516428 hyperfine_2.0.0.orig.tar.xz
+ b14c18b67eceb3b2bd6babb4572241f4722f42d5b0de87d1162931d97d988f8b 5088 hyperfine_2.0.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ d804c5be4fe4511b4dc592f1ed3d11a7e1473ec62b245923eff8f422c0a3837e4a9d84d81feb30e9182607b6d1d5f6afdb23acfc06e971e071994808c47d5800 898 hyperfine_2.0.0-1+resolute.dsc
+ 5ed1e1c001002793eeb504e6fda49dd145228b539a2b98d782c0c00352ea8109fb23bdef216a29e5646f1193ab281e0a500e96f5e39bc2f0eab8b12a20838f3c 516428 hyperfine_2.0.0.orig.tar.xz
+ 83a9fbbd6dc41b9bf43fa515007390076b8260c61a7f87f6a02292785275fd4e4e59b762a2c3aecfdf23ee87a8139288cfa034713aa398c9a49717d19e5bba17 5088 hyperfine_2.0.0-1+resolute.debian.tar.xz
+
+Package: jj
+Format: 3.0 (quilt)
+Binary: jj
+Architecture: any
+Version: 0.48.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jj-vcs/jj
+Directory: pool/resolute/jj
+Package-List:
+ jj deb utils optional arch=any
+Files:
+ 1c859ee252e8f4c673d179b3a1e44c05 829 jj_0.48.0-1+trixie.dsc
+ b98bdd7095778fa255e5beb3beedeb57 8341312 jj_0.48.0.orig.tar.xz
+ b14f7f83fff9ec67ec2b1406ee3e9770 4628 jj_0.48.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ f9c76b746e85b181ed4abee1e1214d3f2bffa301 829 jj_0.48.0-1+trixie.dsc
+ a6b40559477a91ad0593dbc1d39a6008381dbaca 8341312 jj_0.48.0.orig.tar.xz
+ 26543ad8d2cf2fac61eedf59f6b4046c85ee57de 4628 jj_0.48.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 919445b451c3ce73cef5d0ff9a11271efd79b0d125845fbd9d139cb2e9c57459 829 jj_0.48.0-1+trixie.dsc
+ d8841e6bc49953abe355a6d2f6a41e0e364888b757d7d4ec402712287d01c53b 8341312 jj_0.48.0.orig.tar.xz
+ 5ced6c07ad8fff0a82cec7565d5c10c34890b676d3935c9887399c46b10b18db 4628 jj_0.48.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ b3861585a56fd85cdedbd3445d47ec83ab52c62cae632f2287d69875a435e18cb2f948279309f0feb45e5e5fce21d7ed09f37f896ba3896e76ef7accba5ab55e 829 jj_0.48.0-1+trixie.dsc
+ f8518239777b9d32ece2653cc2b8caee78da23c916e4611263d703ee134df5340782d48960f70783168f54ed98e7d8a29cac780dcbc1bb3f4e5fd23f9c217637 8341312 jj_0.48.0.orig.tar.xz
+ 9abb3842fceec7cdcc4d86e15fd9df1a5c96d8d0360698d61382fd67f219bcbd5ddfe0e928be1bf616ac659c4377034eaee09818746302825954d9d7f3fa366a 4628 jj_0.48.0-1+trixie.debian.tar.xz
+
+Package: joshuto
+Format: 3.0 (quilt)
+Binary: joshuto
+Architecture: any
+Version: 0.9.9-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/kamiyaa/joshuto
+Directory: pool/resolute/joshuto
+Package-List:
+ joshuto deb utils optional arch=any
+Files:
+ 264a5e9a1a28774cab74a92ef84fe77d 873 joshuto_0.9.9-1+trixie.dsc
+ d543d48e311dab96a863cbd4e7741731 2512856 joshuto_0.9.9.orig.tar.xz
+ 128b409a3a37edf2972149b580429b3c 3436 joshuto_0.9.9-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ bc2e052f97d684fccb8fdc6d88bdefebe63c2d94 873 joshuto_0.9.9-1+trixie.dsc
+ c4851a6f903f5891b3b1d6e3f63017e1fc014c05 2512856 joshuto_0.9.9.orig.tar.xz
+ 2599934cbd963efb6cf126892b7802359db86781 3436 joshuto_0.9.9-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 21c7349148234187565b20d4801f7f2788a62cb80ed8588a41975a4f5ec43e3c 873 joshuto_0.9.9-1+trixie.dsc
+ 9d489fad1a36977b532ae03ab1ff484ff87eaf681a5c8198f182ae0a96512ee7 2512856 joshuto_0.9.9.orig.tar.xz
+ b41c91a320bcdba7617ddb17baab1d84c7fd67b1c72af4bb0b68b36e8ce74099 3436 joshuto_0.9.9-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 6b5bf2f88c797d6b5356c35230a4db866d618ef880209392bb0f5f35cbb3377c26decdcbf327741518c7091fa7ae716f652ee96b19dfb0bb164669b21f6b1211 873 joshuto_0.9.9-1+trixie.dsc
+ 70c70c154c3e9eb76d350beac70c5c1e9b4fd565e2abc9a6b43223b146006ff3363ac71dcf4b046f2716c5e87016a2b686b9d116bff29e1a6e9381530be14d3f 2512856 joshuto_0.9.9.orig.tar.xz
+ a2eda3df4bcbd56c1550a78161b1cd99f875d690cd3b20b64a64688269e6a60a79dedff94d75659a32657b1608175ecf7f810ef2367a190040d04a5795357f13 3436 joshuto_0.9.9-1+trixie.debian.tar.xz
+
+Package: just
+Format: 3.0 (quilt)
+Binary: just
+Architecture: any
+Version: 1.59.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/casey/just
+Directory: pool/resolute/just
+Package-List:
+ just deb utils optional arch=any
+Files:
+ eee99e3663a883a44959b7428c74de78 856 just_1.59.0-1+resolute.dsc
+ 722f7f535e38569e0910ffc05332cfae 1842448 just_1.59.0.orig.tar.xz
+ 2c79a318d0fbc74fe81f484e62ad899f 3576 just_1.59.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ e785435676e39567a13439ac285386ce9b873903 856 just_1.59.0-1+resolute.dsc
+ 6e19e73cee432d5965c49c71ada93f3701f72e23 1842448 just_1.59.0.orig.tar.xz
+ 6ec64aff666f4499b574ea7bac0c9d0fd54dfda2 3576 just_1.59.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 5e87e274cba46ef1ea6325fc55ecaca789e842edcb01a04f69036fb623fa6ec4 856 just_1.59.0-1+resolute.dsc
+ 49af341aef3210f6780a3a0834591077d9db0cb528872df19e960e1241c682fb 1842448 just_1.59.0.orig.tar.xz
+ e008490e32d2aa20df95d6886f63a39c80538819fdb714b300786ea0e3c92b29 3576 just_1.59.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ de96881e19a360f4b0cfa16220f5541ec19c6ea0248a7fc778618eefa93545448cbe029c99c288c863bcceb51daf31c319354caab8a89f087d1ad3be4dbd8df9 856 just_1.59.0-1+resolute.dsc
+ 69423cb9b500bf1f114c9e01ccafedf4dba380577bcc201b0433870dd79bfb4e8823102dfacbcf005fe1be7c748e5c981af0d26d6e335830fa773869872aa7dc 1842448 just_1.59.0.orig.tar.xz
+ e56edab8fb153258c98efe1de2dffd8b5af2ea60aac0d6cec029fb3ee9514e0b092f3a6fe6bad0a64de99631dbf417694ac7da903b24831fecc6a2ba1aa62887 3576 just_1.59.0-1+resolute.debian.tar.xz
+
+Package: k6
+Format: 3.0 (quilt)
+Binary: k6
+Architecture: any
+Version: 2.4.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/grafana/k6
+Directory: pool/resolute/k6
+Package-List:
+ k6 deb utils optional arch=any
+Files:
+ b9f1fe076f9d2d7eb237b8fbd65b6f5f 829 k6_2.4.0-1+trixie.dsc
+ ebb1fd1c8873fa588294963733abe195 26474856 k6_2.4.0.orig.tar.xz
+ 57f0db46370b5584de45a72db327baaf 11908 k6_2.4.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 0eb84e7103c8567505302c5a61383f9604f53437 829 k6_2.4.0-1+trixie.dsc
+ bf3b5da6fe1c45124dd8c45b4a44c068b342a1ca 26474856 k6_2.4.0.orig.tar.xz
+ c086eea7df2b136196578ca0632becd010bef808 11908 k6_2.4.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 91f7e82601720438dd4c1740640404cac7595a828a5ed93f59dbb6f303d5ffcd 829 k6_2.4.0-1+trixie.dsc
+ b8275ffea5e166d70cf2dea20e6cd1f5adda1cc0f3c5813e74ad915942e89b85 26474856 k6_2.4.0.orig.tar.xz
+ f8c0a2a0c5e0b0d09535862cb3dafe1107b0177db1ef42b56ddbc07b70547680 11908 k6_2.4.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 4b1260d5b64d2a50608bbe672347cefdfcc2a6928f06ff0651d051e93cdfe997ad7fa9c7925e1be6ea4c24c00bbdef20c4276ee5d6e5f051f9ec3b995bae6529 829 k6_2.4.0-1+trixie.dsc
+ 61fd9c7603af09185c72177f2a6c150791f02ee0a9834551960bd12ae1fc2d77b3ec2601ac7071d695e8c5f17417f8ab0393c307392c6b8d34b3be5cf04cdaa4 26474856 k6_2.4.0.orig.tar.xz
+ 74251f76f42596dd0638f5f9b649f65454eff1470e3ad37ed10baf3ea71c0af83a627ba663d2cd5cca3c9cc8a6b8ea2bcc40769434105611c00ffb39209df309 11908 k6_2.4.0-1+trixie.debian.tar.xz
+
+Package: lazygit
+Format: 3.0 (quilt)
+Binary: lazygit
+Architecture: any
+Version: 0.69.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jesseduffield/lazygit
+Directory: pool/resolute/lazygit
+Package-List:
+ lazygit deb utils optional arch=any
+Files:
+ e388cbd5d9dde6aa7457ef4fc30be00e 894 lazygit_0.69.0-1+resolute.dsc
+ 6bdc53604506194c250609a716273551 6058148 lazygit_0.69.0.orig.tar.xz
+ 402381ad81c82f092722966b3a00135d 1508 lazygit_0.69.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 966f1401dddf942f126b95f7bac690d46693b422 894 lazygit_0.69.0-1+resolute.dsc
+ 056b5d8e67e0aaa2e1eff998357e6a48bfe9eb2c 6058148 lazygit_0.69.0.orig.tar.xz
+ b8c683d42ce858c5e36a334e787832e9dfe4ea41 1508 lazygit_0.69.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 0743c53fefcba9c87679db4e7f1401b5b307bf297cd74734e67e963cca1d888d 894 lazygit_0.69.0-1+resolute.dsc
+ 15923ef044a2f51e6fdab7fd6d6bbe0ebffaf7806ba007fe06ce3fc17aedbdfc 6058148 lazygit_0.69.0.orig.tar.xz
+ 256d4312a1881e36cb2812c943e3b36cc86556d6e87a73b1b111657b8d3a8da4 1508 lazygit_0.69.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 8e3ac308a7f96512f603af649211f189a5a15099031691688a980d9f27959a1942cfa02771207098a9a57487c0525a53f04a29dfb67d551982feef37ce04be89 894 lazygit_0.69.0-1+resolute.dsc
+ 94d068ce1175d9328dfc29a543fd82c2f17285613dcdbea35283937130429fd86de272ef73fc0a5f5f87d9dafd793357745dc04b50214638615058c67f360f39 6058148 lazygit_0.69.0.orig.tar.xz
+ 2430e8786c3943ef1e199079ad310a712be38fa0296c890d4f411e7a62e23e66144ccc8937e3dfff494199dd4de50657cc8c1d85d6b41c7c47589f3f359298b0 1508 lazygit_0.69.0-1+resolute.debian.tar.xz
+
+Package: lf
+Format: 3.0 (quilt)
+Binary: lf
+Architecture: any
+Version: 42-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/gokcehan/lf
+Directory: pool/resolute/lf
+Package-List:
+ lf deb utils optional arch=any
+Files:
+ d7313a91ebd6ca90f209cd6cf2e72f74 803 lf_42-1+trixie.dsc
+ df6b204542e2d44930f35f516c4771cc 1815876 lf_42.orig.tar.xz
+ db7874ad54f5bc9a54744fbda967ffd6 1496 lf_42-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ e235e446ff9ff71df1044592b3d7a1c794bd1742 803 lf_42-1+trixie.dsc
+ 86dac4b93f8bdd305d349033f4173d853e0c3b81 1815876 lf_42.orig.tar.xz
+ 7659766fa5a850f7d1668909229019d10afba364 1496 lf_42-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 98f412b8dad78f044a7ffb5b6f659059b9cec8f5583eb78329fb4dfc95bb6431 803 lf_42-1+trixie.dsc
+ 3f479b85724e7bc9845ddabe1c7890d1b4daa6404d287ef6e70e64e94b341fd9 1815876 lf_42.orig.tar.xz
+ 774ae042ff92ceeb8b8128e1bf6704134191ea41ef5d6413927f9743f27f1460 1496 lf_42-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ b2303d270d6af182c09f6460cf55a31286b7e3ff9bbd90f12ba33ef79222d801259b5a64edfcd59373fe3ae685c7031f0364a3d840e6b50f8d9ccf83aaa60e32 803 lf_42-1+trixie.dsc
+ 582597d854991498145e9fb3559e9da25671a16d1e3cfbfbba3dcd3be5c4dce6be76db77dfd253cb121731dacc8bea99dbd5c6ccddab163d2170b41685e4f0bd 1815876 lf_42.orig.tar.xz
+ a947c1ba23448452cc2b08f5e4b73764127782bbb8e55b4530441c89b011e67902bcfa2ad6b099c72a12463e0c4fc2d926b53b25417a690624438b72e67a6839 1496 lf_42-1+trixie.debian.tar.xz
+
+Package: mise
+Format: 3.0 (quilt)
+Binary: mise
+Architecture: any
+Version: 2026.12.18-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jdx/mise
+Directory: pool/resolute/mise
+Package-List:
+ mise deb utils optional arch=any
+Files:
+ b913f265f581367fff098e63f996a780 877 mise_2026.12.18-1+trixie.dsc
+ 35e16ee49e1aa18875af08d1c01decc6 48597204 mise_2026.12.18.orig.tar.xz
+ 7c16c1a14ff101c61fe4fbce9b51c0f6 1504 mise_2026.12.18-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 85b61e16e6521a5a7e6deb0d3a7e637611ae622d 877 mise_2026.12.18-1+trixie.dsc
+ 9eabfa4d3dc4c482b4fd5b7efac1a5b16b6d8242 48597204 mise_2026.12.18.orig.tar.xz
+ 50b9b0c0fb53a87c2aa2ca5d0adb338280b55914 1504 mise_2026.12.18-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 30454d3b5dc3a3349ee5932fe6b1990bbcb5dfd7fa10860b1f0c7db4dddcbd81 877 mise_2026.12.18-1+trixie.dsc
+ c4de8552f217ae6704561feb1edda69839e5f29a310b2c20b9db15897d979275 48597204 mise_2026.12.18.orig.tar.xz
+ 208bc77fd950285224b39b76a30586f8915f356ed00dd48615a09abce35ced6c 1504 mise_2026.12.18-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 0fb1d7bfb1fefff778badcdd0127ef427e088ea5f8595fe26fb647ee675028c9060b5cb92a05dc5c8d99943d72f8a2840e3fb18d34dd4e8bf0064e9acbf677eb 877 mise_2026.12.18-1+trixie.dsc
+ e4cc3f73861918962a764009839c49a50a937fad21a1c833bcac2c3ed362006da84b79ab0f5bd378df64047ad13e8bf7c77274a300d03075354edb94304ba4cf 48597204 mise_2026.12.18.orig.tar.xz
+ 0cc15382e19f02f7c5711b95613c2afd4ac8a05fb69db0bc8a65cd0aaa7d4f05c99f996640b65db7eef6a90d5454a08926310bcaefaff75ee0f3e91b7bbe1913 1504 mise_2026.12.18-1+trixie.debian.tar.xz
+
+Package: neovim
+Format: 3.0 (quilt)
+Binary: neovim
+Architecture: any
+Version: 0.13.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/neovim/neovim
+Directory: pool/resolute/neovim
+Package-List:
+ neovim deb utils optional arch=any
+Files:
+ d848305b4f70a0d4e7bf95299dedcc91 869 neovim_0.13.0-1+trixie.dsc
+ f233e9957b0805bbbb2a2daba114f743 8883528 neovim_0.13.0.orig.tar.xz
+ 553fcce60d65498f9f5fe496af958689 6260 neovim_0.13.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 85027fecf68fbd52c37893e127fa3822cc3106a3 869 neovim_0.13.0-1+trixie.dsc
+ 68befb6fe62dfde696395c888708f81c015918a5 8883528 neovim_0.13.0.orig.tar.xz
+ 380910c051b8094afba2cd535aed4517cb9c06f9 6260 neovim_0.13.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 5793b09b2b3ada6c04170a0e8d137acab9400d2a60f7e1dab472e23e338ae6b8 869 neovim_0.13.0-1+trixie.dsc
+ e0058577819d5d13c332a02f30c4c879d63546345b0c5b5b41dc7dd83f34416e 8883528 neovim_0.13.0.orig.tar.xz
+ 4743bc2c64c032b2076d24e026ea6989135842d840addfb31f023da07c713740 6260 neovim_0.13.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ b7d1bff2c7d8fc14f2477f90a0d27a3c1fee866e6aa92b374c3a63bb85d049302fc4a334b734bfe7208d9a3ae3ea88dd47ee153b75453c3dbf9e6b99bd2a694b 869 neovim_0.13.0-1+trixie.dsc
+ b0c53b0e0d3e990ae775b4a3b7a1279c2fde8056bd72875ec46cbb53b67b53a87767e8cde65061ad99d588c04816d43af5f091b7cc9f1c56d7eef66fdfe24abf 8883528 neovim_0.13.0.orig.tar.xz
+ 7050d4961f2149a31131496629fee83848498ca651896a32ec2f1b1b9643d0db72802ccddfe3a977f094c2a30ae294064175a8977eccb55a9d4c7c6afe23eebd 6260 neovim_0.13.0-1+trixie.debian.tar.xz
+
+Package: nushell
+Format: 3.0 (quilt)
+Binary: nushell
+Architecture: any
+Version: 0.118.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/nushell/nushell
+Directory: pool/resolute/nushell
+Package-List:
+ nushell deb utils optional arch=any
+Files:
+ 1d0bb0ccb31a270400c8ec986a8cd28e 898 nushell_0.118.0-1+resolute.dsc
+ 820f34cb3a0e03acf1dcfd8f5b60e57e 66387796 nushell_0.118.0.orig.tar.xz
+ 6b990bc41db560ed2fc313509d1a74fe 1508 nushell_0.118.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ a7eb378ba6c017bdbc5b79eb950ce3b39c38601d 898 nushell_0.118.0-1+resolute.dsc
+ 0617a44c26e9bbf92c165384f154e7df178da65d 66387796 nushell_0.118.0.orig.tar.xz
+ 6f17d273a1cb5f23c5f074498a4549fd6f91f9f5 1508 nushell_0.118.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ ed114c96d953fe3dce22191c9a7af177d3343301cbe103f9a97caa160a58e26f 898 nushell_0.118.0-1+resolute.dsc
+ 8b3f34a26cb33a636517da606da5eebc55156aee4990991e2a57baae4029dfe5 66387796 nushell_0.118.0.orig.tar.xz
+ e097c763310eeb9cf16d58bbf0d63a11651683aa164ff5cc2f46799ef569f6aa 1508 nushell_0.118.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 2e96825a2d38830d9ce1f756623c7bc688cbd5794b4b4584397b9ce3eb03e9211fd475cfaeab48d245f85956d574570c483e24d031598f0e683dcf541820e1de 898 nushell_0.118.0-1+resolute.dsc
+ 3b5d541b5cf5f144d50f3a990151e47c413969ff29f9f68eaaa9921019c9cbda7d2b0b0b006efb2a74adeae46bb1857178efce2e0a913c618a44e2409b209f31 66387796 nushell_0.118.0.orig.tar.xz
+ 932f2fb470321fdbecb01f052006bc8728be8b2d897c1a052778334d49c9e64f8b5cf530728f1283cf39955a08a544e4594630473c557b2bba1d6cd053f583fd 1508 nushell_0.118.0-1+resolute.debian.tar.xz
+
+Package: oh-my-posh
+Format: 3.0 (quilt)
+Binary: oh-my-posh
+Architecture: any
+Version: 33.5.1-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/JanDeDobbeleer/oh-my-posh
+Directory: pool/resolute/oh-my-posh
+Package-List:
+ oh-my-posh deb utils optional arch=any
+Files:
+ 864d4a771272e4dee4d167d7522e9220 925 oh-my-posh_33.5.1-1+resolute.dsc
+ a7a65e75a3b997c0dd7c8a77e085b394 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ 21e3c3653d4227b61f216767bc642030 1496 oh-my-posh_33.5.1-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 66841e5cfdd01b82045d569e700d89e429537b86 925 oh-my-posh_33.5.1-1+resolute.dsc
+ cde4f8b14b08c0c0d3d0901d244d4388b36f5c60 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ e3b28e0b643d89edec617f286093d127761bf43e 1496 oh-my-posh_33.5.1-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 31cd0d7aed32eb266e9c4d3575726184a9359770382a8a7afa154acc51413d40 925 oh-my-posh_33.5.1-1+resolute.dsc
+ 9466b30cf5ee98a5e35da157c21be38038664e23abfeb38c0622a3e863a35879 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ adfedbfff4a73bf91a37b088c972aa20838b94ce5f7bf65812c66a769754c566 1496 oh-my-posh_33.5.1-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 3221fe2dc2d6e7532bb3c9f55723a26260279f57ee4aab5954da2d701840477c04f592b5aeb58b4d8885d4407c115aa7e63fa82c76003eb459c08e4c478a6495 925 oh-my-posh_33.5.1-1+resolute.dsc
+ 16e39869a9d66b7e7df15b28b163669f3ad469fc68a42bc86ec8ac549e09a4de080723079d3bf7ca83cbf58f8816acd15a6e5fd7b3e0a8a16097cedde45315ce 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ 0e98b26ad6884768a38ca6a401ebb2b9b21c374cacdd34101bd6ae88ad01d466484753fae5a02ea41e342b2b44b1566d05f89fa992d0f72dfc2ef0b5b66ad98d 1496 oh-my-posh_33.5.1-1+resolute.debian.tar.xz
+
+Package: pnpm
+Format: 3.0 (quilt)
+Binary: pnpm
+Architecture: any
+Version: 12.30.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/pnpm/pnpm
+Directory: pool/resolute/pnpm
+Package-List:
+ pnpm deb utils optional arch=any
+Files:
+ 08756419ce37725237cfd074c418e3ff 857 pnpm_12.30.1-1+trixie.dsc
+ eec470001b863a07b564a6c945400a3a 19185796 pnpm_12.30.1.orig.tar.xz
+ 89921b1f855f72d118571dd1f64de223 1596 pnpm_12.30.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ ca79b1b6c83d7a20a300bb94889d1edd01acf41b 857 pnpm_12.30.1-1+trixie.dsc
+ 7e1481287dc2f6480c6833420ca510b16d62fcfb 19185796 pnpm_12.30.1.orig.tar.xz
+ 0a0542d8143c3deb89c584a180d18ac58a89413a 1596 pnpm_12.30.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ bf1e982a48a05bad041f394914b65c395312cd67933fcd1e647835b6174e19ce 857 pnpm_12.30.1-1+trixie.dsc
+ a9d8d9000555f676f1e2718310e66a9c4a0756dcb15e1842a2069c2fd35113d0 19185796 pnpm_12.30.1.orig.tar.xz
+ 0e1fa57ed0906d63fca3374bb475112968e3bfa6a83c2f9d429b8eed299da630 1596 pnpm_12.30.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ be804d531004e3928cf11e9b7a93a522dca35517a8495cf59892ed0b012babdab50d2b3e9dabd099a2c564baeea76a42ce99ccc096a94bdbdc8a48c6d74bea6f 857 pnpm_12.30.1-1+trixie.dsc
+ 362abc5fbca98b4985348c7c6e282456a376c42e596c08a4b7469e4ed2671835ee807ae978e3c985d26c2c92c5c8474c5dd4139de3829ce843cc0839a97b1e5b 19185796 pnpm_12.30.1.orig.tar.xz
+ 9eb187fa7669cc363f0609cf2c9fe1a57e346f34af70318a8af05155dec438ca4caa9611f6cda988c5f9cb0beeeafe980107b2df45fae7679cae854df583df13 1596 pnpm_12.30.1-1+trixie.debian.tar.xz
+
+Package: quickshell
+Format: 3.0 (quilt)
+Binary: quickshell
+Architecture: any
+Version: 0.3.1-2+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/quickshell-mirror/quickshell
+Directory: pool/resolute/quickshell
+Package-List:
+ quickshell deb utils optional arch=any
+Files:
+ 5501ee33f59a85007544b411fc91b29c 913 quickshell_0.3.1-2+trixie.dsc
+ b7a078254702b561d9eff91b1f948744 1783032 quickshell_0.3.1.orig.tar.xz
+ ce60ff174acf42745e813722aae19726 3432 quickshell_0.3.1-2+trixie.debian.tar.xz
+Checksums-Sha1:
+ cc38f033fe66f154954c3139c4555680815c4a0e 913 quickshell_0.3.1-2+trixie.dsc
+ 2f6dfaaf4c4dc88a342d77a7565fa026f14a2cc6 1783032 quickshell_0.3.1.orig.tar.xz
+ 1815a92d214f1c01d41d739d84226c60f9cfec3d 3432 quickshell_0.3.1-2+trixie.debian.tar.xz
+Checksums-Sha256:
+ f81fccd9489a292889605edd81b940af4bcd649e5f24eabe7ecd5dbd01e7cc9b 913 quickshell_0.3.1-2+trixie.dsc
+ 8063e4b7b963b4be2c812534d8d646d370d92cc6b649d7d827c2b5778a630ce3 1783032 quickshell_0.3.1.orig.tar.xz
+ 67976d0c597fbdd6f7865a319447ca1b980f69758f700e02a4bef3c98dd3d761 3432 quickshell_0.3.1-2+trixie.debian.tar.xz
+Checksums-Sha512:
+ 6d7481d5c664975b5edcb610c67229f53a5cb54ae2cda0c8dcfec8dc43be186d2715299d6df3e81264d38788171c3813f23440e897b34e718287a0034a56848d 913 quickshell_0.3.1-2+trixie.dsc
+ f26df39f2add9c1be40172d72255ac36c529e8a9140b7cec499ced7a5a2ea8fbbd5996934fdcb7c6f195e06bf8af1fe2b345c90577d38b307d69ae6f17b5dd17 1783032 quickshell_0.3.1.orig.tar.xz
+ a2a6bd4c6a336732113e52e8db790d1888a31e8c89be558b44a08deea4c923167d6d7abedffea0d9092c3d2dda842f6e05b9ba8ea7cc3952794b40c85e35a078 3432 quickshell_0.3.1-2+trixie.debian.tar.xz
+
+Package: rclone
+Format: 3.0 (quilt)
+Binary: rclone
+Architecture: any
+Version: 1.76.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/rclone/rclone
+Directory: pool/resolute/rclone
+Package-List:
+ rclone deb utils optional arch=any
+Files:
+ c45e836aa6b4b324f4e93cded8a1fe5b 872 rclone_1.76.1-1+trixie.dsc
+ 9a36ce9746d4346bbec99e9eead997f3 21070560 rclone_1.76.1.orig.tar.xz
+ 0dbade80fd04c6f051478436f0825dac 1564 rclone_1.76.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 9eb391268bccfbed43e75de397020cd3879c87f7 872 rclone_1.76.1-1+trixie.dsc
+ 0e6f8bca585935b339cf8fa4e66b1d123c08ce1c 21070560 rclone_1.76.1.orig.tar.xz
+ cf7da89236fbcd2b80e230a868a0cb6227249283 1564 rclone_1.76.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 873fed2f8e714231f470552fd6b683f9935d7585713d087b06c7cc4c7713d1e6 872 rclone_1.76.1-1+trixie.dsc
+ d5b3efff661652714366d3d6bf94ba65f77bd095c31e70088ad6bbf6a6d2c05f 21070560 rclone_1.76.1.orig.tar.xz
+ 8ef99890b01fa5e218cc895a3e857349e206224046fc0db5906bf295624014fb 1564 rclone_1.76.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ a112d1841bc1822e4f1a2b417979c14d7d391bd22bf87ff7b10c2775741f78aaa5c9d6101affc1d0b5d9b3205c752b27f70003934e09b8f267ad31415e929746 872 rclone_1.76.1-1+trixie.dsc
+ 986642d833a420bc8346ce941d396d66a82a452a4590449ec7d858c18c166f6a8703e4d268b263a0e119fa0d4f528b080b63cc6358f969a7a3d02671c87ad909 21070560 rclone_1.76.1.orig.tar.xz
+ b5ca18db2d3c69b3947f79fe1576f328e66dc99300eec2df4304545dce9d92155d8a7f8fa9f7feeb88e30d81288db22d3f9ee7e9c9483b09605b172b26de6eb5 1564 rclone_1.76.1-1+trixie.debian.tar.xz
+
+Package: ruff
+Format: 3.0 (quilt)
+Binary: ruff
+Architecture: any
+Version: 0.17.8-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/ruff
+Directory: pool/resolute/ruff
+Package-List:
+ ruff deb utils optional arch=any
+Files:
+ 8e3eca1020322a827d0621cae1ab4aa7 860 ruff_0.17.8-1+resolute.dsc
+ e98225dab177948087557c29a08818d6 7375832 ruff_0.17.8.orig.tar.xz
+ 8925781c6eeda2004a253e068597027a 2640 ruff_0.17.8-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ bdc69f7e752ecfce6831fc0d78b5b9b7fd9e5a67 860 ruff_0.17.8-1+resolute.dsc
+ ce06ab4194b90dfca52d05730001419668de6ce4 7375832 ruff_0.17.8.orig.tar.xz
+ d7c84d11391cc3cffe8554e6f233462cef08fe6c 2640 ruff_0.17.8-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 1087b5ca5c40839a2f78db83b680eeaa4a9714aec97757ab5122225bf52340d5 860 ruff_0.17.8-1+resolute.dsc
+ 5402cb8f63535cb83a1e3b01f9b7829c860a80b0488fe7c5e7ea1c88c2a3ebc3 7375832 ruff_0.17.8.orig.tar.xz
+ 2ac09c82d2e6219bd54b6a39a2d8ec7e51870a9285af898fd4b0ea5cfe8c8052 2640 ruff_0.17.8-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ d3b98c241c2d03fc58361f823cfb2695794580b036ee42aded28c10dea635579989ea97ebc949a2cfc842581c763168609b1ab45d9bc0c7993a36372af0ff754 860 ruff_0.17.8-1+resolute.dsc
+ 0dc9fe13344bb90deec7352dbe3ef7e3eec09943b8d7da29e1247bcaaf0f69073e50505c69381ed378ae01d79b638c866b45fe1a0eddc0694e4e6ae127fe98ad 7375832 ruff_0.17.8.orig.tar.xz
+ a530122b479201acf768b3cadd1b88fdd16d2443d17d99c51e2daf1498a62fbdcd441ba452441890fe8d05cde3f39c3d6a562d45e4df47605ba0fdae0c6f45ed 2640 ruff_0.17.8-1+resolute.debian.tar.xz
+
+Package: scc
+Format: 3.0 (quilt)
+Binary: scc
+Architecture: any
+Version: 4.1.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/boyter/scc
+Directory: pool/resolute/scc
+Package-List:
+ scc deb utils optional arch=any
+Files:
+ dbfcd6201153baa405c19c69fd760ebe 832 scc_4.1.0-1+trixie.dsc
+ d22aba192ad7cf4b4693f9c006c1dd9c 5248316 scc_4.1.0.orig.tar.xz
+ 707a638f955469ead0f1b7cb9e1e69bd 1556 scc_4.1.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 369b10fa6ff2eb8b9009d2e41ce05ab8badcf51e 832 scc_4.1.0-1+trixie.dsc
+ 60e85ce96cd0822dbdf98fc09bbdf30b8932acf7 5248316 scc_4.1.0.orig.tar.xz
+ 466ae5fcdca289ede6de43a6000f0d89fb60ae1c 1556 scc_4.1.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 77a0424f132b31a0e0647b787c3bbf5c6ba2599483c3fa7413f9fab5570702dd 832 scc_4.1.0-1+trixie.dsc
+ 5dbf5126510f07fc5f1d1c5db312087d6ac5b62189ce5b6a14644d0ad653cdec 5248316 scc_4.1.0.orig.tar.xz
+ 8c7e48abdc66df2ab6e838b78d40fab2960b57b6e03f20bb191b26b111b60772 1556 scc_4.1.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 1969f529cbfc3f6fe6934af2b341ca42dda18ed9f285529f1f2cbe284d96f577619433d944439e8d40ca308643540749b1a4b6d4071724c4209423dd34ee9765 832 scc_4.1.0-1+trixie.dsc
+ 5da1f17346e3d9f17c3f7832bbfcdae802c6a4ff4df45346c866f1354f9ab9acdc436f01db2516a82c69bad59ac8850f2b671da9cc9997d6c3161482f9d42385 5248316 scc_4.1.0.orig.tar.xz
+ 4d640ed92f7b1d9ae5eb1911d3ccc38947d0419a06fd1e23481876b9ba08293b10b77a90e8f0dd55128d3beec47e5278e59791dc2849c55f62a7395705e8b85f 1556 scc_4.1.0-1+trixie.debian.tar.xz
+
+Package: sd
+Format: 3.0 (quilt)
+Binary: sd
+Architecture: any
+Version: 1.1.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/chmln/sd
+Directory: pool/resolute/sd
+Package-List:
+ sd deb utils optional arch=any
+Files:
+ edce60a5b1fcfaf672647f438782a60c 818 sd_1.1.0-1+trixie.dsc
+ d58c50fbacda8f3d5187f38d1b466b0e 733380 sd_1.1.0.orig.tar.xz
+ 08b772e0e08808a57a5c90ae79a2a435 1516 sd_1.1.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 0e18f71023a6022e135796b34906dc539d1aa874 818 sd_1.1.0-1+trixie.dsc
+ f50a278120e84e14908e257cfaf446a44e4f8631 733380 sd_1.1.0.orig.tar.xz
+ 76b193c62885e02966cf33b7af38e5062c5fa92d 1516 sd_1.1.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 46074bf6708b640f5381fa18ec2e418027c59ea63a3cfd05b20b748d9235f6b3 818 sd_1.1.0-1+trixie.dsc
+ 1a67c719d6f001a41a1eb315696f25eda2b02aa8830b794fdcc493cdcd3318ac 733380 sd_1.1.0.orig.tar.xz
+ 7acd569607392d81b5f3721b128df1709d5c8908b00b744bae890ee60db802c6 1516 sd_1.1.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ eef692a188c9b0bf69d3ac20b0df53ccfed23e7ccb0ffd54cb85b4712f47ce36c7fa781a98f08c2a7c3092c07f3d3094f25982d84878714abb18b3f7c80e76cd 818 sd_1.1.0-1+trixie.dsc
+ 4b49a08fc20e472e38fe90f920c4afd971dcee19f97886e4fdbe323ea725c35b01ac805cf2134b81d950646f20b9ed16fe5b916a4f77330820d4ea42f812a867 733380 sd_1.1.0.orig.tar.xz
+ f7e4095350037cdb7168812495faa2dcae0e97077bc35788d6371d32e053527385fbebbcd1a77d3bb116c6518ba4d126db16079e1bd00e7451ac6bdbb1cafd84 1516 sd_1.1.0-1+trixie.debian.tar.xz
+
+Package: starship
+Format: 3.0 (quilt)
+Binary: starship
+Architecture: any
+Version: 1.28.1-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/starship/starship
+Directory: pool/resolute/starship
+Package-List:
+ starship deb utils optional arch=any
+Files:
+ 953585d1bee566a0a3e8a34986ad145c 899 starship_1.28.1-1+resolute.dsc
+ 9f7a5a8594745f6e602af0e26ce13e70 3758260 starship_1.28.1.orig.tar.xz
+ 4bf6504974459c00372530f641a4d42a 1364 starship_1.28.1-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 8b1745a0931cbea89a4eda71e429e79f5229ec5c 899 starship_1.28.1-1+resolute.dsc
+ cabc5224b4c4be1c5bf32b763be6d1af1c6f125f 3758260 starship_1.28.1.orig.tar.xz
+ 9bc4ac21e69be38a9972068f36a0e01d490d1c87 1364 starship_1.28.1-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ a0dcc277f77e7c8d625a2345ab432f933710f76cff99a8188f1a2d8bf323e229 899 starship_1.28.1-1+resolute.dsc
+ e19cdad02c8c0a610b9751b8db5a39e3583bf9ba10d356092a5f69d4e12559cb 3758260 starship_1.28.1.orig.tar.xz
+ 3b15f10ae19945fd512533bead9e06e06afec7373e185376e498186ca2e45020 1364 starship_1.28.1-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 3d4b03a840d519ee495c95e62c9a1acbfa5ec146e98f6c9d415bf2643fe86b47474930f1017c657181d89c53903c2043afceb1066124990ae7cd1c5c633972d5 899 starship_1.28.1-1+resolute.dsc
+ b964ad7d1d304220ed4637f10b49c740b3192d98c58ce63f32d3a5b0c26638446acffef9c6cad94816621af50619eb68b5808a82d75db790065c1d1b05db3606 3758260 starship_1.28.1.orig.tar.xz
+ 4b89fa3caddda48ea20e58867640c4acdf17608a72d3c236081111776b3c59b343ae1d1650e31bcb04b7cf6d5e9f832f7fdd1ef2ba5ee9d234a39dc0cac83edd 1364 starship_1.28.1-1+resolute.debian.tar.xz
+
+Package: superfile
+Format: 3.0 (quilt)
+Binary: superfile
+Architecture: any
+Version: 1.6.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/yorukot/superfile
+Directory: pool/resolute/superfile
+Package-List:
+ superfile deb utils optional arch=any
+Files:
+ b8dd68b8db4ba65c2b9317d60b353500 896 superfile_1.6.0-1+trixie.dsc
+ 56b7815f7309902dee750b3b46cd38c9 11618916 superfile_1.6.0.orig.tar.xz
+ ee315da27410bebd086777d96faceaca 1552 superfile_1.6.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ f8c7d909d6a28f0cdaae53012dfb4eae59e12415 896 superfile_1.6.0-1+trixie.dsc
+ 20e665724c2692751239db75534b9929b9e4ee76 11618916 superfile_1.6.0.orig.tar.xz
+ a8567277f98479952c13e6682b0f1e4d894b49bc 1552 superfile_1.6.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 6769d459aa9eaab0b0f0f2f1bee5c1749a3deefa27dbc1b09879250ce72e5f32 896 superfile_1.6.0-1+trixie.dsc
+ 8687ef07bbd9faa3a8ce4153029da8a4ea9878c13e1b8b4f65ecd668cc5ea7f2 11618916 superfile_1.6.0.orig.tar.xz
+ 5e67808197d5e1cd0f2c0ecd978b25a07449387e95f279ec7635b131a57e4d3d 1552 superfile_1.6.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 0f1c01ee7e25e2f60898be780cb526f4980bc17af031f6ccb7a553409a3425a5a5978e500acd45710c456cc32734adfb9846073e1e34fa53c41d45f28532a701 896 superfile_1.6.0-1+trixie.dsc
+ be3f7089bd31e57c8fbff1900368026131d1e4adda8950540590c03bde6da7ec9f07005410c9ef087a7d142e7b62f8c42ba951e07345485709733e79547a57b8 11618916 superfile_1.6.0.orig.tar.xz
+ 1a4aae20a466c5cb9bcc040953600fff0c520c8ac01def8135a24b08cf779cc208debdf760a33942143923bfaaa086b3985fff6a7f9da4d25494fa13671a693b 1552 superfile_1.6.0-1+trixie.debian.tar.xz
+
+Package: trivy
+Format: 3.0 (quilt)
+Binary: trivy
+Architecture: any
+Version: 0.77.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/aquasecurity/trivy
+Directory: pool/resolute/trivy
+Package-List:
+ trivy deb utils optional arch=any
+Files:
+ f52dba2a2c6097dc5b2690be00cd6505 868 trivy_0.77.0-1+trixie.dsc
+ 2aa43d6fafffb0760c6fe398fcd7e1e1 35620048 trivy_0.77.0.orig.tar.xz
+ 17d01ebf70fe13bd1833149cc39d7dae 1016 trivy_0.77.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ b135f2812c3843d8d2103ce2678e3014eee586cc 868 trivy_0.77.0-1+trixie.dsc
+ 7ffbb15543c29f96a7388ce15162bf7b3be71286 35620048 trivy_0.77.0.orig.tar.xz
+ 544665d69d189b1eefc1c9f173883e20d2c543b0 1016 trivy_0.77.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 6960e7a0d2c1b33a9621d5ac402cc4ab9a4f1b69ca099541265b7347d6a1aaf1 868 trivy_0.77.0-1+trixie.dsc
+ c83f40f1834b32842b8104022282c62a3dc308f9c9c24a8d273b1c035869b1ee 35620048 trivy_0.77.0.orig.tar.xz
+ 114aa19010d07453170f3794febffb5a77820946fedac867cb8e2263d70f0473 1016 trivy_0.77.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 4a3da16ed9d93114a2efbfa8fc783220729aa689bcee5c8f119a69aa5e87f64d27473a6100f8b86643c60052ba2d1722ac68c0fd66632cd91f92ae8782ddc09b 868 trivy_0.77.0-1+trixie.dsc
+ 834720b9db855b1493bd0478c556c29f84925b3f984f6de0d9b44f543c3a16c098ded6940fa6b3d0cfeb5931c830325d057c894b9f8c87b7665b49430cacddc4 35620048 trivy_0.77.0.orig.tar.xz
+ 3ea10a8b3bd578e8330aa2002ce20eeee9e7e261e3b68c893e2dabf47652bbc56640cc2409240df8c6563bbaa490358f6eaf5fa3d6c1f809eb1479c59de82e72 1016 trivy_0.77.0-1+trixie.debian.tar.xz
+
+Package: uncloud
+Format: 3.0 (quilt)
+Binary: uncloud
+Architecture: any
+Version: 0.22.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/psviderski/uncloud
+Directory: pool/resolute/uncloud
+Package-List:
+ uncloud deb utils optional arch=any
+Files:
+ 1fccb206036515bfc8e3498e22154f9c 894 uncloud_0.22.0-1+resolute.dsc
+ 07df0236b6720a4c7a6a95d074423ba5 18648160 uncloud_0.22.0.orig.tar.xz
+ f37ac62907c09c51f0309ffc199cb701 4640 uncloud_0.22.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 8cf3abac0d1e0b0f1924964f476ff9532d08bfe6 894 uncloud_0.22.0-1+resolute.dsc
+ 56471ac48d4a06937346063db4d78ccad17388e3 18648160 uncloud_0.22.0.orig.tar.xz
+ aed2d41f4698bafa0830bad4c182fb0d7e5625f3 4640 uncloud_0.22.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 61e701e885ac88e9acad69fd1fc0b43f9e0775906bb68a05eb9f96ffed87e4ce 894 uncloud_0.22.0-1+resolute.dsc
+ a772e8fd7fa828c65d138ba25268b202a39fe1bdcc1ef79c14ecc983a0f6e329 18648160 uncloud_0.22.0.orig.tar.xz
+ 1ca90958719cb5abaa0e10d4bc00c03f60edc021499d166ea90b901a092a42a4 4640 uncloud_0.22.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 181631be39271604006d689f7785a40af5acddad23617a951fcabe16bdbd7bdccc953a94733bcdf5d2b4cc9019539a37453581411147faaa3f9395cfa8532ecf 894 uncloud_0.22.0-1+resolute.dsc
+ 3bf51df98d782c799d772b29e15c021261d58ad1525f33667cb43a3a76e0bde661f484d5778b03d90cdcca5831b6c328c7b89b4c71055a292b37947ecf2171fe 18648160 uncloud_0.22.0.orig.tar.xz
+ 49ce0e7b199fe67b6481179c38d6aec862d4e955609bf6f9d6a7351feb5ba07bbd28d5b707d47ed8c36cafa85ca3bcc04a3014bb8ff233253b97a35dd167cb13 4640 uncloud_0.22.0-1+resolute.debian.tar.xz
+
+Package: uv
+Format: 3.0 (quilt)
+Binary: uv
+Architecture: any
+Version: 0.14.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/uv
+Directory: pool/resolute/uv
+Package-List:
+ uv deb utils optional arch=any
+Files:
+ a3b3a25235e1db7f0c1db3ebf4c6eb1f 843 uv_0.14.0-1+resolute.dsc
+ a10410a42e82a0510751107279a8b8c2 12140556 uv_0.14.0.orig.tar.xz
+ 1d404ccb4da400a733089612309d3f18 5100 uv_0.14.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ dfda990ee480dd357e16859e2b34ae8812c93020 843 uv_0.14.0-1+resolute.dsc
+ 808d2f0014a6c74ccc0d16ba0cc5e2aa6f9157b4 12140556 uv_0.14.0.orig.tar.xz
+ feb58bb40ca60ebe3e4bc48fc2c4b247a0f78ce0 5100 uv_0.14.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ a0bc3d72c53cf41369d60ed689ebb84d3d1a3e5f3cd8934030bee0dd62f26f8a 843 uv_0.14.0-1+resolute.dsc
+ a5c577c342c2e0a7fa17f53dd5b83435fc3eda9866be2ef246bd2ff07611abc8 12140556 uv_0.14.0.orig.tar.xz
+ 72deb3cacc88ebc339f11dd33ffdfa2980087913ad1884ebbed2db62120bcc3a 5100 uv_0.14.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ b3067c9d3ede505f99d3410f4090acd70979d13db99463b0d392d9244d3330311af7acfcc0e2468929ab0a8d94054c8bbefcb0f991f3ce3bfc52aa085131015a 843 uv_0.14.0-1+resolute.dsc
+ 410a3978540900f53e9fa7bd4ecc7aa452169a2973441269519f79c1ad673e3a84d4769fb7f5555f64f9b8a15e345a4a08b4ee787ffaa27943cc89aef3ecbf69 12140556 uv_0.14.0.orig.tar.xz
+ ba9c00255acdde203df320b12d785a5c35af3364f8d14f0cade5bc08f0d041a8e71ecf827768a40f9cd82c34ed86e6d7337aaeda44170ca08192b3ec6994d4b5 5100 uv_0.14.0-1+resolute.debian.tar.xz
+
+Package: vhs
+Format: 3.0 (quilt)
+Binary: vhs
+Architecture: any
+Version: 0.12.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/charmbracelet/vhs
+Directory: pool/resolute/vhs
+Package-List:
+ vhs deb utils optional arch=any
+Files:
+ 7aec5080b2fb9cdc42f20b7b97772f55 846 vhs_0.12.1-1+trixie.dsc
+ 97093731c1a7c3f38fc3fec7076931aa 7566560 vhs_0.12.1.orig.tar.xz
+ ab27c5529e986d6bfabe67284ff11f0b 1536 vhs_0.12.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 9a7d2be53d21b56ff1aec688f7b0a905cf4b2dbd 846 vhs_0.12.1-1+trixie.dsc
+ a0b7f3e06d9d444096885146672f8058cfc5c48e 7566560 vhs_0.12.1.orig.tar.xz
+ aa641f1515421c6087f6568fe6bfff8a006554be 1536 vhs_0.12.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 14b09f4e53bb038faa45ed2fa772f9fd82f6916f99a1ecdd2eefaefbab957b89 846 vhs_0.12.1-1+trixie.dsc
+ a48a9d59bc1daa9256942777c93123ccf7d137b04ce47bed0e7e5cf19b87ec57 7566560 vhs_0.12.1.orig.tar.xz
+ 60c69aa2d5d96dd25456b5a1b98574346ec8d655095ad50120fa115b9f4b44d3 1536 vhs_0.12.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 420b99014f1f19a1a3bf6f116733726d48a3a709be6240a13b4383dd7cc80f7790ae8e7bbdab4e383b1e2347611c0f92dd7f8153502855df945077bc512ce43e 846 vhs_0.12.1-1+trixie.dsc
+ 011f3e9e1300391cbc3438df1365fee6686d835fa41db80126c7b83357c168c3c77d32d87e8989d04821d046a427e5648b76b663ba93b05aaca0a4979478f1a0 7566560 vhs_0.12.1.orig.tar.xz
+ 019ac76e0035b98485ecb0f9bc5280fa1d3977aef24cb67f37f23b20c3ba48c7b13102c59f13eead3256257e0e3de3fd80e1d9d30e7b40df5b3dc4ea3108bee2 1536 vhs_0.12.1-1+trixie.debian.tar.xz
+
+Package: vicinae
+Format: 3.0 (quilt)
+Binary: vicinae
+Architecture: any
+Version: 0.31.2-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/vicinaehq/vicinae
+Directory: pool/resolute/vicinae
+Package-List:
+ vicinae deb utils optional arch=any
+Files:
+ ce6da0828c7cfd2eb94f77c4f3046338 896 vicinae_0.31.2-1+resolute.dsc
+ a90003af58c38dbae734c4cc6e9a73ab 30182412 vicinae_0.31.2.orig.tar.xz
+ bccccb6888af67688a2f39056d57854f 12228 vicinae_0.31.2-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 48e8692fb7ef8fdf58a44d74105af7fa8cea0c8e 896 vicinae_0.31.2-1+resolute.dsc
+ 73f84a2bc918d91b5b4ffe9fc6119dd752d280a4 30182412 vicinae_0.31.2.orig.tar.xz
+ ed7ac21d01d3d9b9f3e527bb7a0358ecaf517839 12228 vicinae_0.31.2-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ b2b4dd5a2b7e35d5a2a9e988f5ecc996fd0942a51476be1c3aabe0191bc4ce33 896 vicinae_0.31.2-1+resolute.dsc
+ df230d41e8848b0678c7573dec29136166376dc2f3ccd8f0020da9e824999a50 30182412 vicinae_0.31.2.orig.tar.xz
+ 2c92816e96da81f0499b4078873944d8b7151caccbcd47fa6565621dfd91385c 12228 vicinae_0.31.2-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 29c06df49e7d3bf2a57abe06444024035e4dfb9408d609ff1367ae4b2bbfdc6e2ce9ba2d8903457fb3ed34a514d2c1ebe7e5365053468de3b6ee271eec63d3ab 896 vicinae_0.31.2-1+resolute.dsc
+ 18370a979bed6dd65ee764f80cdea87ebff872fd3148d268b59c3d0fb1dfed4c0191598e06ad4028f556ea6de352647d095614145c92c9614fd7af97cec750fc 30182412 vicinae_0.31.2.orig.tar.xz
+ 5a17349c481b09a8966bd2140806fd550a916d58ba5b4559aa2aa1c41706913bd4af3a7f5191b6984c357903999cc7a309bea4bb148f9d33264cc09d9b8b2956 12228 vicinae_0.31.2-1+resolute.debian.tar.xz
+
+Package: vite-plus
+Format: 3.0 (quilt)
+Binary: vite-plus
+Architecture: any
+Version: 1.12.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/voidzero-dev/vite-plus
+Directory: pool/resolute/vite-plus
+Package-List:
+ vite-plus deb utils optional arch=any
+Files:
+ 9055cb24d69e08fd708493e59446413a 913 vite-plus_1.12.0-1+resolute.dsc
+ 640d096a17216621ee5e7b34c9391f4c 3597860 vite-plus_1.12.0.orig.tar.xz
+ 492e3d600989917f1fcd14dcca5b66bf 1524 vite-plus_1.12.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 9e13d93abd81fe583bc3dff62f52f77978f1cf89 913 vite-plus_1.12.0-1+resolute.dsc
+ 1a6bf4ab3c6edcfc35e242146418bbd707d5b026 3597860 vite-plus_1.12.0.orig.tar.xz
+ a6f62402923b7c6c6126d1537e32d986b156d32f 1524 vite-plus_1.12.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 9b4a849cb2712f05b05a5b43f678cb77a971119facd612b9f6a4e6752a4bfdeb 913 vite-plus_1.12.0-1+resolute.dsc
+ 51ec9fa28bf159bb1c3d2598240eb003aade1c3bcbad7f75cf4577d4cc975326 3597860 vite-plus_1.12.0.orig.tar.xz
+ d6871d6b5d676aa97138173388f29c7e4715f4b3988983b8658e31c60cf39ce4 1524 vite-plus_1.12.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 2b4b8cd4f4d4ae697e23c8ea913a883f56f5dd35988e3c4c3b0ba0ad0507334360891e9cc2c8c83e316ae365163d3305605d3326b0437b2bfdf1467d25574609 913 vite-plus_1.12.0-1+resolute.dsc
+ f8e7730904508e12b3bda0d86fce2db095a860a2ca9921aeb939a892b7b9b6e667ce64193a4bdca083aecaccad111abd339f0613fbf40e283367c8c9a66dd5f5 3597860 vite-plus_1.12.0.orig.tar.xz
+ e57072bb4fd0b755984b25685679aeb010a094ee1c722bc416b9e1c4225d97acc85aeee2e0733c7e4ce297be492d858797d23614cce3159a77c5b5765fe4b52e 1524 vite-plus_1.12.0-1+resolute.debian.tar.xz
+
+Package: watchexec
+Format: 3.0 (quilt)
+Binary: watchexec
+Architecture: any
+Version: 2.8.0-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/watchexec/watchexec
+Directory: pool/resolute/watchexec
+Package-List:
+ watchexec deb utils optional arch=any
+Files:
+ d90c551635a358cf8c2f58a82646cd8a 903 watchexec_2.8.0-1+resolute.dsc
+ 713a891ff2a50aa05908cba96e41650f 2913648 watchexec_2.8.0.orig.tar.xz
+ 887dfe52359cd0e4c136311619c3ea13 4632 watchexec_2.8.0-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 027b1a313155eebab56ae497d2fafcef2f2e2ba9 903 watchexec_2.8.0-1+resolute.dsc
+ 15891d021e7c203322ad5cc4896e92b6a18741a7 2913648 watchexec_2.8.0.orig.tar.xz
+ d1f056dc6aa52a282312c8985549cdef7d91c067 4632 watchexec_2.8.0-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 9e4fa2f784247fd8acdf2386293a393010391f64e464a660840b79178bed8e3a 903 watchexec_2.8.0-1+resolute.dsc
+ 89e815c453f955ffd63b2acc1f908461ac4f9e151774382a6474e89d595ca3e8 2913648 watchexec_2.8.0.orig.tar.xz
+ 302375931d9405e23c6fd179db9338fb01e158222a03745ae76ebf91b77eece3 4632 watchexec_2.8.0-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 42e2062cd950a2e6cf6228fe3fac79f6becc0c7c0321ee6310aeb1ffbb650f1e85743e10cfffc3363b34f0a6dc50f48f3a40f396770c5fc27ab647aadc288358 903 watchexec_2.8.0-1+resolute.dsc
+ 3682504b694e6643705a726d0b15024367c0a6674e836bcd8ee4329b3d92b31bde0235c3e1896672564ed4b1094ed801c33b3e73510721f4803a06f87175f3b5 2913648 watchexec_2.8.0.orig.tar.xz
+ 3ccb237cc6c01c69d302917c36f80fd58d7e18b7af12427528cd6d45b11286657a7ec73083096c6cf219767af2496157fd48f484b51a065b08505622471e9259 4632 watchexec_2.8.0-1+resolute.debian.tar.xz
+
+Package: workmux
+Format: 3.0 (quilt)
+Binary: workmux
+Architecture: any
+Version: 0.1.290-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/raine/workmux
+Directory: pool/resolute/workmux
+Package-List:
+ workmux deb utils optional arch=any
+Files:
+ d1a8856d5f88f499523d83487a0bd169 893 workmux_0.1.290-1+resolute.dsc
+ 7d416f5b12d937ef54411747f9ef3c10 5732440 workmux_0.1.290.orig.tar.xz
+ a57c50dc6b32d66e15215584d9c25a6e 1516 workmux_0.1.290-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 8dbb77898d413ab98176696484c16dff246026f9 893 workmux_0.1.290-1+resolute.dsc
+ e509d1e9ffdf0a2a08160b958c8b7467abb34933 5732440 workmux_0.1.290.orig.tar.xz
+ 428f15ed43f641e07eed244e91174457128c0d1b 1516 workmux_0.1.290-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 338210baa4b18f7b94565cd338532957f56c9335419779b797f9e07fc350516d 893 workmux_0.1.290-1+resolute.dsc
+ 51117d511dc5c393e3e6350977f36d625afbd23a81b9b9ecf1dba52b8c73f9e1 5732440 workmux_0.1.290.orig.tar.xz
+ 17b3ed27bc213f8f02c5d160c114c51ab23c4d2c6eacf9ae39f3282c9376bea7 1516 workmux_0.1.290-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 4b5741d81bd32eace755f72c9a838850c5fdd718e9b0b24dd939266404aba6687e57129992d0c797882970b8f288d80f6b360c12d653d24de227193ac3d7ba4a 893 workmux_0.1.290-1+resolute.dsc
+ aa89eedd65cdbaff96fc59444144af08b77fa4c3093baa5ea1bd1c99ddbb7f27b1c53af6760187ef0acd1f45486da675d0a63e8a713c82954353562a94379b8d 5732440 workmux_0.1.290.orig.tar.xz
+ be7b8ed85eb44e95fb08d2f763954e1e080fc88eb8988d189f60b6d8d2b706f0c82e6de3588fcc6eb4be427ab91d54e5df03c827799698ca7b8184fa9e4a18cc 1516 workmux_0.1.290-1+resolute.debian.tar.xz
+
+Package: xh
+Format: 3.0 (quilt)
+Binary: xh
+Architecture: any
+Version: 0.26.3-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ducaale/xh
+Directory: pool/resolute/xh
+Package-List:
+ xh deb utils optional arch=any
+Files:
+ 00d29278e879aa24d9a29d4be5d43861 838 xh_0.26.3-1+resolute.dsc
+ f4f24a54b5d4499af87967127e81f211 3340280 xh_0.26.3.orig.tar.xz
+ 609c6d8f79008cf6996dc6f955e69a40 1512 xh_0.26.3-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ b0b99b1c9c5fe843598b50ad2fb41b6336968597 838 xh_0.26.3-1+resolute.dsc
+ e546c305db6a4898e82ad2c2473f86cd92f2f18c 3340280 xh_0.26.3.orig.tar.xz
+ f5e150909e04fb78bb0d446e532ee0bf4220876e 1512 xh_0.26.3-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 9eea718623f10791ea73f3263fffe44fc43d37c0ccaec2e1d4422727b7ca056d 838 xh_0.26.3-1+resolute.dsc
+ ebd8a7af00b9e7f2318620bb9ecbd080f40c5b58498139b46845759e8ff44433 3340280 xh_0.26.3.orig.tar.xz
+ c5956394a26ce7fb36ec1d78364f146233ee04b3dace6f68d656b95843a8bea1 1512 xh_0.26.3-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ 99b7e6eec27a48fa7acbe1aa176b8fcd7aefaa23e73e43893c90674d1e655c4ae9e5b494af1be4f1c9495ac72ffdff7864d709308e4dbeff1191865d4ef42a96 838 xh_0.26.3-1+resolute.dsc
+ 52c263ca319806287f052c4bc4995a5e8edec113cda3602a94cf066ef92d3817638db95b54f9393aa91e3abd4686a6b232e090044b89699b950b9e12cbe67449 3340280 xh_0.26.3.orig.tar.xz
+ b7201d7f745d48d39804463c318554541ffbbf6218caca4e0c7f094fbbe63e4b5c434a5b5a5891db79d8ce8ee7f3f94a7d225a8e7213d403158e59d8665c8e55 1512 xh_0.26.3-1+resolute.debian.tar.xz
+
+Package: yazi
+Format: 3.0 (quilt)
+Binary: yazi
+Architecture: any
+Version: 26.9.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sxyazi/yazi
+Directory: pool/resolute/yazi
+Package-List:
+ yazi deb utils optional arch=any
+Files:
+ d5c73c466e422b6b92a93a04b8000a8c 852 yazi_26.9.1-1+trixie.dsc
+ e005d2c42179cd82ea5fef32690d3fbd 10301888 yazi_26.9.1.orig.tar.xz
+ 41387fb8476b4f2554e4aaccf5f40508 1528 yazi_26.9.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ ce7fa4348e767153c02de9166aad0ae4a81c2a4c 852 yazi_26.9.1-1+trixie.dsc
+ 6f94af913bf0ddef0b739ef39937a663e3ebefb1 10301888 yazi_26.9.1.orig.tar.xz
+ d948747349c2367b5562e6f21198917ec514d299 1528 yazi_26.9.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 6b5f23523be784e669623bb11cb548e273940cfb88c1ee324604e0c35b9e91c5 852 yazi_26.9.1-1+trixie.dsc
+ d2c6a0d0157a5563f575c998a82e16779a2ddc3c916bcb11e4375c338991ea30 10301888 yazi_26.9.1.orig.tar.xz
+ edf68678a3752c658b94e8826d37239698ccafb10904f47be89b7d7d2c8ed988 1528 yazi_26.9.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 49dd8379675a1f9d1051b7e4ce73e2aadff1211fff2edbbc9451d55e8934b3f6fc6a6c0c429a5db63d28f746b4263019379092e9ee8158fe0bb1e069e94d4ec2 852 yazi_26.9.1-1+trixie.dsc
+ da9c27bfda09d0bd5c87ae9185dfccc691ceb0e53a732dc51f64a260971b829985c52e4de8f9158dce1e86df698286faa174cb43b029f93916c1bc27c1d3258c 10301888 yazi_26.9.1.orig.tar.xz
+ 3ab5844e30e1644efea12bd8884132ea31ebb82f6f6e5e6986e9772b40326404e44a5724215c3ad2fa381db03f296962f5778f38a6bcc4ac3266b591a3007b61 1528 yazi_26.9.1-1+trixie.debian.tar.xz
+
+Package: yq-go
+Format: 3.0 (quilt)
+Binary: yq-go
+Architecture: any
+Version: 4.55.1-1+resolute
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/mikefarah/yq
+Directory: pool/resolute/yq
+Package-List:
+ yq-go deb utils optional arch=any
+Files:
+ 6b034734e3452405184db6383c940346 867 yq-go_4.55.1-1+resolute.dsc
+ fcccf0f84fb4a868c2bf55ced3fcfc28 4804008 yq-go_4.55.1.orig.tar.xz
+ 1696f112067a23d4003479b06b412a53 1532 yq-go_4.55.1-1+resolute.debian.tar.xz
+Checksums-Sha1:
+ 766874d87c302bafc09988dbead13268a338af46 867 yq-go_4.55.1-1+resolute.dsc
+ 150979c9c0f7b8361fcc7dd654f229ef16918e2b 4804008 yq-go_4.55.1.orig.tar.xz
+ 89d8fac86839becb0b323f5163038697a45e09a7 1532 yq-go_4.55.1-1+resolute.debian.tar.xz
+Checksums-Sha256:
+ 1df5ca7e7359ba53a25c099433bbb8a292383274d631244f108f13613c310d05 867 yq-go_4.55.1-1+resolute.dsc
+ 754ce9473da95288b8d82e8e696bb445dcf3e71ca6e38280124d8a1e0c74337e 4804008 yq-go_4.55.1.orig.tar.xz
+ e16886011a80efd4671585f138134fe3248f58e004b768ff566e25dfb4e6b65b 1532 yq-go_4.55.1-1+resolute.debian.tar.xz
+Checksums-Sha512:
+ b53ac0a3dfbcf705045488b0fbe9147670f7d144ee3e53b78e3c10c819ff30c22e4f9f5a4296e71224eeea73017827837b35b2cf183f6f0c22a4c8af825d7dc0 867 yq-go_4.55.1-1+resolute.dsc
+ 1c5bffdc256b6bcbd39207c03e6c3cfd993975cac6fb12ee9666d2c06a39cc22a63fbe7ee2dac1f2a694d254566923debb0847fce3f50c8d3ec1a6e9df7610a1 4804008 yq-go_4.55.1.orig.tar.xz
+ 9337237bd4bc034d60395f91b445720fed9fe1547aa6e0094145af3553b364110dd56dafe0385c7fff03b762eb3b691fced1ca70939eb7ba185040a28c3f87c5 1532 yq-go_4.55.1-1+resolute.debian.tar.xz
+
+Package: zed
+Format: 3.0 (quilt)
+Binary: zed
+Architecture: any
+Version: 1.33.0-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/zed-industries/zed
+Directory: pool/resolute/zed
+Package-List:
+ zed deb utils optional arch=any
+Files:
+ 235f8207c6582a681fe723e66f33dd5c 850 zed_1.33.0-1+trixie.dsc
+ 5250ce3120f2a38263911c989fb0cca8 71109608 zed_1.33.0.orig.tar.xz
+ 7842a9d53d98fd7ba5f4b31509c308bd 4472 zed_1.33.0-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ fb1a15b2d92a6331abbdde317690bb7106f9ef40 850 zed_1.33.0-1+trixie.dsc
+ 55d2571f97eb54a9896dc31d66b1bff9389dc418 71109608 zed_1.33.0.orig.tar.xz
+ 69c8fea789e1f0ffac109777c99a771e15e03edb 4472 zed_1.33.0-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ eb059d9b61327f1a335e2b859eef3cb06735eee9d0f1ff635317ec15c998b35a 850 zed_1.33.0-1+trixie.dsc
+ 4d6d6626bb1d9f7630bb18834f87c3b1e4af165daf30353b0ea83a9105502002 71109608 zed_1.33.0.orig.tar.xz
+ 5c61d2e03366851cead903a88508934b636f96104b28702c82561b14ea23f644 4472 zed_1.33.0-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ e267817244f2dbb0f64e6931be716385520f306ea3d721ff83b65f12da1179c8359cd6a7aeb904d02a8b4da0085dd1a93766ea6b02b98a8ea0b8c87daccd9e1f 850 zed_1.33.0-1+trixie.dsc
+ 764ca3b18fb01b02dea6dce965be1034d8815dbaf5ec0520047a924a57f63dde9d220e9d275103ae9c5ddccdfc95c21d07c24f84de7655f5cdb5d760b33306a9 71109608 zed_1.33.0.orig.tar.xz
+ ca2e14646214754135c2e02f4f47b2231006d65d2bf785f382210d53dfcdf9e36b535d77f243125658ec53984d588c58c74cf25f49bfcb84fd7c4af4425930fa 4472 zed_1.33.0-1+trixie.debian.tar.xz
+
+Package: zellij
+Format: 3.0 (quilt)
+Binary: zellij
+Architecture: any
+Version: 0.45.1-1+trixie
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/zellij-org/zellij
+Directory: pool/resolute/zellij
+Package-List:
+ zellij deb utils optional arch=any
+Files:
+ 9bf91e1ac5723a12f7a38f33abc12592 873 zellij_0.45.1-1+trixie.dsc
+ aa657ed4532371922e77c125d549775c 8054396 zellij_0.45.1.orig.tar.xz
+ 2027eef29f69a99beab7d8ea9d4236b1 1536 zellij_0.45.1-1+trixie.debian.tar.xz
+Checksums-Sha1:
+ 7f45e1d7aac792c6c7a26b91c022234f89df7ad5 873 zellij_0.45.1-1+trixie.dsc
+ 87ade7297dba2e9c4992532717f9b9b3ed77d10a 8054396 zellij_0.45.1.orig.tar.xz
+ a35830d08358962f95760826eeca605a7392f4db 1536 zellij_0.45.1-1+trixie.debian.tar.xz
+Checksums-Sha256:
+ 47b9893ed02f794042e6f73c7e1c889aaa010d35089989aefc0b3a081ae81a63 873 zellij_0.45.1-1+trixie.dsc
+ e1e0ec5831257c49ba9133bb111f8053aac1b58d76d3aa6f5ae01b3219af3140 8054396 zellij_0.45.1.orig.tar.xz
+ aedcf9a9a97f3c8ee0afb6003dec17e87abf8f1da6a2eaace91067d1f5180cce 1536 zellij_0.45.1-1+trixie.debian.tar.xz
+Checksums-Sha512:
+ 8850038e4142153a8b632f358e8ac9b9c5a6a909547704a942df02569ce90ad096019d0ddfdb6959ecba9c2098e20be3673acb68cb69663b7661dc681d2ec7eb 873 zellij_0.45.1-1+trixie.dsc
+ 81a20bb2aeccb82fff52dd3b5fe38680011c9298a1e54ad7db5619fa53358c615aea8712eb10db7062d8db8c7e7d9a5317db7a9bbe56428e4fbd73de23709f4b 8054396 zellij_0.45.1.orig.tar.xz
+ 04b56b1f5b2bd7a23db9ca6f3dc0b2c0aa6335b845dc5501d30d933fc7145564eb9a3a488d63cffb3909c3859b4a57aa9a12e1d1b5dbf2beb397bc17943d56ac 1536 zellij_0.45.1-1+trixie.debian.tar.xz
+

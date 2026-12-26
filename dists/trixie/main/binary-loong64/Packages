@@ -1,0 +1,80 @@
+Package: bottom
+Architecture: loong64
+Version: 0.16.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/trixie/bottom/bottom_0.16.1-1+trixie_loong64.deb
+Size: 1383668
+MD5sum: 99701b245aeabf48f318c7e951cefe66
+SHA1: 3f20439c1fd11339ec27dc2e65bbb09e868c3b81
+SHA256: 64fc913593e1ba3260b2f60ec957fbf2f0609cf354e3801749ca167758628e7c
+SHA512: 2dc00f0dcc554650c44ea2d1acdb15f848c743b1c4eecbd84605d8eade0a163ee82a76f68c7e6db59a2db45d3b13817355e2ec9d4e482c1f1e6697e8b11462c4
+Homepage: https://github.com/ClementTsang/bottom
+Description: A cross-platform graphical process/system monitor with a customizable interface
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fzf
+Architecture: loong64
+Version: 0.76.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/trixie/fzf/fzf_0.76.0-1+trixie_loong64.deb
+Size: 1624800
+MD5sum: d1f4aba3250e90e8c28ee56674a4ccec
+SHA1: 6d5d43f7cfd58a5f324719ffe574b004539f3c03
+SHA256: a56838655606a72c6c8b4066779472070720fad363abcbc084d2a418c93a00cf
+SHA512: ce665a0a47934d105a5f108c4b942987fdd3050f8d54f500cf3bab76cc2a1e986611cd7655eb8667cba61d80176e324e5eccc4685c134ba670c468b5db6f7cdf
+Homepage: https://github.com/junegunn/fzf
+Description: A command-line fuzzy finder
+ Packaged from the upstream GitHub release for Debian.
+
+Package: just
+Architecture: loong64
+Version: 1.59.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/trixie/just/just_1.59.0-1+trixie_loong64.deb
+Size: 1560816
+MD5sum: 45b1cabe13efe6017c027be4e52236e9
+SHA1: e33cc0bfadc2ba9f54b24d838d9da007a44e2aea
+SHA256: 6e5d4b50a3a92ce8e08bce564b7d180f28b562db380982a8e7ead1b2d47ecb8d
+SHA512: c9f5d47e7ee183d1853ca78f0084d31ae40ff652a446b410bd7341597689705e33c85ee11ef8f08b018f1435ec3af40af2d5021cb666cf58575cb8315e4edae8
+Homepage: https://github.com/casey/just
+Description: Just a command runner
+ Packaged from the upstream GitHub release for Debian.
+
+Package: nushell
+Architecture: loong64
+Version: 0.118.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/trixie/nushell/nushell_0.118.0-1+trixie_loong64.deb
+Size: 54031760
+MD5sum: f85913dbb4902e8fdd660f5af482212f
+SHA1: 5ec0a2e0aa0e646e22519bd3180bccdec3a6e8de
+SHA256: 8309191217ac8a09e1dbfd5361803ea8032f67812615d48b940a3508f3876da4
+SHA512: 5239bed70dce23851a944fb46b031201888fa7bb31e2dadd26423560aa3ccddfd37d2db82f8de2f9391bcae8849a354fb9386dac4730aa204a308c834e3a82a3
+Homepage: https://github.com/nushell/nushell
+Description: A new type of shell
+ Packaged from the upstream GitHub release for Debian.
+
+Package: yq-go
+Architecture: loong64
+Version: 4.55.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/trixie/yq/yq-go_4.55.1-1+trixie_loong64.deb
+Size: 4228192
+MD5sum: b291cb66bf005ad620e47fc40cddad02
+SHA1: 9c5b97fb74a24d44cc0289eb3c1550ef536757f7
+SHA256: f1973bc286185221af6c0553c7d556cf5a8de66eb240f8fb0bd441a87b25b49b
+SHA512: c0b833f2072cc8be03b5e16867f1849bbf1a544ad2588592833566fc4908f86655b6700343199f7ff3e33a05570638095cdbc8f5e5c7bbdfa24f280501b05895
+Homepage: https://github.com/mikefarah/yq
+Description: A lightweight and portable command-line YAML, JSON and XML processor
+ Packaged from the upstream GitHub release for Debian.
+

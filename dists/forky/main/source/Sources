@@ -1,0 +1,1595 @@
+Package: act
+Format: 3.0 (quilt)
+Binary: act
+Architecture: any
+Version: 0.2.99-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/nektos/act
+Directory: pool/forky/act
+Package-List:
+ act deb utils optional arch=any
+Files:
+ 4a67901530e65ba5f55540357b9a3977 835 act_0.2.99-1+forky.dsc
+ c8ad0d01753003db0bcc6fe3db982126 6255536 act_0.2.99.orig.tar.xz
+ ef6e684b2ebffd5951e0f6b0a16dc20b 1536 act_0.2.99-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 39b8c420c4126ad245d69eae84f4cf8c4d523380 835 act_0.2.99-1+forky.dsc
+ 338f1d2bd7912c1407646069332c0284cd7ae1d2 6255536 act_0.2.99.orig.tar.xz
+ 94f6e3f9976bcd8297e98b3802e554214e0a3a21 1536 act_0.2.99-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 35b15b36b699e34d84a6270f2ac63140e5d20602dfb14b4a2b85856805ed6d27 835 act_0.2.99-1+forky.dsc
+ 3a1224b64cf66a0f8d4137a1d395cb24708c31b59d4484b0ecf1a327d5b5f85b 6255536 act_0.2.99.orig.tar.xz
+ 8fa775447fa1a7c94df166737c035ac07e73e6c2e092c952ab333597f3c033e4 1536 act_0.2.99-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 2e4e5ef2a07f41e31b48e6cc984215b52c5123b82c7ad6ebfdcf45820bb53d3a90b75fa9abf6a95ef7d8d85cc4ee6be8498ad279139cdbc87e49782534ab6bd5 835 act_0.2.99-1+forky.dsc
+ e7f60694acc1359fd5fe86ab578bcf24a07e2e114bf1910d8adbddb46b8b492bac8ca4f94b69bd12a586c50485cff3917e0364d05e877dcafbc94e15509bb6e5 6255536 act_0.2.99.orig.tar.xz
+ 45a834bf3dd4a844955ca55efacfa449bac1a4721d9299e4ae69cd3b0f42623b5be45142455fcc818bf0f3e2eb63f6dd60c8fc56bb72cb724a432bc40eef9216 1536 act_0.2.99-1+forky.debian.tar.xz
+
+Package: atuin
+Format: 3.0 (quilt)
+Binary: atuin
+Architecture: any
+Version: 18.29.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/atuinsh/atuin
+Directory: pool/forky/atuin
+Package-List:
+ atuin deb utils optional arch=any
+Files:
+ 253a8a11433023558e405ed34c41be8f 866 atuin_18.29.0-1+forky.dsc
+ 3e62e84fb14882074bcf66bf450ae331 21188508 atuin_18.29.0.orig.tar.xz
+ 01163f0fa206b145146c870f48555aee 1496 atuin_18.29.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 8310a316aa6bb018f6e5786449a11cbf3f7caa8b 866 atuin_18.29.0-1+forky.dsc
+ 9e5616f0dcc7b8a4493b45308a2ec162424dc8ac 21188508 atuin_18.29.0.orig.tar.xz
+ d7cf1d8a1b5cdee8b150346cbdf2ac53ff0a334e 1496 atuin_18.29.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ a5632f7ae3a4466a223e62739836fe41c1192d78ae012e8bad57ed3b84ebc1bd 866 atuin_18.29.0-1+forky.dsc
+ 34304cacc336846666bc3de71c77ee48677591c2f3d3db2537fa1bd4307f4b3a 21188508 atuin_18.29.0.orig.tar.xz
+ 53041c934e72d06e5150ffb7575272f01f1891c8f6e4cc4d4413b6efa07ebfd2 1496 atuin_18.29.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 2fd2312849e6be480b82de37eec904d552ed5076a023294cb1f5b30cdf5e5b9969b6dd2ac44174c59fd59204c1e8d515db75dd637e39e973fd6e22b9b760d41b 866 atuin_18.29.0-1+forky.dsc
+ d1e375b52fdc2cce14f0c61ced8bf0cf5b1ac4bb734dbbecdc90b60ba3b2751241cab2bedd8e2454c4494602e8db909d0df83b3811fff4e2b5b2231b72ee774c 21188508 atuin_18.29.0.orig.tar.xz
+ aca884d511d42b24746f99d62a2cccd6476c5463880c7303b3b89f66b4edee32f1429d58a7e843dec64206215c4c2c4abe1818b3752c0581aa481ce2d57ea2f2 1496 atuin_18.29.0-1+forky.debian.tar.xz
+
+Package: bottom
+Format: 3.0 (quilt)
+Binary: bottom
+Architecture: any
+Version: 0.16.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ClementTsang/bottom
+Directory: pool/forky/bottom
+Package-List:
+ bottom deb utils optional arch=any
+Files:
+ 57eecf7c89222be3142fb172b70f8b7d 871 bottom_0.16.1-1+forky.dsc
+ f0dd63377d6be65bbb738a2503118d05 1607692 bottom_0.16.1.orig.tar.xz
+ 4cce52a796fcc9f72aa0152bba67264f 1536 bottom_0.16.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 36ec99998c9516b08ef0502a9230e2532f721407 871 bottom_0.16.1-1+forky.dsc
+ 5977c3e35d71fde73a514e5f397a06d161273e69 1607692 bottom_0.16.1.orig.tar.xz
+ 59c1ea29d5f35ada408868b4737f02179b6ef4b1 1536 bottom_0.16.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 06a7c5edd1cc445a64c066cab8e39442e815404ea07eb64dc1696286e4a9e0a3 871 bottom_0.16.1-1+forky.dsc
+ 80b95b9482c2d4452bf28ef5c12f29b50b96f1f2b925eff8cf07fc739a4e34ac 1607692 bottom_0.16.1.orig.tar.xz
+ 259196d9cb5e1091558e6f5bdd6df440c0a58b6e9ec0f8d6d3e11d42d075016d 1536 bottom_0.16.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 1b4fda467eb27de0eca87950203524765529ca00b49479532572062def1cc1d5532eb66684c7b5d7b18a5b9961b1894cc877ac66f27b8043caa85ac99b71af6d 871 bottom_0.16.1-1+forky.dsc
+ ac7558b9caa75c2e67511efe5a4f67988943de54d9c5840d037837743367dde6ffa87ce1211c76d1d514ee9d17f924412d59dc0fce5840b2889f73539d46d132 1607692 bottom_0.16.1.orig.tar.xz
+ 8715656507f20290bb0db05982c765a690e69cf256787f671bcd01f88fe13cf53419c9b2a0db22a47a9ba19ebf5ebcb67d74d0fbbfce7a894f39d9944607e344 1536 bottom_0.16.1-1+forky.debian.tar.xz
+
+Package: buf
+Format: 3.0 (quilt)
+Binary: buf
+Architecture: any
+Version: 1.76.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bufbuild/buf
+Directory: pool/forky/buf
+Package-List:
+ buf deb utils optional arch=any
+Files:
+ bd0dcf91e4f08459b58e07c74e073a3b 840 buf_1.76.0-1+forky.dsc
+ 4512589a968679e0d382ebd24492cd54 25222608 buf_1.76.0.orig.tar.xz
+ 9d662ed15c302a483066576a269cc953 4640 buf_1.76.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ e6648340eb49b0eb4463ce3824859c7c9c8b81a4 840 buf_1.76.0-1+forky.dsc
+ f5d551d60291714be0140180f47c197fa8699c51 25222608 buf_1.76.0.orig.tar.xz
+ ca82c738a238215a0a71ebb6e201eb8560a9c826 4640 buf_1.76.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ b096f34d9bb7a377e1ffcd02a794b890d3369e12d348c9b01fb0934d20715439 840 buf_1.76.0-1+forky.dsc
+ b03de2bd171ea79e03b404ba46f903f0e9b1f9ffd47ed2f165cc407f03599dbb 25222608 buf_1.76.0.orig.tar.xz
+ a79c3b698ca29249d1f6f2d17824823a301b97246986e00b80790577bdcc4c84 4640 buf_1.76.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 4b05721663ada1024d8d90c0ccc74537cdab248bfc749e7ca61ed02485a571af56d20ee3c4cf9f77242bfa3657e24afd943ffd8ee7e9899fa8606a11a303dad2 840 buf_1.76.0-1+forky.dsc
+ 8a7a7a7c625a2b5b4c848bdcafc60f7c7dd2a6a1e534309f1aea50951333197b60b801b839a348db5f77042ed62e2d1198e736a8b4cb0d23d38bafc30e96c983 25222608 buf_1.76.0.orig.tar.xz
+ 2eefdf82c5f67c1d584289188a3f59cab4ee63f5248c0f05ccac38d6b151b1f89e0872349aec5230e081ac0d14c16783392519551a9e69a64ccb9fb1d38ce4a5 4640 buf_1.76.0-1+forky.debian.tar.xz
+
+Package: bun
+Format: 3.0 (quilt)
+Binary: bun
+Architecture: any
+Version: 1.5.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/oven-sh/bun
+Directory: pool/forky/bun
+Package-List:
+ bun deb utils optional arch=any
+Files:
+ 5ffb93dd0130e3d128182c280febfc2e 832 bun_1.5.0-1+forky.dsc
+ ccb2c12d137d0d1d1f139acd7217908f 60350036 bun_1.5.0.orig.tar.xz
+ 602f6a0f274ff141c71b196f3b38b05d 5620 bun_1.5.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ ec03af4b38e83964ebc3988e6698045c99bf15fc 832 bun_1.5.0-1+forky.dsc
+ 977ed58cd744b6ab8156910daa131439696f4f20 60350036 bun_1.5.0.orig.tar.xz
+ c8ee3ea01ffa59cfee2f5e0b1b89a28b4ffbdea5 5620 bun_1.5.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 30b01b52a6c26c3161c1d6ae3d554a77bcd0995e33ecc7604f803de362028aa4 832 bun_1.5.0-1+forky.dsc
+ e635aedc46a2dded3b3a1c79ccb0ec35681d4768791fc34be2660ab0a419ab15 60350036 bun_1.5.0.orig.tar.xz
+ e18acee353e9b39e39ac463bd411e786713b36d7bef9cea2670fef020d20adf4 5620 bun_1.5.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 35083f430fb593523d5a81b47134960d700894136bbf921137eef9e902654a0fd9a94871af4e8bb21a143b62ecd1c27b65d0783fd149944af487b2ae53cac864 832 bun_1.5.0-1+forky.dsc
+ 697ca64ef6a78c76302914f499fe73e5911c298c2703a7bfdad5e33c22691517fac51b312ba987f106fa43b0b849f1276252dad2a6f5a90ecce423dd68330c7b 60350036 bun_1.5.0.orig.tar.xz
+ 0a9903ea9b84354767e0e5fea10a5b4fad2804d056dbc3b2ea0c437c19cc9006ac52edd34afcdae456475939fe4566e606cfaae5797684f351f6d10c455fc296 5620 bun_1.5.0-1+forky.debian.tar.xz
+
+Package: dasel
+Format: 3.0 (quilt)
+Binary: dasel
+Architecture: any
+Version: 3.11.2-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/TomWright/dasel
+Directory: pool/forky/dasel
+Package-List:
+ dasel deb utils optional arch=any
+Files:
+ a673430a3e93176bd536a87aec991192 858 dasel_3.11.2-1+forky.dsc
+ e716947f9a5c9752338a421531c165b8 3049000 dasel_3.11.2.orig.tar.xz
+ bdaf7af919a03bee09f172c0f7fe7f33 1508 dasel_3.11.2-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 837de0798e094db24c141370f084fa7ab55daea0 858 dasel_3.11.2-1+forky.dsc
+ bdb76e5e6532100910c27df2afaee39072cc70a1 3049000 dasel_3.11.2.orig.tar.xz
+ e60fad6dead7afe54469d9a200bcd7f8e219d452 1508 dasel_3.11.2-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 868f542e74bd13b73efe5a51ec12b657bda1773638f4b1086a34fa751f49b44c 858 dasel_3.11.2-1+forky.dsc
+ 2037ca5d1cfe67165b4c54a8530b15557760fea7af735baff7aad9172da7d9b1 3049000 dasel_3.11.2.orig.tar.xz
+ 1c428f98bd4f8114f65364f74b0e7f8e601400dc4500b0991b45b90674d7d2fe 1508 dasel_3.11.2-1+forky.debian.tar.xz
+Checksums-Sha512:
+ bc1c93d3954fe3dfd8de013e18c98c696f99f197e98a7208d1349ea4e02a38b68e9c1a1a6a2bc2085ce20e5f777995dc5676d3a73462b5d647aef8fb6159f80d 858 dasel_3.11.2-1+forky.dsc
+ 54fc23130b5d54a33ac09cabcc479658b8382fcfef8f4fb489b85549555f0fd2c81261a195cc187699445e0ff24fc63d8db727dcffca9b8be0736e588fa68b60 3049000 dasel_3.11.2.orig.tar.xz
+ 557110cb0d1fe584aa835af1550009a7269d736efb64bc258fbedf3b055506fb5f1a0698795ec6b22d3c8ba9a5deb9f82e77dabf98050e85928bff2c33e78cda 1508 dasel_3.11.2-1+forky.debian.tar.xz
+
+Package: deno
+Format: 3.0 (quilt)
+Binary: deno
+Architecture: any
+Version: 2.9.10-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/denoland/deno
+Directory: pool/forky/deno
+Package-List:
+ deno deb utils optional arch=any
+Files:
+ 3fa5b8a2fcb6014ce41e025106e306de 850 deno_2.9.10-1+forky.dsc
+ 89908d9f672027f18556ef773a2cb1bb 31401352 deno_2.9.10.orig.tar.xz
+ 2c5e34051b96f0d8d55f15953e932f35 1504 deno_2.9.10-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 7c74af481f8ce7f0205feaa74e54f0264986cd2c 850 deno_2.9.10-1+forky.dsc
+ 2eaffee3362daf389457966d56065f535bb93c2b 31401352 deno_2.9.10.orig.tar.xz
+ b7e0a92c13a58490bb7179adf8bf816da198d0f9 1504 deno_2.9.10-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 91cd72e0488feda83df71ade9e1c0f37cd94b07896dff4593ee20f746adb2922 850 deno_2.9.10-1+forky.dsc
+ 3258badecc60c5024b7c252daf12ab367d24c3f4a41266f4c9e4ef9c10ee2deb 31401352 deno_2.9.10.orig.tar.xz
+ c29658b5bc77bacd92b9d52d417fd2abb9a60ea0a7d36f280c2a2fbd420955e1 1504 deno_2.9.10-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 880e9f9ae920e53868cf0604f624422b5d9a54731d14eba0e9810c65094a0d65fdd9e40017bcc896da08a2046a5e0a38f1f22d3ca5f3bb6e4fc99c1b36a55c3f 850 deno_2.9.10-1+forky.dsc
+ 146e3a03d84488e0d912999e16299f41e345e213b9ddfff6f6cfe946366e7634d4e01f9521645a3bcd2f1e6bb384fe474714d45c7df431f469726bf50176094b 31401352 deno_2.9.10.orig.tar.xz
+ 1c01c995c3efadf487df1704402907a232586097cea112326d80570f78e13e14722de95d422334bce16f58fc571c9c8f949ac0c673a62595e2ceb5881064e7c6 1504 deno_2.9.10-1+forky.debian.tar.xz
+
+Package: difftastic
+Format: 3.0 (quilt)
+Binary: difftastic
+Architecture: any
+Version: 0.72.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/Wilfred/difftastic
+Directory: pool/forky/difftastic
+Package-List:
+ difftastic deb utils optional arch=any
+Files:
+ 3dda3e9a291e817373b14787810ccdc4 906 difftastic_0.72.0-1+forky.dsc
+ 97601abbe85c7f393193d7702391fe2c 6054392 difftastic_0.72.0.orig.tar.xz
+ 30e328d4502d8de3739d771ebf4e9ea6 1560 difftastic_0.72.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 8d1ea02e341b611be9fd322e9920d4bf93759c23 906 difftastic_0.72.0-1+forky.dsc
+ 3f62ad38a25647e08e46588deb4e07b7f42aeae2 6054392 difftastic_0.72.0.orig.tar.xz
+ eae190ba5a9b7774e129486b86914d613e7964fa 1560 difftastic_0.72.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 8ceb4d93225d4d151e3fe636ab3e09ac37675967897bead80352491f301b531c 906 difftastic_0.72.0-1+forky.dsc
+ 6694b8aae25969ea808a036ac01074721240067edabf80d0f4205e88af429848 6054392 difftastic_0.72.0.orig.tar.xz
+ 6457ab2d52ee9fb8709da71989e21469909b165176d2a165460bfda54c508e2b 1560 difftastic_0.72.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 65f3defe6b805f329cc3d32da6a5b70b00ec7071784fc961f5bee9b83e2732c38b2b16fe96c907f6c01f518354ba71a21011e7dfaac37390c1ffc41aea92fa2f 906 difftastic_0.72.0-1+forky.dsc
+ ed63c219d238ac617a6843a21d3dd8d3fb38cd66bdc2d79f443ea716f1cb24da047f4bbdd3d033290fa668677b3f9ae20267f8a7892af12c7d328851db187b96 6054392 difftastic_0.72.0.orig.tar.xz
+ 6954c6e97c71c3490f09991547219aa1e0ba7dcb68158d38cfcec420413122afe8d06f97a3818abba6ae131018fd987f1c11776e2e5cc41b7a9068fba9ba3af2 1560 difftastic_0.72.0-1+forky.debian.tar.xz
+
+Package: dive
+Format: 3.0 (quilt)
+Binary: dive
+Architecture: any
+Version: 0.13.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/wagoodman/dive
+Directory: pool/forky/dive
+Package-List:
+ dive deb utils optional arch=any
+Files:
+ 1e415116a6ef977e414b0172a8b9becc 848 dive_0.13.1-1+forky.dsc
+ 2ede6672c8387396f396162582071441 3073748 dive_0.13.1.orig.tar.xz
+ 106d5ffd7dbe3540e53bbeb1ff05153c 1532 dive_0.13.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 62941018169e21ef724e31c7810761e84eede9c4 848 dive_0.13.1-1+forky.dsc
+ e1ac8b3ce3eaa306a90f62b14730f6a21d2a2d94 3073748 dive_0.13.1.orig.tar.xz
+ 0f740d021329a99063f19e59aa8b25f833ffd3ad 1532 dive_0.13.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 5c0db9a3e38dae530ce41cfe950c4b3f7fa588efdcfe939adbc4e0d14c95999b 848 dive_0.13.1-1+forky.dsc
+ ac8075d4513288b156b857c05ae75bc75e2d9dc82a2a8827b32a01b8e9135ac9 3073748 dive_0.13.1.orig.tar.xz
+ eb2fb6b11fc588797701a967dbf85537ffc995fa8bb0e96ed381b0620ff14198 1532 dive_0.13.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 08d72867b3acf7bc39ef0c8f915645549b40f787b556dff97529b0fd6339d32f3b9bc1f05dc3bc626415a72c19c959936108b60e6e5ddb87438709b66f0f9b3a 848 dive_0.13.1-1+forky.dsc
+ 253e386c8f590b4c9839dd03cb71e9d12550d00dfa2d8cea408b5dafbd0e86e839b622549fafa1423f43b3e867fdcf2d218748aa8539f4128e14490147af1c72 3073748 dive_0.13.1.orig.tar.xz
+ ac1496204c9576ef9864e9bcccb81d4863fa35d6e48837433890bd73664dfa6aa76041bce479be7d38fa2eb602e978519b283a62230a6caf7364e346e0284c05 1532 dive_0.13.1-1+forky.debian.tar.xz
+
+Package: du-dust
+Format: 3.0 (quilt)
+Binary: du-dust
+Architecture: any
+Version: 1.2.8-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/bootandy/dust
+Directory: pool/forky/du-dust
+Package-List:
+ du-dust deb utils optional arch=any
+Files:
+ 0ebc50698d6bd24fe1ead890bb870ad8 864 du-dust_1.2.8-1+forky.dsc
+ cde77bb23442e7e365f2945674b810ba 897940 du-dust_1.2.8.orig.tar.xz
+ dabd2859cb784f6844d5c0cd81789af2 4628 du-dust_1.2.8-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 03319cc0afdc8deb4e974034af53e457cd90e71e 864 du-dust_1.2.8-1+forky.dsc
+ b63eea1afb39e6471567dea44a68cd5409301cb0 897940 du-dust_1.2.8.orig.tar.xz
+ f0cbe1a5f825213a8b764820194a258f76d7478b 4628 du-dust_1.2.8-1+forky.debian.tar.xz
+Checksums-Sha256:
+ d698439bce2c794f4d53ddcc31f49dbab5fcecc5c4ce11809c2a6575cb269cef 864 du-dust_1.2.8-1+forky.dsc
+ 68e69e1e68e0f242c90dc5eca5b62befa5e6c1a7eb1f8876c56364abeb8f6ef0 897940 du-dust_1.2.8.orig.tar.xz
+ 2b16566568745e5e7d2837c99081d99dc0e454d925f299eb73f3fc7b08027809 4628 du-dust_1.2.8-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 34908348401c97eee2e4583d9d03bdb5521450b9c7258282af3c4fc9489ae6df2f30ecfbb2f0ce290340806fe1c1438e1ac1e5b706e486a72343788ec7343e76 864 du-dust_1.2.8-1+forky.dsc
+ e71b07350ae58cace1eb6d68b32f8c2f9e3e5afd7ed73b73b22b1f41b23c977ba705f96968a493c34c6a24d14d5ee513354dc45601d0d39ffdf5fbef202c093b 897940 du-dust_1.2.8.orig.tar.xz
+ 1a5b8159820913d0c6b0f0e6b70db9a110dbb29f394c1031b8d0694feebf7758b87d63f75198f3cacbaabee2f95306b3e6cc59832c8221d6f24e36147b3feaab 4628 du-dust_1.2.8-1+forky.debian.tar.xz
+
+Package: duckdb
+Format: 3.0 (quilt)
+Binary: duckdb
+Architecture: any
+Version: 1.5.6-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/duckdb/duckdb
+Directory: pool/forky/duckdb
+Package-List:
+ duckdb deb utils optional arch=any
+Files:
+ 7ffdb74704f7e01c01914c6b2a66dd42 861 duckdb_1.5.6-1+forky.dsc
+ ad4a47846be5e4ecfe100bba77c520d4 14734172 duckdb_1.5.6.orig.tar.xz
+ d6ef969fe51ff4820f6cea692c727023 1504 duckdb_1.5.6-1+forky.debian.tar.xz
+Checksums-Sha1:
+ d5107ce9b1f63a87fc1ffcb7b5b789690c3162df 861 duckdb_1.5.6-1+forky.dsc
+ 8cf4527eea04fa71482825a23fb7efc725b2ba3d 14734172 duckdb_1.5.6.orig.tar.xz
+ 8be8dadbb146bd56c3f48809035b955e28922fed 1504 duckdb_1.5.6-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 083bde2bfc8c2ce9408045e2ef6ba17373e3c2b12f392e9c69cfc388b1445919 861 duckdb_1.5.6-1+forky.dsc
+ f3447995c7ecb38f43ae783219c478ac81395fc305f493be4465d96f35104793 14734172 duckdb_1.5.6.orig.tar.xz
+ 4ced231efc59fecae75b31fd28133f4bb0c06219340b7e8cc4d86239bfcf3c96 1504 duckdb_1.5.6-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 15c8385278b7fc694760bc245b543b2665514c019c48205b5f8b8ed5c84f25099780bacc4a216e94249cc0a56106b2e5e0480e0acf99648e73e6894da0aeb087 861 duckdb_1.5.6-1+forky.dsc
+ 129be9a529b4a06595d07d1b58fcfe3d5a1d605a6a4567dbffc77f27be5a87188793ee49573b37cfcad9bf4acc3481fcea7b9e2ffb48cb7e02cb03302cc9468a 14734172 duckdb_1.5.6.orig.tar.xz
+ 38afb7521bd4e45d63818339054f4bafd749627449b19b888da9a773f49f7e5d3280b931521fcfc3a764d06584ea20b3715cf54a433e4c3a40914370eb2a03b5 1504 duckdb_1.5.6-1+forky.debian.tar.xz
+
+Package: eza
+Format: 3.0 (quilt)
+Binary: eza
+Architecture: any
+Version: 0.23.5-3+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/eza-community/eza
+Directory: pool/forky/eza
+Package-List:
+ eza deb utils optional arch=any
+Files:
+ e20de1cc054d61f9f96674d379bf7598 839 eza_0.23.5-3+forky.dsc
+ 54552fc8935a845a0cd4f7dd06b7ce1f 990064 eza_0.23.5.orig.tar.xz
+ d3a01b42aea39bc956003773cb4f1d1c 5476 eza_0.23.5-3+forky.debian.tar.xz
+Checksums-Sha1:
+ 42dd3acb4465c9b798404b7aa71b995172b92373 839 eza_0.23.5-3+forky.dsc
+ 218af2ed965a084a807778b4846c68cdeebbfa5c 990064 eza_0.23.5.orig.tar.xz
+ 2c829c78f43fcfa3dfb2c73892753ce2f34575e0 5476 eza_0.23.5-3+forky.debian.tar.xz
+Checksums-Sha256:
+ ce089e1477b9ccf389a416b4f940db28cff35e150c4d55e1f005bcdeef4b1398 839 eza_0.23.5-3+forky.dsc
+ f9f453250c78ac468cd085804d122321280abc32b426bb8abfdf65cf11745034 990064 eza_0.23.5.orig.tar.xz
+ 9cf91a0b261b062631ad7a4fc093eb8864e08a3e4d44188f75f114336d31c0bb 5476 eza_0.23.5-3+forky.debian.tar.xz
+Checksums-Sha512:
+ 68c51772c629d2d6f5a2611a6db92714a910df1810c7bf9f169ec8aae8a617d46bfa39ca734fe792708fec262aa74f4dc02b71d49580a63e1f3b1fb7ccf8495c 839 eza_0.23.5-3+forky.dsc
+ 7dd0ddf5d1f4448eef90281cb36fb535715c007ac4305e1452a0899dd94f06c82daf79c64d4f35184ddf5df3561d99fe066f49c662f39eab5100ef820b52776c 990064 eza_0.23.5.orig.tar.xz
+ 2a7a2e67f00a5d71e741e710e1d75c19e94ca5160a6417e05aec6fa1738f7fc446ddb6cdf50259c57313bcba8113c1b00cbb3fe0a8acc38e524e62ef90d6a6dc 5476 eza_0.23.5-3+forky.debian.tar.xz
+
+Package: fastfetch
+Format: 3.0 (quilt)
+Binary: fastfetch
+Architecture: any
+Version: 2.73.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Directory: pool/forky/fastfetch
+Package-List:
+ fastfetch deb utils optional arch=any
+Files:
+ 05c371927b448d5223e94a57cb5492cb 899 fastfetch_2.73.1-1+forky.dsc
+ f5e37df12da4fdbffa087f736fa07119 934596 fastfetch_2.73.1.orig.tar.xz
+ b2d81d32369e7669490d2102f6d4fa0c 1544 fastfetch_2.73.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ cb3f01fcb77432abdefb787df827a0623bd2b54e 899 fastfetch_2.73.1-1+forky.dsc
+ e7fd1a928860b3ec84bec8eab82e00c6a8fdaf58 934596 fastfetch_2.73.1.orig.tar.xz
+ ecc29a33e81d9054e2031f3ad99258246263469e 1544 fastfetch_2.73.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 81c087b1e84d00769e68a70cd98f6a2875ddfeb09181cb95b1f38b5cdf9809e5 899 fastfetch_2.73.1-1+forky.dsc
+ 66b0384f6b6f1d8272be03c6b2c5c3cd6e34c43b4a4bf5361ae8561a598f9a21 934596 fastfetch_2.73.1.orig.tar.xz
+ ac025b59706a97a83eec4e2dab761de523449432bef9ea2ae1d095b424ebdcba 1544 fastfetch_2.73.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ bd53b7c156e082aa1b4fbb9eb664f56400d5356593a50cd113d1b6f18f1ca0983129de005ccb1b5cee95a8fcb1610315a1968ac4321bf319f378cf9ea786562d 899 fastfetch_2.73.1-1+forky.dsc
+ b7c4144c146d1bb0bff7f002239c21e35642cbb5d22881c89723f8e6ede0f148376339f20cfac2a2a0c3e79b7ea3ef87c4c6a87a5ddf7f754f8d561c3ddfe655 934596 fastfetch_2.73.1.orig.tar.xz
+ 624874fc4796132dffed9ea38499b34154163dc6daf640a9988bb6b7c55707838c7f90cc58cd7244c0a66fa49d42824f05c5244900e3f4e4ac9aec82baefe953 1544 fastfetch_2.73.1-1+forky.debian.tar.xz
+
+Package: fd
+Format: 3.0 (quilt)
+Binary: fd
+Architecture: any
+Version: 10.5.2-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/fd
+Directory: pool/forky/fd
+Package-List:
+ fd deb utils optional arch=any
+Files:
+ a8412aae5a346af48b865ecf2d9a06ca 826 fd_10.5.2-1+forky.dsc
+ 0474992702f0462a321b63fd88e571d3 1274196 fd_10.5.2.orig.tar.xz
+ 2594efd47ad35083eab053cc0618b872 5052 fd_10.5.2-1+forky.debian.tar.xz
+Checksums-Sha1:
+ ea9e9ca7552b6b4cdeabda917ebe80a499032c84 826 fd_10.5.2-1+forky.dsc
+ 6f4e24f4ef8d44f93dce243ec348e0d7b850fe2b 1274196 fd_10.5.2.orig.tar.xz
+ 7dd6730f0b268659f94fe968b90cb411de0d36a7 5052 fd_10.5.2-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 28b65605cdb84393408a228990fcc89d4d6c8172b3d04f13883ff3113b29274c 826 fd_10.5.2-1+forky.dsc
+ f1dc53e715c4dcc67a01c8c8faacb7782a69026efe29d3673419cba73269a9f7 1274196 fd_10.5.2.orig.tar.xz
+ a0f3c2ffb01ff5fa6659282d2f4c5ffea43348baa1bd7b23172362c8d4b392a8 5052 fd_10.5.2-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 7a878b7e5d0f4eeb393119b565c7dc066185e55ae993c9b9a22abfce0c487d64b84297766a1c6cc1b0c96292529d360ae043f090faf0080a58688dd17dbc241c 826 fd_10.5.2-1+forky.dsc
+ fe7803f6d4f31b53ce267de9c29095a0fccc74fb1d7e8a211bc41ed8a3bcf72187e1d7b6416399261e264e0c9eb7e35a57804a11c7520f08fd60dc4a1b02c968 1274196 fd_10.5.2.orig.tar.xz
+ d76dad16e1dce2b93e5749b4d72a627ced25d4d5cba384e036715996fa6babb8336ad041cb7a8f5229900becce901b1866238005bbead41ebc31ff91a68123a1 5052 fd_10.5.2-1+forky.debian.tar.xz
+
+Package: fish
+Format: 3.0 (quilt)
+Binary: fish
+Architecture: any
+Version: 4.9.3-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/fish-shell/fish-shell
+Directory: pool/forky/fish
+Package-List:
+ fish deb utils optional arch=any
+Files:
+ 988ace6a2096fb9dc0723a40f12ada00 848 fish_4.9.3-1+forky.dsc
+ fd941ff8dc98e8a932cf23daee004552 3216356 fish_4.9.3.orig.tar.xz
+ bcbe2164f5f432772de9b0f3931c0c1a 1300 fish_4.9.3-1+forky.debian.tar.xz
+Checksums-Sha1:
+ e3e0fd9387ed2860799c05753f638ce2245ca6cd 848 fish_4.9.3-1+forky.dsc
+ 0304d271135dcdf919104002ff4f428484b180a4 3216356 fish_4.9.3.orig.tar.xz
+ aa48d78ad24f769927ff8b8ca474229f2cb5b45c 1300 fish_4.9.3-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 29f415ef72d2aa2033ca997c1b5ea23dd334381bf9d05a51d5d00bce21e8cc59 848 fish_4.9.3-1+forky.dsc
+ 522fe794b1f0988555cee2b84f4db0be52810bf8e85727a24c90999c07a139c7 3216356 fish_4.9.3.orig.tar.xz
+ b2a2c94971fccf0b32d06bdd050dbe2876fb1c98b846b61d671f351beb88ff78 1300 fish_4.9.3-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 582c68272b51e51744f97314e67aaf83bb6fa1bda7b5f222b03a656d92a9285fc004b90fe10cce19d9a0ad87066333492808c8e84ba171d3cee1f9cfe9dc6a96 848 fish_4.9.3-1+forky.dsc
+ 5cb1f2614d38169a261007e9c2e944f5eb56ed2ccccdfddd3f457a3079948910ed5b9f11fbe354db362c31d2b40d2a2f65c9d7c91ef41841e94d5af94f4ab278 3216356 fish_4.9.3.orig.tar.xz
+ dcd221a3e329e4b01e46a7d4ad7aad4af7f2f80c0222656e227c476adfa06ac13f8fe5c22a226a8192f50465817d7061b57dd3f5108ba5a679518c4113f02443 1300 fish_4.9.3-1+forky.debian.tar.xz
+
+Package: fresh-editor
+Format: 3.0 (quilt)
+Binary: fresh-editor
+Architecture: any
+Version: 0.5.13-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sinelaw/fresh
+Directory: pool/forky/fresh-editor
+Package-List:
+ fresh-editor deb utils optional arch=any
+Files:
+ 2da835ef4ff03023ff33fdf8ed91f4ba 925 fresh-editor_0.5.13-1+forky.dsc
+ 9263f230a5eb13430e99c9b9eff9e40d 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 538c30be364c92467d57d648beba0c99 12232 fresh-editor_0.5.13-1+forky.debian.tar.xz
+Checksums-Sha1:
+ c231d2ba9bc31f4609340eaac55c7c0795df0777 925 fresh-editor_0.5.13-1+forky.dsc
+ 57af51481c48097e09395a3546a4ffc547477203 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 0b35b4dbabeb6536cee98a8b0ca505ecc48243ef 12232 fresh-editor_0.5.13-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 7beb0f36a3e7b7e85cdd257260b64cf215746033f1d9120a8c0d5e6d3ab7e843 925 fresh-editor_0.5.13-1+forky.dsc
+ b62fbfc891a522ab5a706a9b649e2aaae81d7222f26a10071093fbae5932b345 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 14227717bd049291e75b5f25641cf223cb92a8d634733d57b25e1e881744c1dc 12232 fresh-editor_0.5.13-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 301ad6c04e2793f5440c02d44bb387666b885a562bd14d6de41280f42fffc358361034ab93f81f9f31e6bb6576db94df6b56c9b9d441b4d69ee9422c665d7818 925 fresh-editor_0.5.13-1+forky.dsc
+ 067d6bcd12d50ba7818d6b084a4dea15e742f957cc4aa355bcfecdd2ef41ece12d4f9dc9b4a9979293626b993dc6a4eddb1e5760ea496accd8454ab7c0c46c50 17263272 fresh-editor_0.5.13.orig.tar.xz
+ 652f33761c937ca90a7080b2812afadcffdf602ee86fda7f4f6ef87f132794b45a0bbb84f980b013acdbfad58830f3da96dc787cd110248bac9ffc3ee3087e9b 12232 fresh-editor_0.5.13-1+forky.debian.tar.xz
+
+Package: fzf
+Format: 3.0 (quilt)
+Binary: fzf
+Architecture: any
+Version: 0.76.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/junegunn/fzf
+Directory: pool/forky/fzf
+Package-List:
+ fzf deb utils optional arch=any
+Files:
+ f04bbccccced54b8a69f9ff245887468 837 fzf_0.76.0-1+forky.dsc
+ 452d972314f6cabe146933b480769af1 1825084 fzf_0.76.0.orig.tar.xz
+ 598f23f1714d8cd0820908607b723176 1508 fzf_0.76.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ fecfea2c8830133d5ba31001839c2a2753546c9f 837 fzf_0.76.0-1+forky.dsc
+ e8a57029a36fe85ab08f7b8f113845dd2c921d51 1825084 fzf_0.76.0.orig.tar.xz
+ 76688e981bc6de62c7ffd84c3fcfe7beef34c19a 1508 fzf_0.76.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 13676bd00909f3573418f7d1e8af843fd4605ee991c96a676bcb369be3d5c30b 837 fzf_0.76.0-1+forky.dsc
+ 3990f72eef963c98f40c410282cd4a2def96b78bee44285ad3a374291a7f2690 1825084 fzf_0.76.0.orig.tar.xz
+ 490471f9e3add11ba9873e05a51af780affbbac3d244f243d46881e91a3bb532 1508 fzf_0.76.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 462eadbfc95f13f378966e5acd6807c60de757477d3252f2f8fec643f5546b82eea0b6bdaf836fc2fbcd7f5341fbdfaed30311528127c6a49f0f52eb8ff1ffd6 837 fzf_0.76.0-1+forky.dsc
+ 94433f3eb196f782bb391ba313c6587133bea5d5e1fd4058fda98e9859499572794dcb1c38d1ffeea65bb9720f82ce54c4154cf9cef918cdeb7fc40690a1a059 1825084 fzf_0.76.0.orig.tar.xz
+ f0250d3309ad96dc4cf355aea82dacde599cacbb25ba277dec9910fbd3a4d4e03a630c5941288fc20c916c30dcae0b1704885760080824f1d8e991c923277edf 1508 fzf_0.76.0-1+forky.debian.tar.xz
+
+Package: gh
+Format: 3.0 (quilt)
+Binary: gh
+Architecture: any
+Version: 2.108.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/cli/cli
+Directory: pool/forky/gh
+Package-List:
+ gh deb utils optional arch=any
+Files:
+ 10553f18cef53bce191e95435f1ba03d 833 gh_2.108.0-1+forky.dsc
+ 22bc1a1a65de88dfdbcffa437e238c32 11064616 gh_2.108.0.orig.tar.xz
+ 7c0ba73d7dd7788b8d3efe03ba6689c7 1500 gh_2.108.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ e23ff6af8cc95f1819ddd31fc4eabfeb55bb6662 833 gh_2.108.0-1+forky.dsc
+ e760056ab05396cd2f12aae9c74f42ecc7a7453b 11064616 gh_2.108.0.orig.tar.xz
+ 03419e7889692aa7c6a457c8564308b847b86055 1500 gh_2.108.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 4b0b7cbe207859a997fe6df516bd3645aa92d863b150743afbb636a5e14e216d 833 gh_2.108.0-1+forky.dsc
+ 8e1b29cd5acb4b7b700d759ef002ae3837089af4b2e60686562893fbb40f0ee0 11064616 gh_2.108.0.orig.tar.xz
+ 07f406aa69f44ac1fd66c2f6ceab85fda2596a6e5708a0efafac0964fd946b0b 1500 gh_2.108.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ de4030408b743f317c6a27cc227d848dbf1ba3621e43d3cb30aa6b385c7325c61714e7bad8f46dcea689a8cd5b25835a5ff1ba425b4fb89722962798817075c0 833 gh_2.108.0-1+forky.dsc
+ bf3d47d2646c33432fdfea988c2837c002c1f1085637ab73328bbdd7a82a2bd8ef5cd3fcb3f928577673ab8f79d222cc1801dc675c5b3a63feeb2da6068f68d2 11064616 gh_2.108.0.orig.tar.xz
+ 2c210d8bc562b936a4954dd6c5204cffa05f6242680a452aab3a26315187153c05999aae7f4906a961e9559657a6ef7d244c067f5846cfc452e7fb5f1df53636 1500 gh_2.108.0-1+forky.debian.tar.xz
+
+Package: git-delta
+Format: 3.0 (quilt)
+Binary: git-delta
+Architecture: any
+Version: 0.25.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/dandavison/delta
+Directory: pool/forky/git-delta
+Package-List:
+ git-delta deb utils optional arch=any
+Files:
+ 214b6dc2a3127976f83c193c9b48474f 895 git-delta_0.25.0-1+forky.dsc
+ 9094f21a5c589367f032dab76d8bfa40 6417172 git-delta_0.25.0.orig.tar.xz
+ 478ab83cc076399577276a9e149fe02f 1496 git-delta_0.25.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 54fd609f75c53a1888aa3cda1e48e9b1a62885ea 895 git-delta_0.25.0-1+forky.dsc
+ 265ba47477f5efd693398b4c0529c8bb27a61cae 6417172 git-delta_0.25.0.orig.tar.xz
+ f566dde36e3b326766211d14a0a67ccc8ed48696 1496 git-delta_0.25.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 1f68498dd08204b600c2d3fc7ae06e202d53c6245c662733b67d2b14de7d1f16 895 git-delta_0.25.0-1+forky.dsc
+ c2c14ed6651c614e440f7d9404303812f0fbcdfc393e5e28287e012487b1d0c7 6417172 git-delta_0.25.0.orig.tar.xz
+ dddbfaae6f3d0f33bb963217b0ed1b65ef403ee2807d982529acc96d96de532c 1496 git-delta_0.25.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ d0bf3e0879377c5b7de21503ffca0361369b265b8fa88967e3b712c90ecb7b1b614c2a1a25cb182055cec6011a1833c4230823bf83dc79a9cc4ccaf2817b3331 895 git-delta_0.25.0-1+forky.dsc
+ 46be572184ce98993a6ea3fee0af50b06a9810481b65c0912b2233fe6da1d13f3cbb6c20e6c9d1692561f51309c727ea8a9ed348e4bb331502b0caaec208d7e8 6417172 git-delta_0.25.0.orig.tar.xz
+ f9d815ed9ca829cdd91867324ad5c8ba5e3880acda4fe629ad336522bd3fe2414ce33670956f473706a1e854c3ac600ad95bdf680086811b879d82f0ec21e7c0 1496 git-delta_0.25.0-1+forky.debian.tar.xz
+
+Package: gitui
+Format: 3.0 (quilt)
+Binary: gitui
+Architecture: any
+Version: 0.28.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/gitui-org/gitui
+Directory: pool/forky/gitui
+Package-List:
+ gitui deb utils optional arch=any
+Files:
+ 317d145f24f6b0ae9f9033be4fda503f 858 gitui_0.28.1-1+forky.dsc
+ 196477a63be033085efad1b2930ea219 5410300 gitui_0.28.1.orig.tar.xz
+ 3cccef973bf90d43539c1648eebbb5ca 1496 gitui_0.28.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ f8fe2afb38f53f1909e2d3353a19d7398155a2b5 858 gitui_0.28.1-1+forky.dsc
+ 1310de9399d8177f6841532b7cb1a12fb077052c 5410300 gitui_0.28.1.orig.tar.xz
+ 678974db4d58cb202dc3eace4dfa1209bc305d51 1496 gitui_0.28.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 9ffd9567f213010f375edc46bc6bf8332af0950b46a20a43404c0b0d2c5ce616 858 gitui_0.28.1-1+forky.dsc
+ 65d069197b3d88fbcfc3af3e7d6c377f73fd07516acee7b0d7c79a3988cdc68b 5410300 gitui_0.28.1.orig.tar.xz
+ 3bb382527803b2d0ba7d8b16efef1b24b75e18d26199a4d930461cfe1c3d7444 1496 gitui_0.28.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 80c2c9b96365f53d6cec6e525a86a57818fa3ca0b253bd43cf7fc7d88e0bf219d13bce0ae8b3cf28b66922a128195a1f4cb88d290d06f949d30004467c2608a4 858 gitui_0.28.1-1+forky.dsc
+ 13d1af268168e0964ec587dcb5b34e8a583360b8ea69b807ea04583007de839352c56fd4d2038a53173df022f272f5c710ada5907522d71388f3c9947ca502ac 5410300 gitui_0.28.1.orig.tar.xz
+ 5a85488eb9cec84781cd06b3ad5f277b8263eb5b2a58f5d1eb8254662c8ba64e4d25f27f4e1a9e83fb2d01b56eba8b6e01a9c747fe081fddec0afe0d03e66245 1496 gitui_0.28.1-1+forky.debian.tar.xz
+
+Package: gum
+Format: 3.0 (quilt)
+Binary: gum
+Architecture: any
+Version: 2.0.2-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/charmbracelet/gum
+Directory: pool/forky/gum
+Package-List:
+ gum deb utils optional arch=any
+Files:
+ c1abb143b2830b14cc2fe801226cd325 835 gum_2.0.2-1+forky.dsc
+ acd2847071193b9e2d50bc5068e65a77 3716380 gum_2.0.2.orig.tar.xz
+ ac9c6a93a20464c008c93cadb19569b0 1508 gum_2.0.2-1+forky.debian.tar.xz
+Checksums-Sha1:
+ c3250aca0a4eea7431d39e12805a2117ac936d76 835 gum_2.0.2-1+forky.dsc
+ d85da27594f39310992cee10080070a93c619362 3716380 gum_2.0.2.orig.tar.xz
+ 48176d2fda63c9f604822b86d7a79f2307407823 1508 gum_2.0.2-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 865508135966273c9a1f47f046b7af738edf08ef6c18bddc8f237d7860ecd44c 835 gum_2.0.2-1+forky.dsc
+ 27ffbd26418ce73e609076de00198144075dd40d7d33d8dfdbb358b02e7c607e 3716380 gum_2.0.2.orig.tar.xz
+ 1f5b22d384e41eac8793f69edfdd14ee9d6782813da26a6368481ac50cadbd86 1508 gum_2.0.2-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 02e5d902dcbf800f2e182534e03e7d5d45c807491410fbe2799c66437c341dd8398ac56c1e27eca4769d8e91e6fe5f6f3e3397c80300c35e6dfc4cb1f15342f5 835 gum_2.0.2-1+forky.dsc
+ 8ef8723f7bfa6b0bf88f06c182f4a4c383eefda75dc5a60a63cde7224a4acc7169bd899d448aa26db0164c35c8a0bfe4eff080c20839f4faa8b74748ef6443e8 3716380 gum_2.0.2.orig.tar.xz
+ a7ac82492615859d55f2e92262157beb9ea5dd22fa34eb4c74bde1bb6ac47ac2a6cb7a314c5484df369ca9dec7cba7e60bae693979bd72c3f3a777187e42c0a5 1508 gum_2.0.2-1+forky.debian.tar.xz
+
+Package: helix
+Format: 3.0 (quilt)
+Binary: helix
+Architecture: any
+Version: 25.07.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/helix-editor/helix
+Directory: pool/forky/helix
+Package-List:
+ helix deb utils optional arch=any
+Files:
+ f9a00bbea035c16718f48eb539349c01 871 helix_25.07.1-1+forky.dsc
+ f1265595f268a9b3b6e7188bcaa44e19 16626744 helix_25.07.1.orig.tar.xz
+ 776e4578b01601228cf191bed0c21996 5940 helix_25.07.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 14871f55f43baf7dcdd69b46255881bda79add45 871 helix_25.07.1-1+forky.dsc
+ f5b72284e8e8dc920109a04c63a4c1ba8e82902e 16626744 helix_25.07.1.orig.tar.xz
+ 9150d731a6ff1ac45f4d45e563c5d9714d05a8fa 5940 helix_25.07.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 51b26888df138f6ba797c79c19c58272ad65aed6cf9b25f4175ea906de27b3f4 871 helix_25.07.1-1+forky.dsc
+ 48a5f56b2107e64bf97d98d2252906864422e47b5a1af200f8d71ffd61a47cf8 16626744 helix_25.07.1.orig.tar.xz
+ ead8c806715ee63319f11e7b23ddf7c6f1c194c8fa581d5a9c7db642d121ff18 5940 helix_25.07.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 185ed7c9bbedde60a8c0fc406bb69e80c2934b405ce5e6ec478175fe47d2c041c99be2894af5a799da34ae5d1efabd36ff4a9b6e58ff6c9df532e036449c3348 871 helix_25.07.1-1+forky.dsc
+ 2124c182824b82d7de4369123dbc40c53ccdd0c7c3aae5dafe3e7b6958216c9313fb933e60ab07c558393041ccbd122ecce6bdd52365c74eca3c3b03092cb9b4 16626744 helix_25.07.1.orig.tar.xz
+ c10e524c66afdd06c4cc1f4e9aa9be73216c3e00554b35f1a8529dc1fb196b467d4ebe400147b864c71ddb2c57b65b9aa4d69a026561128e48068875a2ac80c9 5940 helix_25.07.1-1+forky.debian.tar.xz
+
+Package: herdr
+Format: 3.0 (quilt)
+Binary: herdr
+Architecture: any
+Version: 0.9.5-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/herdrdev/herdr
+Directory: pool/forky/herdr
+Package-List:
+ herdr deb utils optional arch=any
+Files:
+ 155211ee28f6a678336d75a8150570c8 850 herdr_0.9.5-1+forky.dsc
+ b90306ec4085a8ce9af8e9d585e9f551 7509304 herdr_0.9.5.orig.tar.xz
+ 9f0b11e0824bcd48c0b331413573ed76 4628 herdr_0.9.5-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 43532f70fe853ce3c062adbdee9793d63ccae20c 850 herdr_0.9.5-1+forky.dsc
+ 2008893f13fa1dbb596abc9e1f07d18c42ef7177 7509304 herdr_0.9.5.orig.tar.xz
+ 55d169dbaa31d015967a7b2125bd7b4dfb6bbd02 4628 herdr_0.9.5-1+forky.debian.tar.xz
+Checksums-Sha256:
+ c358edaf58e504144a624448a9d3d1c02d35a84c8aa976b329abfc56e1a19fa7 850 herdr_0.9.5-1+forky.dsc
+ 0256a692ae2ac32bf45eede3fd359757726fac74b4319aa7847bcc29486a02f8 7509304 herdr_0.9.5.orig.tar.xz
+ 07fed09f4f92bf18764460a0c87b9d0fb682661e5c265a5592d9c99a1bca6459 4628 herdr_0.9.5-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 0e8bee0b900e843e4146a0f53683b808afad9e63c8b15eebf0d49056e7034da3b0b0a593992c93a26a4c36b475d0364024d1e40677526fbe912d7fc094f5dbf8 850 herdr_0.9.5-1+forky.dsc
+ d9283fcb665ec9d599efe309bfb62ed08b3ec699da960f2421d351cfa35f9c4cf87c486ddb3c2fd77daa5b177575a2f533945391a9f88dca35f18ada25542d93 7509304 herdr_0.9.5.orig.tar.xz
+ 7bb8c20f658b73dc34cf16a144bef529415e30e8a20b31a1d2d79bf150233f49691902d250b06239264b8d76ca67eae2798817d7190027e891e177560121a39a 4628 herdr_0.9.5-1+forky.debian.tar.xz
+
+Package: hexyl
+Format: 3.0 (quilt)
+Binary: hexyl
+Architecture: any
+Version: 0.17.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/hexyl
+Directory: pool/forky/hexyl
+Package-List:
+ hexyl deb utils optional arch=any
+Files:
+ 6f1e7fc62133dccb92a9e46f81591acb 853 hexyl_0.17.0-1+forky.dsc
+ aded8e65d4faf9f64eb01372296600c2 426480 hexyl_0.17.0.orig.tar.xz
+ 45cba63acc2b02db616128bd88f0b1ad 5040 hexyl_0.17.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 192d30d60190ad8e911a30adfa643af1eef7a57b 853 hexyl_0.17.0-1+forky.dsc
+ 9eb039c1656092373c46223e1def0ef0e7871459 426480 hexyl_0.17.0.orig.tar.xz
+ 0cf301a872c130f8206ccccaa5b7e76b369763f7 5040 hexyl_0.17.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ c1c8bb10b78deb2428b5c6ff560afebc6e060dec56ee57bec3d7af9c68e117a2 853 hexyl_0.17.0-1+forky.dsc
+ b5b1d9627cee4c43eb426992e07f3aa6f23ed64b0e7047b06e6a8db768878977 426480 hexyl_0.17.0.orig.tar.xz
+ 22e4420ff1f7ce6c8cee4649533e658351028edb39c84af882a4f799375ab976 5040 hexyl_0.17.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 680dcaff5c0368473fee3a9c24b80069e5884d9edd8970c11b3e92a4c0a96f04577dd251b39b7bc2f29fcc6e636a2c15cf4fbdd9a1444a68c1e97ed24311deb3 853 hexyl_0.17.0-1+forky.dsc
+ 2e9ca6f0ae52a475c2ce89c8f05cdd6636d1f81d647d7d7f4b4421825f48b5a187b8a758c67e0833a84adb07cd089420661b97848d9e4e2e578e4fbb81d87921 426480 hexyl_0.17.0.orig.tar.xz
+ 0a3b58bb3c31c412811631ad8915dd3ae82e3c0a2a9cc6f6321f4b8340512b08a0de8fc974c24d1ffa7b46dee279f53fedae12ab547bc3905983e4b548cf6829 5040 hexyl_0.17.0-1+forky.debian.tar.xz
+
+Package: hyperfine
+Format: 3.0 (quilt)
+Binary: hyperfine
+Architecture: any
+Version: 2.0.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sharkdp/hyperfine
+Directory: pool/forky/hyperfine
+Package-List:
+ hyperfine deb utils optional arch=any
+Files:
+ c7d2f3a9d782a0cef82b1ea75fab4a62 886 hyperfine_2.0.0-1+forky.dsc
+ 63d5e6fabd9b0f654a27e5aa7c2bbf98 516428 hyperfine_2.0.0.orig.tar.xz
+ 29ebc360b4a3f12863e358d6c28c0483 5084 hyperfine_2.0.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ eb80b5865e458b4ba0613547d90a1cabd620c6fb 886 hyperfine_2.0.0-1+forky.dsc
+ de01c1c7f870d48186f508f76700a868ebeaa248 516428 hyperfine_2.0.0.orig.tar.xz
+ eb364d54dd34163aa34e80ff5d755afbc7b1a652 5084 hyperfine_2.0.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 0fd6507307ac8a67c539d6c8af52746e5b1f73147283cc792157cea5504e005d 886 hyperfine_2.0.0-1+forky.dsc
+ 34541ccfb2fe402dcdf1182a1658bb986a62a206dd91e940ce51680e9effd90b 516428 hyperfine_2.0.0.orig.tar.xz
+ b9d441fd46436ed3b4c2db5da2178c13d1cc8671864b0214d96b42c420edf13f 5084 hyperfine_2.0.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 5efff895a6a136c96aece01bd8ad8d2a45c105cad9dc3c5ef4ccbfa23626f7d7d0b691453f24186a779b317dff0f1581db9f5c7b56fa881bb01c786f01e97473 886 hyperfine_2.0.0-1+forky.dsc
+ 5ed1e1c001002793eeb504e6fda49dd145228b539a2b98d782c0c00352ea8109fb23bdef216a29e5646f1193ab281e0a500e96f5e39bc2f0eab8b12a20838f3c 516428 hyperfine_2.0.0.orig.tar.xz
+ eacd4f3a39588a3640ddff7342181433e6c8f59d595c95aedfde3084ffe5f2360ae300e8cc932321a3f6222640a4193c5603288b4a9873e2e926349fa38ca2bb 5084 hyperfine_2.0.0-1+forky.debian.tar.xz
+
+Package: jj
+Format: 3.0 (quilt)
+Binary: jj
+Architecture: any
+Version: 0.48.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jj-vcs/jj
+Directory: pool/forky/jj
+Package-List:
+ jj deb utils optional arch=any
+Files:
+ d3c9af9ee7bd715ef10f5c7cff9f62c6 825 jj_0.48.0-1+forky.dsc
+ b98bdd7095778fa255e5beb3beedeb57 8341312 jj_0.48.0.orig.tar.xz
+ ac827e7f0b94094a5697b0c4bebb2003 4628 jj_0.48.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ e3bb24175137fa50327fe5c993d27cacdbdac462 825 jj_0.48.0-1+forky.dsc
+ a6b40559477a91ad0593dbc1d39a6008381dbaca 8341312 jj_0.48.0.orig.tar.xz
+ 534b2547ebbdf989a43ea05ff8f4aea4f94c4f90 4628 jj_0.48.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ e8a6a93eed00fc6665b7e25e15f296b56cd45015be6a4b5e8c318fc04b89a64e 825 jj_0.48.0-1+forky.dsc
+ d8841e6bc49953abe355a6d2f6a41e0e364888b757d7d4ec402712287d01c53b 8341312 jj_0.48.0.orig.tar.xz
+ b83d65e73397aa503e028ba43a0bd23648e7bd7762859db10e9f543d93d02dbe 4628 jj_0.48.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 69748cd3b168ba2bb080d020e4992d14bdab651bbe3ebbb0b9f7e40f4a772e6b1b87e9752cff393b2e963554ad2e41fe06c9bc36b9f4de8b997d120dacddc3e8 825 jj_0.48.0-1+forky.dsc
+ f8518239777b9d32ece2653cc2b8caee78da23c916e4611263d703ee134df5340782d48960f70783168f54ed98e7d8a29cac780dcbc1bb3f4e5fd23f9c217637 8341312 jj_0.48.0.orig.tar.xz
+ c947ba249db1e20a2df9fffe58a684741135112cd5885aafe960a3835b5ab0561c2599a5a3de84f3455ffda3bd47eef8781597cf3b49f1d45153a1b0057eb546 4628 jj_0.48.0-1+forky.debian.tar.xz
+
+Package: joshuto
+Format: 3.0 (quilt)
+Binary: joshuto
+Architecture: any
+Version: 0.9.9-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/kamiyaa/joshuto
+Directory: pool/forky/joshuto
+Package-List:
+ joshuto deb utils optional arch=any
+Files:
+ b7f3e3717c548e686b5e38fc0cc6feef 869 joshuto_0.9.9-1+forky.dsc
+ d543d48e311dab96a863cbd4e7741731 2512856 joshuto_0.9.9.orig.tar.xz
+ e88cb42c98a1dc360c7f1ea42efa64fb 3432 joshuto_0.9.9-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 3fc5a9f95afabb42b42d068b592026acbcd5c20d 869 joshuto_0.9.9-1+forky.dsc
+ c4851a6f903f5891b3b1d6e3f63017e1fc014c05 2512856 joshuto_0.9.9.orig.tar.xz
+ e3be392700e54db8c5aad3ecc726a80aadec4db5 3432 joshuto_0.9.9-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 586c637db68e36e378e0a90994ea5c963eddb055d10f4bcc9bb80a76d8b0af33 869 joshuto_0.9.9-1+forky.dsc
+ 9d489fad1a36977b532ae03ab1ff484ff87eaf681a5c8198f182ae0a96512ee7 2512856 joshuto_0.9.9.orig.tar.xz
+ e7c2a6511dad1df5d55246b1d011461b0b6d0537362c80e786e345bb2db5b9d3 3432 joshuto_0.9.9-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 422d9106b7d094b6badb83789099f0718e93e27e9c61058749973d7cf686085d6c8162c9ecea4f5b4c09de5a08f38061a808d3adfb1d45b06248d54553c3fe03 869 joshuto_0.9.9-1+forky.dsc
+ 70c70c154c3e9eb76d350beac70c5c1e9b4fd565e2abc9a6b43223b146006ff3363ac71dcf4b046f2716c5e87016a2b686b9d116bff29e1a6e9381530be14d3f 2512856 joshuto_0.9.9.orig.tar.xz
+ 1715acf713a452419972612607033de3b67e4b8ddab89694f4ea9929831a6bd253028aeeaf7a8263a42bdc80baffa6adfbde54eb706542a15bad5c53f533e927 3432 joshuto_0.9.9-1+forky.debian.tar.xz
+
+Package: just
+Format: 3.0 (quilt)
+Binary: just
+Architecture: any
+Version: 1.59.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/casey/just
+Directory: pool/forky/just
+Package-List:
+ just deb utils optional arch=any
+Files:
+ d2c9186a89547be22030f586fbe300c2 844 just_1.59.0-1+forky.dsc
+ 722f7f535e38569e0910ffc05332cfae 1842448 just_1.59.0.orig.tar.xz
+ 00c9b1cb49e219259cd7a3c4b7076563 3572 just_1.59.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 4fad3d8d902ee8def00c2508e0570fc252eb65b3 844 just_1.59.0-1+forky.dsc
+ 6e19e73cee432d5965c49c71ada93f3701f72e23 1842448 just_1.59.0.orig.tar.xz
+ 3a0cc2bc2a4abcfaddc2d9de933912b06b308c76 3572 just_1.59.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 4d1b59854257f3822af85cf305d93fd7cd588089e3046bf8d687481acd96162a 844 just_1.59.0-1+forky.dsc
+ 49af341aef3210f6780a3a0834591077d9db0cb528872df19e960e1241c682fb 1842448 just_1.59.0.orig.tar.xz
+ 82bf1a4a665db2acdcbcc0127baf1a7f62441ee133fa14a2414a407e51839684 3572 just_1.59.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ d632a71404b4b58fd61482dd322da220c5b8fdb14469e4c5f5094c130c511ccc040f5a62e8628aad73d205a0d210e64c52c17a107fe726a9fc34ec818454a369 844 just_1.59.0-1+forky.dsc
+ 69423cb9b500bf1f114c9e01ccafedf4dba380577bcc201b0433870dd79bfb4e8823102dfacbcf005fe1be7c748e5c981af0d26d6e335830fa773869872aa7dc 1842448 just_1.59.0.orig.tar.xz
+ 9e9ffbccef2878f6ce82070c2ad40816883eb98d051485cd69101dc82450b54af4a804f37dd5ab7534a781c84f5d953050b127c8ae750ff33846138c193ed720 3572 just_1.59.0-1+forky.debian.tar.xz
+
+Package: k6
+Format: 3.0 (quilt)
+Binary: k6
+Architecture: any
+Version: 2.4.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/grafana/k6
+Directory: pool/forky/k6
+Package-List:
+ k6 deb utils optional arch=any
+Files:
+ 7ca596f19efe8a99cd202e579eafa9a3 825 k6_2.4.0-1+forky.dsc
+ ebb1fd1c8873fa588294963733abe195 26474856 k6_2.4.0.orig.tar.xz
+ dc300cc99e1c615ccca7ea5b4d9a17b9 11908 k6_2.4.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ ad1d9ae5d26220ced56452542f165083639dc1af 825 k6_2.4.0-1+forky.dsc
+ bf3b5da6fe1c45124dd8c45b4a44c068b342a1ca 26474856 k6_2.4.0.orig.tar.xz
+ 99e8bfa4182cef886e99ee3f6be188ab7af63c7d 11908 k6_2.4.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 1aeed1accf4690a5117ef827c12ff1c23ab1ec5b6d618e9c2672fb1b0a5aff6d 825 k6_2.4.0-1+forky.dsc
+ b8275ffea5e166d70cf2dea20e6cd1f5adda1cc0f3c5813e74ad915942e89b85 26474856 k6_2.4.0.orig.tar.xz
+ e286fe1526a91a664adf4c5ab39f5ad58dc8ded84bbb48191f7cc783f74b403e 11908 k6_2.4.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 7d92a26f68fcbd1270271fa0a3df4fa3882547d91d6c35588640083025ce68f9ab080751404b2c8590868a8ce32c2250aefa07b73e7cf7e960208efeb8ca5126 825 k6_2.4.0-1+forky.dsc
+ 61fd9c7603af09185c72177f2a6c150791f02ee0a9834551960bd12ae1fc2d77b3ec2601ac7071d695e8c5f17417f8ab0393c307392c6b8d34b3be5cf04cdaa4 26474856 k6_2.4.0.orig.tar.xz
+ bbec613a9226322ecec96a48cba41febe7af17498ef1b3e53760c2874002b654bfb8cda95dd4522b3be59b2daf0723303824f6e5a9412fae78bad1650156e4bb 11908 k6_2.4.0-1+forky.debian.tar.xz
+
+Package: lazygit
+Format: 3.0 (quilt)
+Binary: lazygit
+Architecture: any
+Version: 0.69.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jesseduffield/lazygit
+Directory: pool/forky/lazygit
+Package-List:
+ lazygit deb utils optional arch=any
+Files:
+ a221067dad732b1eace2714828f4f81f 882 lazygit_0.69.0-1+forky.dsc
+ 6bdc53604506194c250609a716273551 6058148 lazygit_0.69.0.orig.tar.xz
+ 398173a18d8764554f62eb182ecee6ad 1508 lazygit_0.69.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ c6b3b2f149c1ef4795e59bf2e2f5266e0b85c461 882 lazygit_0.69.0-1+forky.dsc
+ 056b5d8e67e0aaa2e1eff998357e6a48bfe9eb2c 6058148 lazygit_0.69.0.orig.tar.xz
+ 6ea467066e01458a1a67578889b9386ef519e261 1508 lazygit_0.69.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ d1925c31cd0936e30230fc4ae521f5f33ee6180d2186a43edf688e6cdf9b3e08 882 lazygit_0.69.0-1+forky.dsc
+ 15923ef044a2f51e6fdab7fd6d6bbe0ebffaf7806ba007fe06ce3fc17aedbdfc 6058148 lazygit_0.69.0.orig.tar.xz
+ 9dfbbcdb5c6920396879c0ddc1d52c5e1bf3c396bacd4e4412004c3de4a543c4 1508 lazygit_0.69.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 4e8ccd1939c8908f70aec95eaf3b255e5ab3739b94a0fcc4ac6dd5b6e694283cdb93ddc6db5f1c91e8cc1e3863d0e34bde65bebc600e786b59de819e029c2e12 882 lazygit_0.69.0-1+forky.dsc
+ 94d068ce1175d9328dfc29a543fd82c2f17285613dcdbea35283937130429fd86de272ef73fc0a5f5f87d9dafd793357745dc04b50214638615058c67f360f39 6058148 lazygit_0.69.0.orig.tar.xz
+ d6792c872a5a6e697af0448f6630d6ac3665a8109272ab1867976ab962aceb9c750d7ea9dbd0475ffd3d90ddb2941f76ddc6b4bb0e6546f9294382607dca3cd1 1508 lazygit_0.69.0-1+forky.debian.tar.xz
+
+Package: lf
+Format: 3.0 (quilt)
+Binary: lf
+Architecture: any
+Version: 42-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/gokcehan/lf
+Directory: pool/forky/lf
+Package-List:
+ lf deb utils optional arch=any
+Files:
+ 5dce868d5f51a8e52e68250d459b0c91 799 lf_42-1+forky.dsc
+ df6b204542e2d44930f35f516c4771cc 1815876 lf_42.orig.tar.xz
+ b0d45522065df1f1d365a69c5bcd6c7b 1496 lf_42-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 683ae053419cac1df61011b8d78c44a1e87b876f 799 lf_42-1+forky.dsc
+ 86dac4b93f8bdd305d349033f4173d853e0c3b81 1815876 lf_42.orig.tar.xz
+ 52961ad53a175259d1058c67e348ba619c238647 1496 lf_42-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 71055240ae4ec9485d379a7d33e4aa14f7a8bf515b94fdad9fd2d44b7a2688d2 799 lf_42-1+forky.dsc
+ 3f479b85724e7bc9845ddabe1c7890d1b4daa6404d287ef6e70e64e94b341fd9 1815876 lf_42.orig.tar.xz
+ 70b104b568e098a72dd2f4e1bcada2af0ad6e354646e5bb75af80761cd828c59 1496 lf_42-1+forky.debian.tar.xz
+Checksums-Sha512:
+ ac00560ed36ad33c8534f6b08000484e9f477e19da0dd2d1c77a6886b26ca9c09ea248bf9221c4e8885b1643e3813c8d9ec42c2be73cd10c17e28e11d9922cc1 799 lf_42-1+forky.dsc
+ 582597d854991498145e9fb3559e9da25671a16d1e3cfbfbba3dcd3be5c4dce6be76db77dfd253cb121731dacc8bea99dbd5c6ccddab163d2170b41685e4f0bd 1815876 lf_42.orig.tar.xz
+ 1004bbdfa55e63bd27ceabb9995685bf13f3fb8a189b1611c3b8ac76aafae2ab9322181996fff8e4115694eba4c5f5a12fb75074afca7fdaad96472caadaac30 1496 lf_42-1+forky.debian.tar.xz
+
+Package: mise
+Format: 3.0 (quilt)
+Binary: mise
+Architecture: any
+Version: 2026.12.18-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/jdx/mise
+Directory: pool/forky/mise
+Package-List:
+ mise deb utils optional arch=any
+Files:
+ c05bd5033c27d86eef85f84565be8aed 873 mise_2026.12.18-1+forky.dsc
+ 35e16ee49e1aa18875af08d1c01decc6 48597204 mise_2026.12.18.orig.tar.xz
+ 8c297d12d6c98d01870eedf4bdf2a5f9 1500 mise_2026.12.18-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 26dcd12390b7e6c1ecba31900f66ffbdf9520a94 873 mise_2026.12.18-1+forky.dsc
+ 9eabfa4d3dc4c482b4fd5b7efac1a5b16b6d8242 48597204 mise_2026.12.18.orig.tar.xz
+ 25ea248b2aba9e39a4fa45bc8a1bb1a938b37dc0 1500 mise_2026.12.18-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 9a84a12a0d7781c8acf61fe6ff45e0fa1167b6e22c58beaa6355d5771d32f0be 873 mise_2026.12.18-1+forky.dsc
+ c4de8552f217ae6704561feb1edda69839e5f29a310b2c20b9db15897d979275 48597204 mise_2026.12.18.orig.tar.xz
+ 6d25695be6dd04742d98b010aeae0bf08c6115def1ba8c7a7638d0b9a75fc5bf 1500 mise_2026.12.18-1+forky.debian.tar.xz
+Checksums-Sha512:
+ e0d91e486107253d7590140c76d854a1dab1ba4b07ab6e3021ae83828e89dc9dfd5db44c2324d16823de302c0ab6074b8196ffd29d7d6052de7e3a17918167aa 873 mise_2026.12.18-1+forky.dsc
+ e4cc3f73861918962a764009839c49a50a937fad21a1c833bcac2c3ed362006da84b79ab0f5bd378df64047ad13e8bf7c77274a300d03075354edb94304ba4cf 48597204 mise_2026.12.18.orig.tar.xz
+ 58d38d7c1cbe84467765dee08b2730583b84f6e2ae09f72eaaf81f38ad3f864009ca29567c34f208d02c56040faa0511e8cda55ae17b57fe76cb0ce6bca2d8ad 1500 mise_2026.12.18-1+forky.debian.tar.xz
+
+Package: neovim
+Format: 3.0 (quilt)
+Binary: neovim
+Architecture: any
+Version: 0.13.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/neovim/neovim
+Directory: pool/forky/neovim
+Package-List:
+ neovim deb utils optional arch=any
+Files:
+ fe9888d698a111aa06fa6b2518f7e984 865 neovim_0.13.0-1+forky.dsc
+ f233e9957b0805bbbb2a2daba114f743 8883528 neovim_0.13.0.orig.tar.xz
+ 85239807d973896404919fdaaaa900d9 6260 neovim_0.13.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 80d21ce99d268022e7eb3281e5251b4cd32830f6 865 neovim_0.13.0-1+forky.dsc
+ 68befb6fe62dfde696395c888708f81c015918a5 8883528 neovim_0.13.0.orig.tar.xz
+ 9aacf2dea44c488c7b124686efbd83ea08ed0241 6260 neovim_0.13.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 4ac5b551decb8bb81ec06c633b8330b4fd235c604bb078567f55f61b2258974b 865 neovim_0.13.0-1+forky.dsc
+ e0058577819d5d13c332a02f30c4c879d63546345b0c5b5b41dc7dd83f34416e 8883528 neovim_0.13.0.orig.tar.xz
+ 77ee0178226b32a96fdc8b4828f7bb00034a2ae11614e74420033a95a9224853 6260 neovim_0.13.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ b58b5473a29b1d5fcbe2f5922d4c92bcca136958b75d8365f48d437a157ec2b8d3b15cde6b05dab8872a1a7eebfe687eeacb4f4d972db50134aefd1fc3ff66c5 865 neovim_0.13.0-1+forky.dsc
+ b0c53b0e0d3e990ae775b4a3b7a1279c2fde8056bd72875ec46cbb53b67b53a87767e8cde65061ad99d588c04816d43af5f091b7cc9f1c56d7eef66fdfe24abf 8883528 neovim_0.13.0.orig.tar.xz
+ d2c46e698ac989ee436d3470c5228a9435fdb68542bb6868b4c1d0183a4099774fb2df26710dd35b48cc9a988b855b88df21eb84090f4a1d98d623fdcc236b71 6260 neovim_0.13.0-1+forky.debian.tar.xz
+
+Package: nushell
+Format: 3.0 (quilt)
+Binary: nushell
+Architecture: any
+Version: 0.118.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/nushell/nushell
+Directory: pool/forky/nushell
+Package-List:
+ nushell deb utils optional arch=any
+Files:
+ 17b90dcb0e37d2e19f9e6a45d913456f 886 nushell_0.118.0-1+forky.dsc
+ 820f34cb3a0e03acf1dcfd8f5b60e57e 66387796 nushell_0.118.0.orig.tar.xz
+ 7211160d7c4dc8720df152da04e86377 1504 nushell_0.118.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ c78ee15a4366d3944f72d8e7a490d6c17adb486f 886 nushell_0.118.0-1+forky.dsc
+ 0617a44c26e9bbf92c165384f154e7df178da65d 66387796 nushell_0.118.0.orig.tar.xz
+ 99d1f90bacdfdbc6865493fa5c28c040faada1a8 1504 nushell_0.118.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 2bd0223ad9e82234bfc06f18b0830f11e97b0f8b7cb0d15fc1e829de58b067dd 886 nushell_0.118.0-1+forky.dsc
+ 8b3f34a26cb33a636517da606da5eebc55156aee4990991e2a57baae4029dfe5 66387796 nushell_0.118.0.orig.tar.xz
+ 5285cb5c7dd92490f000881655b855f06911955e688acd179ef4bfccdf1a5329 1504 nushell_0.118.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ e01ac26f487e19fc4c9e3a167469da817bfe36a85a0b9274d66f57e71ba460686a9b0d6e188d71ee74702c859d8748f39634fb960fadfa424b7812e258a93d3b 886 nushell_0.118.0-1+forky.dsc
+ 3b5d541b5cf5f144d50f3a990151e47c413969ff29f9f68eaaa9921019c9cbda7d2b0b0b006efb2a74adeae46bb1857178efce2e0a913c618a44e2409b209f31 66387796 nushell_0.118.0.orig.tar.xz
+ bb6fe616c4adfd0d1d3966e13fbaf041659c49f20b1a52b6d79d6a1a330fffba699e137ad18ed25d0115d36404bfb98feea5587cf89f14e42634e209aea18361 1504 nushell_0.118.0-1+forky.debian.tar.xz
+
+Package: oh-my-posh
+Format: 3.0 (quilt)
+Binary: oh-my-posh
+Architecture: any
+Version: 33.5.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/JanDeDobbeleer/oh-my-posh
+Directory: pool/forky/oh-my-posh
+Package-List:
+ oh-my-posh deb utils optional arch=any
+Files:
+ 4b24d705aab82de5cd69da4a742a8156 913 oh-my-posh_33.5.1-1+forky.dsc
+ a7a65e75a3b997c0dd7c8a77e085b394 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ 47242c61a285cb7f73bedae5cefa99a2 1500 oh-my-posh_33.5.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 64e9ba592519206b87d1efe896f0a514563831a4 913 oh-my-posh_33.5.1-1+forky.dsc
+ cde4f8b14b08c0c0d3d0901d244d4388b36f5c60 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ 03b9255ae0a8ea4851e8fdd4616daab2ba8669ae 1500 oh-my-posh_33.5.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 320faba34117c752ecb1a26e2a50d03de82d1a17a017b89f74f650a6dd5330e7 913 oh-my-posh_33.5.1-1+forky.dsc
+ 9466b30cf5ee98a5e35da157c21be38038664e23abfeb38c0622a3e863a35879 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ 782fd90f7d3d87855b6a8726e600c236876595ebe816f44c86f6dfce895e7cc2 1500 oh-my-posh_33.5.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 571fdcf87f29fd3281ea144d97c9aef385f90901104374380dfa8c5e401fa9b3cf7ab7653fe5eabdaa02363e1aed45a408e5ce73b0029e7f511e9a1e280adfd7 913 oh-my-posh_33.5.1-1+forky.dsc
+ 16e39869a9d66b7e7df15b28b163669f3ad469fc68a42bc86ec8ac549e09a4de080723079d3bf7ca83cbf58f8816acd15a6e5fd7b3e0a8a16097cedde45315ce 4316884 oh-my-posh_33.5.1.orig.tar.xz
+ c6a3a05405cde8416d5696a9e916df7d3a27e7cebdf866b52435fec03b67b80ebe672d98aaef12b5b599c56a78fec8c2ec5427da49c41971a69da9838389e5e2 1500 oh-my-posh_33.5.1-1+forky.debian.tar.xz
+
+Package: pnpm
+Format: 3.0 (quilt)
+Binary: pnpm
+Architecture: any
+Version: 12.30.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/pnpm/pnpm
+Directory: pool/forky/pnpm
+Package-List:
+ pnpm deb utils optional arch=any
+Files:
+ 792c7bf0098393296183305e7daaa771 853 pnpm_12.30.1-1+forky.dsc
+ eec470001b863a07b564a6c945400a3a 19185796 pnpm_12.30.1.orig.tar.xz
+ 8f86254456da2ac9bee96856a02c4e40 1600 pnpm_12.30.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ d70833def37e439c5672d689889ca6c2808b54ba 853 pnpm_12.30.1-1+forky.dsc
+ 7e1481287dc2f6480c6833420ca510b16d62fcfb 19185796 pnpm_12.30.1.orig.tar.xz
+ 5c62de4a6fbebba29f24a6a3a07f5bb6585599df 1600 pnpm_12.30.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 3cd61d9639c5e2c64c395a93655e37040b467a59866e5ac0b091ef2f30e183ce 853 pnpm_12.30.1-1+forky.dsc
+ a9d8d9000555f676f1e2718310e66a9c4a0756dcb15e1842a2069c2fd35113d0 19185796 pnpm_12.30.1.orig.tar.xz
+ ad81b913b28c9d26e4176a84f26e4be1bd0ac10b41871744f0bf0556f197524e 1600 pnpm_12.30.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 8c724be02920592432a7d9fc6478a50cab876c587cf629d2b731161a9e986ab8cf4b1912e7bf7308d6c6ba02030362f6ec5cfb79033d9291ef83eaf6eaf0fa31 853 pnpm_12.30.1-1+forky.dsc
+ 362abc5fbca98b4985348c7c6e282456a376c42e596c08a4b7469e4ed2671835ee807ae978e3c985d26c2c92c5c8474c5dd4139de3829ce843cc0839a97b1e5b 19185796 pnpm_12.30.1.orig.tar.xz
+ a29c1a26063e12384f2cb9fd7a5e7689b4ae28c2266eb6b959d4d39fe9a06fd52736a0e119885d90f5d9c78f895521febe8609e3577e4a6e8f6a24dabde23afb 1600 pnpm_12.30.1-1+forky.debian.tar.xz
+
+Package: rclone
+Format: 3.0 (quilt)
+Binary: rclone
+Architecture: any
+Version: 1.76.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/rclone/rclone
+Directory: pool/forky/rclone
+Package-List:
+ rclone deb utils optional arch=any
+Files:
+ 9285e91150f4020b19980fd4e02aeafa 868 rclone_1.76.1-1+forky.dsc
+ 9a36ce9746d4346bbec99e9eead997f3 21070560 rclone_1.76.1.orig.tar.xz
+ 46521f31e2b3b2b9d40f5319e2c76d4e 1564 rclone_1.76.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 58f82e03919d85dc8d64e4895aca011e7df647d6 868 rclone_1.76.1-1+forky.dsc
+ 0e6f8bca585935b339cf8fa4e66b1d123c08ce1c 21070560 rclone_1.76.1.orig.tar.xz
+ 4a308b77f006d235408a2fa822570fe746e5ecba 1564 rclone_1.76.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ d02e9dbf067c1e1d113bf7a78ec09108374d66b8453ae042bd768a85fd265401 868 rclone_1.76.1-1+forky.dsc
+ d5b3efff661652714366d3d6bf94ba65f77bd095c31e70088ad6bbf6a6d2c05f 21070560 rclone_1.76.1.orig.tar.xz
+ c9f8f2d8f5c40027e1a7ab78e87909d2bee1ec32073dbd4151a8c9d9b6f16db8 1564 rclone_1.76.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ f93469991a33f4d0e4210475e97f384314979d9d5efa53ef6b4ed71097615c44e40130f45aa056a6217745d1f62c8ed5c5008a731ae7478aac36bd8c1d047436 868 rclone_1.76.1-1+forky.dsc
+ 986642d833a420bc8346ce941d396d66a82a452a4590449ec7d858c18c166f6a8703e4d268b263a0e119fa0d4f528b080b63cc6358f969a7a3d02671c87ad909 21070560 rclone_1.76.1.orig.tar.xz
+ 17c3cbdbcd2203906776459295fb37f241730b4151326bac8970cf46da06c9e86325e3963cfd3bc308a9a06c38507ad0a683d5d1d89b1220ba753e7665a3c8ad 1564 rclone_1.76.1-1+forky.debian.tar.xz
+
+Package: ruff
+Format: 3.0 (quilt)
+Binary: ruff
+Architecture: any
+Version: 0.17.8-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/ruff
+Directory: pool/forky/ruff
+Package-List:
+ ruff deb utils optional arch=any
+Files:
+ 5473831558d829733c77c4445c876f13 848 ruff_0.17.8-1+forky.dsc
+ e98225dab177948087557c29a08818d6 7375832 ruff_0.17.8.orig.tar.xz
+ 88c0fae6a2fe74cbeda8c702ad59a996 2640 ruff_0.17.8-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 6610f76e219732a09e43a65feb795a10786042ca 848 ruff_0.17.8-1+forky.dsc
+ ce06ab4194b90dfca52d05730001419668de6ce4 7375832 ruff_0.17.8.orig.tar.xz
+ e8823f6dbe2d1674ff86f964727ea50a4f1951ca 2640 ruff_0.17.8-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 32d23eb1322898cd0437bd8644704719454c7d22b5e868bf8960aa4a5ac032f2 848 ruff_0.17.8-1+forky.dsc
+ 5402cb8f63535cb83a1e3b01f9b7829c860a80b0488fe7c5e7ea1c88c2a3ebc3 7375832 ruff_0.17.8.orig.tar.xz
+ ddb39af2d7c85f07da87e39da4f6c0633eff1b4ad0307755fdcbe58be8587c24 2640 ruff_0.17.8-1+forky.debian.tar.xz
+Checksums-Sha512:
+ b9a933977185eb59f250f8291e48785b2cfab68f3513dd297d18a150dda3dc36f62e1e797945651bb0698708cf1a0fc6a7a8351abf235c4d9a088fe12469902b 848 ruff_0.17.8-1+forky.dsc
+ 0dc9fe13344bb90deec7352dbe3ef7e3eec09943b8d7da29e1247bcaaf0f69073e50505c69381ed378ae01d79b638c866b45fe1a0eddc0694e4e6ae127fe98ad 7375832 ruff_0.17.8.orig.tar.xz
+ abf007299525b5a58c27acf90282ed896e869e36635424b492f285e167480fdf4f56a0e629aad471c52bba4e3285f6ec50195058f82d44cb1b27781743bdec3f 2640 ruff_0.17.8-1+forky.debian.tar.xz
+
+Package: scc
+Format: 3.0 (quilt)
+Binary: scc
+Architecture: any
+Version: 4.1.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/boyter/scc
+Directory: pool/forky/scc
+Package-List:
+ scc deb utils optional arch=any
+Files:
+ b36680a6e8e180c53bcdda4f5709624a 828 scc_4.1.0-1+forky.dsc
+ d22aba192ad7cf4b4693f9c006c1dd9c 5248316 scc_4.1.0.orig.tar.xz
+ 33da5ba44463a4d6caed72f61ba80943 1552 scc_4.1.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 1600e3b6071cc1e80f31f1fd85677f4903d33eb2 828 scc_4.1.0-1+forky.dsc
+ 60e85ce96cd0822dbdf98fc09bbdf30b8932acf7 5248316 scc_4.1.0.orig.tar.xz
+ bdd4b8dc0f548993be87e760d65f0c13669409f5 1552 scc_4.1.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 09731b8ae4a74dd51163ab14bb043d4841a4914f6097b1b4499309bd41b0a023 828 scc_4.1.0-1+forky.dsc
+ 5dbf5126510f07fc5f1d1c5db312087d6ac5b62189ce5b6a14644d0ad653cdec 5248316 scc_4.1.0.orig.tar.xz
+ 3cc0ca4cdfcc7ba671e2dcd9e57a130cd87af7e28050e0e8d39333905b258181 1552 scc_4.1.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ a0561100939bcb1c7ee1233bde15ad70f2067410bac49529ace3a38decbce2888bb44b6aafaad278b970a86d2a065ea9048c20643ecc4bf453b5d9097624c4f8 828 scc_4.1.0-1+forky.dsc
+ 5da1f17346e3d9f17c3f7832bbfcdae802c6a4ff4df45346c866f1354f9ab9acdc436f01db2516a82c69bad59ac8850f2b671da9cc9997d6c3161482f9d42385 5248316 scc_4.1.0.orig.tar.xz
+ 2169031271d40e8923b73e85a5364a1376fe59bbce9224d632eabaca425285f3a81d72f7ad2d5f018181ee6382c99800d8e4e5452a784c5db9e1554c40915561 1552 scc_4.1.0-1+forky.debian.tar.xz
+
+Package: sd
+Format: 3.0 (quilt)
+Binary: sd
+Architecture: any
+Version: 1.1.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/chmln/sd
+Directory: pool/forky/sd
+Package-List:
+ sd deb utils optional arch=any
+Files:
+ 94dfebe8ce4269ad20a8b9175e7c89ab 814 sd_1.1.0-1+forky.dsc
+ d58c50fbacda8f3d5187f38d1b466b0e 733380 sd_1.1.0.orig.tar.xz
+ a4f1e519952cb6419fabd1739e1a5438 1512 sd_1.1.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 98d867f6d48a63e0962882b3cdb2ad6de48df3c8 814 sd_1.1.0-1+forky.dsc
+ f50a278120e84e14908e257cfaf446a44e4f8631 733380 sd_1.1.0.orig.tar.xz
+ 9927a163c434028e22bd5429832109c8b597badb 1512 sd_1.1.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 2fd8bbf2ce20da1cb4b686f4cbb9f680aa8b5aeaa95b7ab7cfc0b0f7a514e907 814 sd_1.1.0-1+forky.dsc
+ 1a67c719d6f001a41a1eb315696f25eda2b02aa8830b794fdcc493cdcd3318ac 733380 sd_1.1.0.orig.tar.xz
+ e399a57c747751e407abc37cca2b8f93e7d15fbac2c4f3e9edb006384c702d2a 1512 sd_1.1.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ bb8d7a46a315a158d1c8964638951b934716755271a98ba7883d858a6e29c485d6c71d59603a466cd641c83a1d4b6f3bf61a99f46a5d06aae507e4dadd83ff70 814 sd_1.1.0-1+forky.dsc
+ 4b49a08fc20e472e38fe90f920c4afd971dcee19f97886e4fdbe323ea725c35b01ac805cf2134b81d950646f20b9ed16fe5b916a4f77330820d4ea42f812a867 733380 sd_1.1.0.orig.tar.xz
+ 17292c91649e51b4926614025545c8fee6ba4b5c36d83369e72a527ce0240f617d8d0b953740d4f03f71048dd45d1a671e2e5a2ee06b344bc0fa04411032fffd 1512 sd_1.1.0-1+forky.debian.tar.xz
+
+Package: starship
+Format: 3.0 (quilt)
+Binary: starship
+Architecture: any
+Version: 1.28.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/starship/starship
+Directory: pool/forky/starship
+Package-List:
+ starship deb utils optional arch=any
+Files:
+ ce332b02568987d04110d81b8c2fbc87 887 starship_1.28.1-1+forky.dsc
+ 9f7a5a8594745f6e602af0e26ce13e70 3758260 starship_1.28.1.orig.tar.xz
+ 5fb605afc81d7a5510f9a07c666f6974 1364 starship_1.28.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 641062862ed71ed8a4bec9729e273e79b3f5f0bc 887 starship_1.28.1-1+forky.dsc
+ cabc5224b4c4be1c5bf32b763be6d1af1c6f125f 3758260 starship_1.28.1.orig.tar.xz
+ 0009f3c086581f5566f5fece340c13e8496e4db8 1364 starship_1.28.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ fd391f6a4099d386bda349765b0863dfed50ff78d9eb719ae14c65341de7665e 887 starship_1.28.1-1+forky.dsc
+ e19cdad02c8c0a610b9751b8db5a39e3583bf9ba10d356092a5f69d4e12559cb 3758260 starship_1.28.1.orig.tar.xz
+ f5bbe44e6921c937cde6cbdfe05c2de57b620f3e20b231ad49f91edc67eebd51 1364 starship_1.28.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 5df4506081fc845cf4ee882b48f018919f35e90d4fe1188073fba8e0bbda53453a7b996f167bd6c60ebcbf055667cef62d90bd946480af219152a119061272fb 887 starship_1.28.1-1+forky.dsc
+ b964ad7d1d304220ed4637f10b49c740b3192d98c58ce63f32d3a5b0c26638446acffef9c6cad94816621af50619eb68b5808a82d75db790065c1d1b05db3606 3758260 starship_1.28.1.orig.tar.xz
+ d4dc28b620d5adca00f314bd5909662bd8bcf049993217d13375d3e3c5bcdde83ae173b88826fa3afed36988dfd646848581aeeeb106cb88f5650d4b8df8a8f9 1364 starship_1.28.1-1+forky.debian.tar.xz
+
+Package: superfile
+Format: 3.0 (quilt)
+Binary: superfile
+Architecture: any
+Version: 1.6.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/yorukot/superfile
+Directory: pool/forky/superfile
+Package-List:
+ superfile deb utils optional arch=any
+Files:
+ 1a302858f0ef57ca6f33f200fc0daeae 892 superfile_1.6.0-1+forky.dsc
+ 56b7815f7309902dee750b3b46cd38c9 11618916 superfile_1.6.0.orig.tar.xz
+ 2d68d8c773af288dac6dc06ca195e741 1544 superfile_1.6.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 3e112ae96a090783d22a5c6a60ba448afc706605 892 superfile_1.6.0-1+forky.dsc
+ 20e665724c2692751239db75534b9929b9e4ee76 11618916 superfile_1.6.0.orig.tar.xz
+ d733901327c9dec1932738aa37ee6ee2dfcdcdc0 1544 superfile_1.6.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 7436c91bc446c64371df85c631f743bbea77da541ca4d3e4f1dc8bc5fabfc2a2 892 superfile_1.6.0-1+forky.dsc
+ 8687ef07bbd9faa3a8ce4153029da8a4ea9878c13e1b8b4f65ecd668cc5ea7f2 11618916 superfile_1.6.0.orig.tar.xz
+ 3ab46c517ac0239f71a3df0d51c6aa446a4e542112f7360b3c5ba81fa95d76fd 1544 superfile_1.6.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 3e3731332dfb648797786e158692ef83386097bb31eb11e42327522d251c69e7314c5e052c1dd2f5034f186bd0b5da1cfc46b6c2453e3017e4e00a8f66b0bcc6 892 superfile_1.6.0-1+forky.dsc
+ be3f7089bd31e57c8fbff1900368026131d1e4adda8950540590c03bde6da7ec9f07005410c9ef087a7d142e7b62f8c42ba951e07345485709733e79547a57b8 11618916 superfile_1.6.0.orig.tar.xz
+ 9518ff06e827f9211b9bde638ef7680a79e77e3dbab27af624f290184c7c0e173844814a2fefda5ac8ddaeac2c123ba8c6c98118090d139cf4083124d45a27bd 1544 superfile_1.6.0-1+forky.debian.tar.xz
+
+Package: trivy
+Format: 3.0 (quilt)
+Binary: trivy
+Architecture: any
+Version: 0.77.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/aquasecurity/trivy
+Directory: pool/forky/trivy
+Package-List:
+ trivy deb utils optional arch=any
+Files:
+ f2a1a194472cdc585fb0dd87780ea830 864 trivy_0.77.0-1+forky.dsc
+ 2aa43d6fafffb0760c6fe398fcd7e1e1 35620048 trivy_0.77.0.orig.tar.xz
+ e276b410b31a5f23e0e0c8dfc073954a 1012 trivy_0.77.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 233a7022919fa1075498510b96ed282f05ff0ed9 864 trivy_0.77.0-1+forky.dsc
+ 7ffbb15543c29f96a7388ce15162bf7b3be71286 35620048 trivy_0.77.0.orig.tar.xz
+ 87ba5d5ef61022205fdc0675b3cbf7ef498d4d85 1012 trivy_0.77.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 9fa453975ee2991a23594e0dd6d50698c45d88ff2632bcc02c6e74bfe6585692 864 trivy_0.77.0-1+forky.dsc
+ c83f40f1834b32842b8104022282c62a3dc308f9c9c24a8d273b1c035869b1ee 35620048 trivy_0.77.0.orig.tar.xz
+ da4885599459e0545889ee32b6b43c5da4d895d0985cb6cca927f7424d14f9b2 1012 trivy_0.77.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ d96b731c1872269fc7a44ca6642812f3b14559e5bf294664409896250678e0943494762226605234152bf1e2ecd4fc2c3ac49f264ef1c03010c1be1769f65a04 864 trivy_0.77.0-1+forky.dsc
+ 834720b9db855b1493bd0478c556c29f84925b3f984f6de0d9b44f543c3a16c098ded6940fa6b3d0cfeb5931c830325d057c894b9f8c87b7665b49430cacddc4 35620048 trivy_0.77.0.orig.tar.xz
+ c79694fd191df891b5e3eb0f309e8d6400ef90db7e9853ff7d9dcc336ed5ce0b840af8ffe54f28f2a3bf639c1c4c76d942169596967aeb73f978f0c47e03476a 1012 trivy_0.77.0-1+forky.debian.tar.xz
+
+Package: uncloud
+Format: 3.0 (quilt)
+Binary: uncloud
+Architecture: any
+Version: 0.22.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/psviderski/uncloud
+Directory: pool/forky/uncloud
+Package-List:
+ uncloud deb utils optional arch=any
+Files:
+ e7714d75e543af6e86b72987a4568bb4 882 uncloud_0.22.0-1+forky.dsc
+ 07df0236b6720a4c7a6a95d074423ba5 18648160 uncloud_0.22.0.orig.tar.xz
+ 153b4ab47e9ccf7865b930aabac1c2b2 4636 uncloud_0.22.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 5a5ce79c093464fbf57ac24b3d7ed1eb57917044 882 uncloud_0.22.0-1+forky.dsc
+ 56471ac48d4a06937346063db4d78ccad17388e3 18648160 uncloud_0.22.0.orig.tar.xz
+ 4551057bf2cc0e42c49a359be1e6fb444e716396 4636 uncloud_0.22.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ a94b2b3d68c30ee7640151b08e34a2a96b2ec92ba53cb11926f53419d8347908 882 uncloud_0.22.0-1+forky.dsc
+ a772e8fd7fa828c65d138ba25268b202a39fe1bdcc1ef79c14ecc983a0f6e329 18648160 uncloud_0.22.0.orig.tar.xz
+ ac5e1f824fd83bf7f3a59c9c31c1d59c5906707ad05910704c19c99b4ad48804 4636 uncloud_0.22.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 45390ee5e82b43204148e7a30a44fc52a628225f7fe8b5b2af61b1eab76dd18a736b4c4519fa1571c0653324e3b68d943df4f94281561c07f8735c46c5405c7b 882 uncloud_0.22.0-1+forky.dsc
+ 3bf51df98d782c799d772b29e15c021261d58ad1525f33667cb43a3a76e0bde661f484d5778b03d90cdcca5831b6c328c7b89b4c71055a292b37947ecf2171fe 18648160 uncloud_0.22.0.orig.tar.xz
+ 07c3ed5c5f96d67009262eb0eb416b76d85f52de96dbcde7ec55728b54a44ac1405af13e06973c51ddc1c02b1c3d9d277296b0ed30e34296f902aff66366f79c 4636 uncloud_0.22.0-1+forky.debian.tar.xz
+
+Package: uv
+Format: 3.0 (quilt)
+Binary: uv
+Architecture: any
+Version: 0.14.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/astral-sh/uv
+Directory: pool/forky/uv
+Package-List:
+ uv deb utils optional arch=any
+Files:
+ 9f8526ee7574b98bfa0306487d85a041 831 uv_0.14.0-1+forky.dsc
+ a10410a42e82a0510751107279a8b8c2 12140556 uv_0.14.0.orig.tar.xz
+ fdc4481aba82bf2a8e4092c518c0985e 5104 uv_0.14.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ faca370c27216b14b166de85ebc41a7b6f114671 831 uv_0.14.0-1+forky.dsc
+ 808d2f0014a6c74ccc0d16ba0cc5e2aa6f9157b4 12140556 uv_0.14.0.orig.tar.xz
+ 4bc2355d7347ceeb349d3783ddba301d021e5bd1 5104 uv_0.14.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ bdd7774b489b42b90093101b8a6eaadbebea124a7f66a5fb801d946b81d4bdce 831 uv_0.14.0-1+forky.dsc
+ a5c577c342c2e0a7fa17f53dd5b83435fc3eda9866be2ef246bd2ff07611abc8 12140556 uv_0.14.0.orig.tar.xz
+ 1e864da616c2fbfaf31217c44dce32d6745acdb589e1270a4cb0959151df8cdb 5104 uv_0.14.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 005cc96dec4614cc354868a0c1a344ba367783b8fa928bcc3c3f6c82a73244aa34038162ef9d8301aec292dcc5da6e9206257ff52a851956f55bebd08c27e025 831 uv_0.14.0-1+forky.dsc
+ 410a3978540900f53e9fa7bd4ecc7aa452169a2973441269519f79c1ad673e3a84d4769fb7f5555f64f9b8a15e345a4a08b4ee787ffaa27943cc89aef3ecbf69 12140556 uv_0.14.0.orig.tar.xz
+ 6a246351050d2e2b9182116c9f2c075457af020115d535e72447e4951a6835a958d0aa2bb71f91ef44c33cce078ad78d298c7367d47dc7fc6386ed6e1bfa99d3 5104 uv_0.14.0-1+forky.debian.tar.xz
+
+Package: vhs
+Format: 3.0 (quilt)
+Binary: vhs
+Architecture: any
+Version: 0.12.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/charmbracelet/vhs
+Directory: pool/forky/vhs
+Package-List:
+ vhs deb utils optional arch=any
+Files:
+ 9d5ee08b7eefb938552137e865ddceca 842 vhs_0.12.1-1+forky.dsc
+ 97093731c1a7c3f38fc3fec7076931aa 7566560 vhs_0.12.1.orig.tar.xz
+ bde4f486661e93707a3d079e1f821fdd 1536 vhs_0.12.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ e7647b03be85b7cd92d4377abb3b1c9c8c99e768 842 vhs_0.12.1-1+forky.dsc
+ a0b7f3e06d9d444096885146672f8058cfc5c48e 7566560 vhs_0.12.1.orig.tar.xz
+ 778293fcbf933d98dd5f2df1eadf1d4e06c8caba 1536 vhs_0.12.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 329eceeff040b9f4131fda0ad040453027bdf4b3f7249e2666e70969facc13f8 842 vhs_0.12.1-1+forky.dsc
+ a48a9d59bc1daa9256942777c93123ccf7d137b04ce47bed0e7e5cf19b87ec57 7566560 vhs_0.12.1.orig.tar.xz
+ d58db0eabfdf1ffbcfa2db93bb9d652273853cb28118d0954a70659bbfad4bb1 1536 vhs_0.12.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ a6aeaa1348fb0334cc9091c1a2e90117ef5cd8dda1452abb0fdad0cfba202822e38f05ba3e6681d0f550ce066766bd5977f3204819d5de789076ff7aaed29ef9 842 vhs_0.12.1-1+forky.dsc
+ 011f3e9e1300391cbc3438df1365fee6686d835fa41db80126c7b83357c168c3c77d32d87e8989d04821d046a427e5648b76b663ba93b05aaca0a4979478f1a0 7566560 vhs_0.12.1.orig.tar.xz
+ 3dce2a8127206000f8abb11f1a92b2b40bd09e7bcbab0af6512f6e3a25b0b6c57462fe16a4bb0153598374af6a0359895436f5f4080b768f0ed3b1a7f7af01f3 1536 vhs_0.12.1-1+forky.debian.tar.xz
+
+Package: vicinae
+Format: 3.0 (quilt)
+Binary: vicinae
+Architecture: any
+Version: 0.31.2-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/vicinaehq/vicinae
+Directory: pool/forky/vicinae
+Package-List:
+ vicinae deb utils optional arch=any
+Files:
+ fda70d5ef590faeb739a42312788fae7 884 vicinae_0.31.2-1+forky.dsc
+ a90003af58c38dbae734c4cc6e9a73ab 30182412 vicinae_0.31.2.orig.tar.xz
+ f47f24ba5339c869516baa4a2e469e59 12228 vicinae_0.31.2-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 6cf209a09f3aa4f4d95093b8a06b992f81357667 884 vicinae_0.31.2-1+forky.dsc
+ 73f84a2bc918d91b5b4ffe9fc6119dd752d280a4 30182412 vicinae_0.31.2.orig.tar.xz
+ 66561d76fa0fe2b29234fb2a156f9a09be40acec 12228 vicinae_0.31.2-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 791f6ff4ede6f93aeab00017b203ba319462959bade751687eb7ab87d479badc 884 vicinae_0.31.2-1+forky.dsc
+ df230d41e8848b0678c7573dec29136166376dc2f3ccd8f0020da9e824999a50 30182412 vicinae_0.31.2.orig.tar.xz
+ 9181c3872a13a3476f64ded94551d04e6e1a4abdf5d1128ccecac9208e96cd06 12228 vicinae_0.31.2-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 89605fc699ac28811619d0750721561e8ea80367db0ae6402604f4e32f2ff7628be3781861eac2ccacbf0c656af57cdf0865c6a14bcfae67a0061eab1b8e6a60 884 vicinae_0.31.2-1+forky.dsc
+ 18370a979bed6dd65ee764f80cdea87ebff872fd3148d268b59c3d0fb1dfed4c0191598e06ad4028f556ea6de352647d095614145c92c9614fd7af97cec750fc 30182412 vicinae_0.31.2.orig.tar.xz
+ 9a8df0fb121061601ed67880b15d7f558c9fd660716f76a838e4e5729a6aef8ce79c5915a0bfe5d940c5fba4e2d32192e958f852adc56a57334f10d1210f7a2c 12228 vicinae_0.31.2-1+forky.debian.tar.xz
+
+Package: vite-plus
+Format: 3.0 (quilt)
+Binary: vite-plus
+Architecture: any
+Version: 1.12.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/voidzero-dev/vite-plus
+Directory: pool/forky/vite-plus
+Package-List:
+ vite-plus deb utils optional arch=any
+Files:
+ c0351650a8d5ced463bf6afd0344bc01 901 vite-plus_1.12.0-1+forky.dsc
+ 640d096a17216621ee5e7b34c9391f4c 3597860 vite-plus_1.12.0.orig.tar.xz
+ df59cf4377db15e05054d71560ce2dde 1524 vite-plus_1.12.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ d3aa79d88f76418b32a1e1ff12dd2c6f03be9fcd 901 vite-plus_1.12.0-1+forky.dsc
+ 1a6bf4ab3c6edcfc35e242146418bbd707d5b026 3597860 vite-plus_1.12.0.orig.tar.xz
+ c7a44457eb14c661491a8ba74a0f2b2fd11dc87c 1524 vite-plus_1.12.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 9f9dec8644923c442ea402804bf5b55bac3292b8744bd251b56aa2adcff3dffe 901 vite-plus_1.12.0-1+forky.dsc
+ 51ec9fa28bf159bb1c3d2598240eb003aade1c3bcbad7f75cf4577d4cc975326 3597860 vite-plus_1.12.0.orig.tar.xz
+ 11c3dc5f5af1c9365a99a409f442c2a64403e934fc6628f7cc6c09cfe0498278 1524 vite-plus_1.12.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 99429a6ec9c0d9999904899299189726caddb838ea9c6466a476db760f139c331a6e36cb889ac1cc6c95c8a292fa213c03a4b7b2f75ba1529281ce1f9a24e546 901 vite-plus_1.12.0-1+forky.dsc
+ f8e7730904508e12b3bda0d86fce2db095a860a2ca9921aeb939a892b7b9b6e667ce64193a4bdca083aecaccad111abd339f0613fbf40e283367c8c9a66dd5f5 3597860 vite-plus_1.12.0.orig.tar.xz
+ 74c52bbbe92751e105d9c252365cb1cbed0c04bfd19a87cce94e9196ee3fb71c2576d934919b0bfbefb47bafbe504ce3293f17407ae1851a16cba5d8c0a15784 1524 vite-plus_1.12.0-1+forky.debian.tar.xz
+
+Package: watchexec
+Format: 3.0 (quilt)
+Binary: watchexec
+Architecture: any
+Version: 2.8.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/watchexec/watchexec
+Directory: pool/forky/watchexec
+Package-List:
+ watchexec deb utils optional arch=any
+Files:
+ a4d18673ac4d1941aa2c800f71eb0f0b 891 watchexec_2.8.0-1+forky.dsc
+ 713a891ff2a50aa05908cba96e41650f 2913648 watchexec_2.8.0.orig.tar.xz
+ e752efd574613883b8effa53b1b90940 4632 watchexec_2.8.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 8fc10354a0a9ea6a7497eb116e3f48e6df6e6247 891 watchexec_2.8.0-1+forky.dsc
+ 15891d021e7c203322ad5cc4896e92b6a18741a7 2913648 watchexec_2.8.0.orig.tar.xz
+ d96fb225c0757acae9d4709f430fa94cfa49660c 4632 watchexec_2.8.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ ad825d39fec2fe7610b57c18c7999287b6a22516d1ae9ae6fc8914aecf3fc5b7 891 watchexec_2.8.0-1+forky.dsc
+ 89e815c453f955ffd63b2acc1f908461ac4f9e151774382a6474e89d595ca3e8 2913648 watchexec_2.8.0.orig.tar.xz
+ 3361136dd569ac371af41115a8c52ba4b6e3cb01756ae82151d871ce8bc3beae 4632 watchexec_2.8.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 3a2916b2695bf444de21b0cab8e42e2a83937b4b10f13df9857998a7a8a1a845ee8aa987be029b8e434f6262349ee900ed2e9713f1e97912df0df2a829b01c5e 891 watchexec_2.8.0-1+forky.dsc
+ 3682504b694e6643705a726d0b15024367c0a6674e836bcd8ee4329b3d92b31bde0235c3e1896672564ed4b1094ed801c33b3e73510721f4803a06f87175f3b5 2913648 watchexec_2.8.0.orig.tar.xz
+ 78fc1aa753b4f62c28d9f5a9d2a5f4ab4bed52587628f13c9a3d9ddeac9f889ce2e5b3f5894c9b8d49b569bf90badaffeb91e7b07418a266950cf3543be8ea26 4632 watchexec_2.8.0-1+forky.debian.tar.xz
+
+Package: workmux
+Format: 3.0 (quilt)
+Binary: workmux
+Architecture: any
+Version: 0.1.290-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/raine/workmux
+Directory: pool/forky/workmux
+Package-List:
+ workmux deb utils optional arch=any
+Files:
+ 1bca45e2b432213844f06e50afcca089 881 workmux_0.1.290-1+forky.dsc
+ 7d416f5b12d937ef54411747f9ef3c10 5732440 workmux_0.1.290.orig.tar.xz
+ c12b13ac629dd19e5a55cc8a3b23f1d4 1512 workmux_0.1.290-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 188f45bbc767eb40f1872146547d73bb09b7b34c 881 workmux_0.1.290-1+forky.dsc
+ e509d1e9ffdf0a2a08160b958c8b7467abb34933 5732440 workmux_0.1.290.orig.tar.xz
+ 25592a41767750f87386d4a1dcdfca25c49fe508 1512 workmux_0.1.290-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 92e40395f66f5a455ac5ea159b055ae834c4e7133fe74a273a415d4036e1e40b 881 workmux_0.1.290-1+forky.dsc
+ 51117d511dc5c393e3e6350977f36d625afbd23a81b9b9ecf1dba52b8c73f9e1 5732440 workmux_0.1.290.orig.tar.xz
+ a3328a2434b680801f9d39a593bfe9fbce494ef9b1f932a4e596221dcf4fd8a4 1512 workmux_0.1.290-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 57e2afa8a72299e348b6a9c1e14f00ea072ca8ff1665d927c4e2604ffed4dd2bb85ccba9aa4d83c0ca9cab31e990aab1904e801cf5d2f8e5a4d853a159437e45 881 workmux_0.1.290-1+forky.dsc
+ aa89eedd65cdbaff96fc59444144af08b77fa4c3093baa5ea1bd1c99ddbb7f27b1c53af6760187ef0acd1f45486da675d0a63e8a713c82954353562a94379b8d 5732440 workmux_0.1.290.orig.tar.xz
+ 4e1840eea755be2265300e8e818f0a45369ad242beaaed955cf0e8c2121853942aaab7b3d932796c71c7dfad8275b7a007b9c47987d3ed7ba8cb8bbe1679d8b7 1512 workmux_0.1.290-1+forky.debian.tar.xz
+
+Package: xh
+Format: 3.0 (quilt)
+Binary: xh
+Architecture: any
+Version: 0.26.3-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/ducaale/xh
+Directory: pool/forky/xh
+Package-List:
+ xh deb utils optional arch=any
+Files:
+ 9bfbadc5014d98e3cf575446e5dfa4b1 826 xh_0.26.3-1+forky.dsc
+ f4f24a54b5d4499af87967127e81f211 3340280 xh_0.26.3.orig.tar.xz
+ 6377dca06712bb33590d38a6f7fa9442 1512 xh_0.26.3-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 6a3e1911adcba6eb331a7c5742a9041ddff6c45c 826 xh_0.26.3-1+forky.dsc
+ e546c305db6a4898e82ad2c2473f86cd92f2f18c 3340280 xh_0.26.3.orig.tar.xz
+ 9d80d44fae3609283afd00535737e9f6ad685333 1512 xh_0.26.3-1+forky.debian.tar.xz
+Checksums-Sha256:
+ b6260bf6e08122854a209819abcd84f9fec8fc449c521bad5c749df51e3aacaa 826 xh_0.26.3-1+forky.dsc
+ ebd8a7af00b9e7f2318620bb9ecbd080f40c5b58498139b46845759e8ff44433 3340280 xh_0.26.3.orig.tar.xz
+ 289b15490d4f3b5b2c948690fbddb163034e24f6d25e9232badcd089b5919c94 1512 xh_0.26.3-1+forky.debian.tar.xz
+Checksums-Sha512:
+ ce52088e565583cf5db26875a634d86698986156a42e41a6783193d14ffa18a53a29839e5f80a43b1cab334f639814f045a7a5227f191ea3caf6aad522e1dd6e 826 xh_0.26.3-1+forky.dsc
+ 52c263ca319806287f052c4bc4995a5e8edec113cda3602a94cf066ef92d3817638db95b54f9393aa91e3abd4686a6b232e090044b89699b950b9e12cbe67449 3340280 xh_0.26.3.orig.tar.xz
+ 24de4af62d4d9d974aa45b269253e63cffe02301a248b3c15efd789a205dfb356cd8628c85734e65e7611ac239f46f4b856371f09ab601696801a67637b76827 1512 xh_0.26.3-1+forky.debian.tar.xz
+
+Package: yazi
+Format: 3.0 (quilt)
+Binary: yazi
+Architecture: any
+Version: 26.9.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/sxyazi/yazi
+Directory: pool/forky/yazi
+Package-List:
+ yazi deb utils optional arch=any
+Files:
+ efd2c195bdb52eaf6f91abe907d6788a 848 yazi_26.9.1-1+forky.dsc
+ e005d2c42179cd82ea5fef32690d3fbd 10301888 yazi_26.9.1.orig.tar.xz
+ 591f8be98852eeb898621047e97e8c9c 1520 yazi_26.9.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ ea9289267e2b2fbe493c6ccaebbd36fbf75d9e1d 848 yazi_26.9.1-1+forky.dsc
+ 6f94af913bf0ddef0b739ef39937a663e3ebefb1 10301888 yazi_26.9.1.orig.tar.xz
+ de0b8c54a9b27ab876de28429aa1677b082c3036 1520 yazi_26.9.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 4902257c4aa8f9e71d564e48d18f47cb3251441ce28c9b4cb2b6d9b450888419 848 yazi_26.9.1-1+forky.dsc
+ d2c6a0d0157a5563f575c998a82e16779a2ddc3c916bcb11e4375c338991ea30 10301888 yazi_26.9.1.orig.tar.xz
+ 9d532208eaaa94415933680d78a5432d7dd9fcf221be5d02dd16281ef08ef0dc 1520 yazi_26.9.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 7525028381c2f25060fec9ca53e58f8939dba6b21864ea2747559bbcf623d39cb019156baf30a9f20f6c2635e976300a3bc93033e43c8f8bc8f6f8a4f12fd698 848 yazi_26.9.1-1+forky.dsc
+ da9c27bfda09d0bd5c87ae9185dfccc691ceb0e53a732dc51f64a260971b829985c52e4de8f9158dce1e86df698286faa174cb43b029f93916c1bc27c1d3258c 10301888 yazi_26.9.1.orig.tar.xz
+ d1ae1858fd9b23d105686c25658d862353f9f4d36e1f649dff18b6e22a659f0ec164740f95086cf605e9132d772f1ec5dc44e060018a67cd847985878902d32f 1520 yazi_26.9.1-1+forky.debian.tar.xz
+
+Package: yq-go
+Format: 3.0 (quilt)
+Binary: yq-go
+Architecture: any
+Version: 4.55.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/mikefarah/yq
+Directory: pool/forky/yq
+Package-List:
+ yq-go deb utils optional arch=any
+Files:
+ 9257559ae0f96e6ba9ef6704bf4ca782 855 yq-go_4.55.1-1+forky.dsc
+ fcccf0f84fb4a868c2bf55ced3fcfc28 4804008 yq-go_4.55.1.orig.tar.xz
+ 3f07e21934a14cd36c6761affc1931b4 1532 yq-go_4.55.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ bcb2046ca6bcba09aef0bc20f7a4c47b79a75e7c 855 yq-go_4.55.1-1+forky.dsc
+ 150979c9c0f7b8361fcc7dd654f229ef16918e2b 4804008 yq-go_4.55.1.orig.tar.xz
+ e6e2f153526f1f79f09a511ba0ca15a7cffb8904 1532 yq-go_4.55.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 5cd29cd082fbd4ab6f40adb5ae4cd8dd4beeb9bdc5ab9788db9f90ebb3a35d25 855 yq-go_4.55.1-1+forky.dsc
+ 754ce9473da95288b8d82e8e696bb445dcf3e71ca6e38280124d8a1e0c74337e 4804008 yq-go_4.55.1.orig.tar.xz
+ 20085eb38d3b68d881acc25106d09c4ac8b11f0610f35b7706a7a680d737b6ca 1532 yq-go_4.55.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 9fd35924f096d2a0dd5fe782a4e85ccfdb148b5f4f16cd2a33bd4114d73afcbf45fb5eecc684698e5fce1cad2473f9977767c4bcfac46bd33fd8eed4f3a88ca0 855 yq-go_4.55.1-1+forky.dsc
+ 1c5bffdc256b6bcbd39207c03e6c3cfd993975cac6fb12ee9666d2c06a39cc22a63fbe7ee2dac1f2a694d254566923debb0847fce3f50c8d3ec1a6e9df7610a1 4804008 yq-go_4.55.1.orig.tar.xz
+ 33a18b78237c93ff973938a0313dc8c84fcce709bb2f9f63ce8560849971a8fb614a11b72d5cabe78e800c53883afb030674d383d6c5938fe54131a03e2eb271 1532 yq-go_4.55.1-1+forky.debian.tar.xz
+
+Package: zed
+Format: 3.0 (quilt)
+Binary: zed
+Architecture: any
+Version: 1.33.0-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/zed-industries/zed
+Directory: pool/forky/zed
+Package-List:
+ zed deb utils optional arch=any
+Files:
+ 451afdd6c840978c45a472992f4bee25 846 zed_1.33.0-1+forky.dsc
+ 5250ce3120f2a38263911c989fb0cca8 71109608 zed_1.33.0.orig.tar.xz
+ db6471ada57dc94dd5ee71ef7d7e6fe5 4476 zed_1.33.0-1+forky.debian.tar.xz
+Checksums-Sha1:
+ efe451b2e151eebf8ce1eb9e6364f1f2757ff087 846 zed_1.33.0-1+forky.dsc
+ 55d2571f97eb54a9896dc31d66b1bff9389dc418 71109608 zed_1.33.0.orig.tar.xz
+ e9e90152bcaa2da61d20e79d6fb3271358a04a4e 4476 zed_1.33.0-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 343c5ea430a6ea13633d2161a5d0c72a0c9ca6112f01b0b8371e2431b4f5f64b 846 zed_1.33.0-1+forky.dsc
+ 4d6d6626bb1d9f7630bb18834f87c3b1e4af165daf30353b0ea83a9105502002 71109608 zed_1.33.0.orig.tar.xz
+ d9baccb745a0a2b1de127831a2d3a8b4420e9ae53073e3817085c0b97be26b29 4476 zed_1.33.0-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 4ef05c3432796ba494d7eda5096f03cde6ee714dc39cae91f7ccb05d133cdae6d0770721d6e3eabf336ea989c417f80e43d31578237199ea5b6a128a4b42c758 846 zed_1.33.0-1+forky.dsc
+ 764ca3b18fb01b02dea6dce965be1034d8815dbaf5ec0520047a924a57f63dde9d220e9d275103ae9c5ddccdfc95c21d07c24f84de7655f5cdb5d760b33306a9 71109608 zed_1.33.0.orig.tar.xz
+ 9c2fa4991c7efb41df359d3603358eb316060089117c1f655139809ca3e936015b0195568544c18e34598c5ca9b581ec17c8429f80fa3278d2ec8b8a06a4a6f7 4476 zed_1.33.0-1+forky.debian.tar.xz
+
+Package: zellij
+Format: 3.0 (quilt)
+Binary: zellij
+Architecture: any
+Version: 0.45.1-1+forky
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Standards-Version: 4.6.2
+Build-Depends: debhelper-compat (= 13)
+Homepage: https://github.com/zellij-org/zellij
+Directory: pool/forky/zellij
+Package-List:
+ zellij deb utils optional arch=any
+Files:
+ 7ecc9ea9f330bcc7f03408cf2c8fc367 869 zellij_0.45.1-1+forky.dsc
+ aa657ed4532371922e77c125d549775c 8054396 zellij_0.45.1.orig.tar.xz
+ 7305115e44ad793da22d85d99750b1d3 1540 zellij_0.45.1-1+forky.debian.tar.xz
+Checksums-Sha1:
+ 3145338814ae53edc31e09e5846dfaa60eb59c3b 869 zellij_0.45.1-1+forky.dsc
+ 87ade7297dba2e9c4992532717f9b9b3ed77d10a 8054396 zellij_0.45.1.orig.tar.xz
+ 7acb054e65141c449a7d7e54866aac6d3b66a395 1540 zellij_0.45.1-1+forky.debian.tar.xz
+Checksums-Sha256:
+ 25a9b2d37ee8c09b2e074fdc70191fe0a5d61bfac938db4d6c46e2d7fd7d0051 869 zellij_0.45.1-1+forky.dsc
+ e1e0ec5831257c49ba9133bb111f8053aac1b58d76d3aa6f5ae01b3219af3140 8054396 zellij_0.45.1.orig.tar.xz
+ 8cc0e33bac9e87faf9917c58e0e411d98c781ec84a080965c6248d503e4b25c4 1540 zellij_0.45.1-1+forky.debian.tar.xz
+Checksums-Sha512:
+ 3522748a848b5d98dbba93a6c04acd9c44bbf72c5bf3c926290c3670effdc5c995351ad604a8d13d30a6cb12e89877afd3ffa32b3ff73c20cef2d0fefe282997 869 zellij_0.45.1-1+forky.dsc
+ 81a20bb2aeccb82fff52dd3b5fe38680011c9298a1e54ad7db5619fa53358c615aea8712eb10db7062d8db8c7e7d9a5317db7a9bbe56428e4fbd73de23709f4b 8054396 zellij_0.45.1.orig.tar.xz
+ f0dc31f72677db7525ce2590f14ead0f643220f944497d3de20cd50fe38d78e54562d3ad22d9cf9020567d8d693fcfae17bea42296abdc8fb3721fc1f9419d47 1540 zellij_0.45.1-1+forky.debian.tar.xz
+

@@ -1,0 +1,992 @@
+Package: act
+Architecture: amd64
+Version: 0.2.99-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/act/act_0.2.99-1+trixie_amd64.deb
+Size: 6260000
+MD5sum: c86981bf8f7c60560a689f5915b1115b
+SHA1: 3024a785b3a4ade9000b8dd7644e828526591296
+SHA256: 52db4c80b8a6fc0d58ac8aed1c255e3d6a5fc5f1f6b83edc48d5dab961ae26cc
+SHA512: d62e9fedc5aaeeee79c0987b1342100836153679616b4dfce9fcb5aadec72f2d0d157c00d3ece448d0309a44f15cbbd0a8f2e625703a4fd7b9618b911d071a20
+Homepage: https://github.com/nektos/act
+Description: Runs GitHub Actions workflows locally in Docker containers, letting developers test CI changes without pushing to GitHub.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: atuin
+Architecture: amd64
+Version: 18.29.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/atuin/atuin_18.29.0-1+resolute_amd64.deb
+Size: 22784276
+MD5sum: aac17dd0eaf549812018e300ed2407a5
+SHA1: 5392389ccdbcd06ee22c1616dd713c315f4aa0f6
+SHA256: 395fc5f048b6b6dc7b714da12b6dd4b94014eaf89b56d63bbdab036f15bfa02f
+SHA512: 142aacba526c5332058062106de9e67cb4134c8e9c5821ec899019b2a325c68828d241aac38d1ea1248b3cbb73a3271cfc8804641dd96968f5ec1421922fac1b
+Homepage: https://github.com/atuinsh/atuin
+Description: Magical shell history
+ Packaged from the upstream GitHub release for Debian.
+
+Package: bat
+Architecture: amd64
+Version: 0.26.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer: Your Name <your.email@example.com>
+Filename: pool/resolute/bat/bat_0.26.1-1+trixie_amd64.deb
+Size: 2834824
+MD5sum: a1a8e6a79f6120011877d7cf45852273
+SHA1: c46b7f1401f75016cb29a1193feb63f7f3f6d6ad
+SHA256: f6cc3ba8305e086cd3ea1c7175f001f266bc2836fa26d761aa19499948a959a8
+SHA512: fb060725743cdfbd2aefba7cc9ae539866c590208d940d0fcf628322dd726e04364a77cc869011c65b6c5117c303415352d13d4548c595c78be414b3f2ca1358
+Homepage: https://github.com/sharkdp/bat
+Description: A cat(1) clone with wings
+ Packaged from the upstream GitHub release for Debian.
+
+Package: bottom
+Architecture: amd64
+Version: 0.16.1-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/bottom/bottom_0.16.1-1+resolute_amd64.deb
+Size: 1759154
+MD5sum: 6d342637cefbeccd8fc33e11d129d4b2
+SHA1: 5389964f0b18b7363354b394271870f196be203d
+SHA256: 283581120028539e0b52ec589e23bebd6694df34f799e58ec703e9f8e5f345c0
+SHA512: e3f36de46a39792941f00c1880cbaee3f5ca3b3dfabf93a50f18ee19cd9ec43e320e66af12de06ac6512519b0e8748ea1e02889deef75f5434ab50ba95f217f6
+Homepage: https://github.com/ClementTsang/bottom
+Description: A cross-platform graphical process/system monitor with a customizable interface
+ Packaged from the upstream GitHub release for Debian.
+
+Package: buf
+Architecture: amd64
+Version: 1.76.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/buf/buf_1.76.0-1+resolute_amd64.deb
+Size: 27601410
+MD5sum: e77189d79c798ef642fba0bfb83618fe
+SHA1: 954757e3802df781f6afa7210f7ac7c2bca035e5
+SHA256: ebdbc838d713d8faa5798ba10b34652f9673178c9f4f2294fd9a83a4682771b6
+SHA512: 00fc8ad394cbd6a200fb72bed5ca0726856019bf4803a75fff8791d5083ed2e0901a4535ebdbd0975441a3171a4751dc99ceba5c5a146f691abbca10dbab253f
+Homepage: https://github.com/bufbuild/buf
+Description: The best way of working with Protocol Buffers.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: bun
+Architecture: amd64
+Version: 1.5.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/bun/bun_1.5.0-1+resolute_amd64.deb
+Size: 63517138
+MD5sum: cc07cb42208753880590b790815a1c28
+SHA1: cae49faf637a3047c2c67d4db859309323b8872a
+SHA256: 547f1ff28ddd600d3f6dc999d44f603e98d4ab5fea93412efdc9b68aa47bffa0
+SHA512: 817d23dd8f2194937853db0fd588434a7372f1bc1a60c31dd2c3d24b2efe5a9a3aa7bd5d44eeed8fa02e03943cbc6ff6e511855d2f36119d7698f4351e7a756c
+Homepage: https://github.com/oven-sh/bun
+Description: Incredibly fast JavaScript runtime, bundler, test runner, and package manager - all in one
+ Packaged from the upstream GitHub release for Debian.
+
+Package: dasel
+Architecture: amd64
+Version: 3.11.2-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/dasel/dasel_3.11.2-1+trixie_amd64.deb
+Size: 3050868
+MD5sum: dd65add4ede37bc630a0fe2e85e502f3
+SHA1: a8b6e21a1c857bd5b03ac3050b7bb369f88ba1e6
+SHA256: 0d2cae50cda7b67ee2e4d1e254fb95e6bc618c23bd5769b8636cc47b453b5f77
+SHA512: 4a77f01cf6056223e68d00864183a08b51c94d23b4e1bbddb63aa891ff2bdc315fed656056ae0703b6c82c513ca359a6ea4df4ce609988db852ede0f92f607c7
+Homepage: https://github.com/TomWright/dasel
+Description: Query and modify data structures using selector strings
+ Packaged from the upstream GitHub release for Debian.
+
+Package: deno
+Architecture: amd64
+Version: 2.9.10-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/deno/deno_2.9.10-1+resolute_amd64.deb
+Size: 33435268
+MD5sum: 59db779125770df2e3e6732f11bd7abe
+SHA1: 5238a1a9449697cd96f14daf34cfb2ff397e67da
+SHA256: 596285c9cb0f84f9b77cc5530fcd5ca484828e3ac1361631512590e481423d91
+SHA512: b0da41549bee87f3b91fa07f2ec6b1ea1ff9854c0c618e22cdabed772abc71a30258823865e8ed7dce3474b00f7d5df985027f8bb9954fa007294fa23ed1aac7
+Homepage: https://github.com/denoland/deno
+Description: A modern runtime for JavaScript and TypeScript.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: difftastic
+Architecture: amd64
+Version: 0.72.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/difftastic/difftastic_0.72.0-1+trixie_amd64.deb
+Size: 6064076
+MD5sum: b61a9e61bf1201d78b38fa73f284b106
+SHA1: cbe069e18892aa8f0df8c647d60a479fdac4e17e
+SHA256: cfeda6c5e15a65552cbc668eedfcf82bcfcef7b45b04ca804fb3605f932c5bd4
+SHA512: 7b97e4e871c606f8004f9d2d4831d6e17c8c2c518f2c402a1ec96877d2d21420b9777d1b04829f7a53f15d505c05b5b899ad83be351b66202b7494b0472f469d
+Homepage: https://github.com/Wilfred/difftastic
+Description: A structural diff tool that compares files based on syntax rather than lines, understanding 30+ programming languages.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: dive
+Architecture: amd64
+Version: 0.13.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/dive/dive_0.13.1-1+trixie_amd64.deb
+Size: 3075128
+MD5sum: f28b98909bf1af459c5049712812f6c4
+SHA1: f43b11821b99ba704e28d8ea184038a0904d8a68
+SHA256: 485a55d86f04601099a745b8f7eaadbf34922068d397b6ee7a9913a1b453c6f7
+SHA512: 18b022ed88926c73120c73d854e09ce0d3a1cf3c26ca629fb227bed7a1043ee5f7e2a5f9ebb83eb98fb9b10eb14d71cad3b34f9733c542392490cbd1470ad70b
+Homepage: https://github.com/wagoodman/dive
+Description: A tool for exploring a Docker image's layers to discover ways to shrink image size.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: du-dust
+Architecture: amd64
+Version: 1.2.8-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/du-dust/du-dust_1.2.8-1+resolute_amd64.deb
+Size: 978748
+MD5sum: 0237d9bc7c60ec22c44d6aad42a4acf4
+SHA1: b14eb592506eba23fd66ca4112fa5eaefeac1481
+SHA256: f93a2a844d22032938fd884c84ee62aad0e55ce7e546fe573ea1e59ddb2b8942
+SHA512: 1dd787b928e74a6f42370067537ec2d6c520e50821f4e23833ce67ec88369629b7402c21c27a905ccee7fe995f216fa1e33907a1999275c1e82d2f4fdea341c9
+Homepage: https://github.com/bootandy/dust
+Description: A more intuitive version of du in rust
+ Packaged from the upstream GitHub release for Debian.
+
+Package: duckdb
+Architecture: amd64
+Version: 1.5.6-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/duckdb/duckdb_1.5.6-1+resolute_amd64.deb
+Size: 16177682
+MD5sum: 623ef997dece86f8828b73aaf40d36f0
+SHA1: 45a9b88ade540385291149643d178776c0a35fe3
+SHA256: 38e358dc089dfe3dc6c973f553735395085973aa3792b731c8a1d1828c09cc0f
+SHA512: 74e0fcc66ea8d6608435648663f001a6d4bebf57da3965d958336856aa23d27b55c40d3a0b9e5fca48d95edc0f7280553cc6ba317da6075a26bb758d7f094a7e
+Homepage: https://github.com/duckdb/duckdb
+Description: DuckDB is an analytical in-process SQL database management system
+ Packaged from the upstream GitHub release for Debian.
+
+Package: eza
+Architecture: amd64
+Version: 0.23.5-3+resolute
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/eza/eza_0.23.5-3+resolute_amd64.deb
+Size: 1070386
+MD5sum: 2768d046fd286f4b0bced11ce6008832
+SHA1: 1bb7395fb83b4e45416c7717b649cc3bedc4ecb3
+SHA256: 8a2bbd6873cb188ba1f9f90afe4009ae80f7da7b585608ff22aa70dcad14df15
+SHA512: f3d3440510e076d17a6212e463f025cc687cb9bcb1a987338c10544395fb72fc0d15bc9f2ef2d021f43ad155844d850a6c9b873ad2fd2c176c8ef8311a872597
+Homepage: https://github.com/eza-community/eza
+Description: A modern alternative to ls
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fastfetch
+Architecture: amd64
+Version: 2.73.1-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/fastfetch/fastfetch_2.73.1-1+resolute_amd64.deb
+Size: 1002934
+MD5sum: 0bc84cc7419a41bfcfad60eb74a6a719
+SHA1: a2906857d133bb6aed2dbafff36ddabfb7bbd67e
+SHA256: 40d5d637089ad058f5a81661efdd8714e895ec05eb5da7672b9f310d11f409be
+SHA512: 17cfcb8764e26be368148455e891cd40ec25eddd3ef7a890fe68ecde17c29fea1fe228fdd439b3c87ace97b1b50e6f3ed88a22b46f4ec29ac906c830b7d7400e
+Homepage: https://github.com/fastfetch-cli/fastfetch
+Description: A maintained, feature-rich and performance oriented, neofetch like system information tool.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fd
+Architecture: amd64
+Version: 10.5.2-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/fd/fd_10.5.2-1+resolute_amd64.deb
+Size: 1396916
+MD5sum: 2e1be4db86ba4065eafca9d267609e12
+SHA1: 8639b1051d31c88cff7203ec645001cdb7e543b5
+SHA256: 2aaacdaff02aee84ab011af955e270043a19c8d04c3021cf0455677d05759733
+SHA512: 181b9ea5228794e7af9ac1d23a1d581bfdf5c7055677d19dc147fa5860b83f5fc9a0e4618831d91292de492f4fb6006754f8f3bf05344f619366cf34d6983e1c
+Homepage: https://github.com/sharkdp/fd
+Description: A simple, fast and user-friendly alternative to find
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fish
+Architecture: amd64
+Version: 4.9.3-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/fish/fish_4.9.3-1+resolute_amd64.deb
+Size: 3410786
+MD5sum: eabb0bfd8fa31d6db6b51c1b001c04fa
+SHA1: 1904fa17e05fa250a80f5f19168c217497732af4
+SHA256: 9aaf0c74af274997332a08c719b319d6e528293a50dd083dfc4e153234d875cc
+SHA512: 31dbc812125b80961932b0e3b11b0dd6a86174e80d3b85d8e9df7f99147205294ddde7e8e515b87acd0d9f067da1e823465cc440ca77f5d21eb541382ba85273
+Homepage: https://github.com/fish-shell/fish-shell
+Description: The user-friendly command line shell.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fresh-editor
+Architecture: amd64
+Version: 0.5.13-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/fresh-editor/fresh-editor_0.5.13-1+trixie_amd64.deb
+Size: 17334432
+MD5sum: 7cae04f9f729a2019244ab4207c7ab00
+SHA1: 812b966cbc8daf77073fc38d0808b569ad16b2db
+SHA256: 0f4e9cf3cc1cf698798977d4296e195110286827cf34c380079f2ede9a8a8a51
+SHA512: 5d95005e31895b9290db394234ac2493710c054da3882a6becc0bbf70b753ad0a8fa146a157dafd29d5c45bfebc849222d1680a48efa83836791c1ae015acf7a
+Homepage: https://github.com/sinelaw/fresh
+Description: Terminal based IDE & text editor: easy, powerful and fast
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fzf
+Architecture: amd64
+Version: 0.76.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/fzf/fzf_0.76.0-1+resolute_amd64.deb
+Size: 1985738
+MD5sum: d211d80918d3e17628ddbce3a1dc0be1
+SHA1: fbd4ea8aa87e2fb3be6e8a897ac8aa8a8e5ddfd0
+SHA256: 96f1909d046a8c086c364667f59d4d0bb6845447ef8d972f93f204c16a11cdd2
+SHA512: 26cb4004c6da1c26016be4acf92f7a9adbd5ecfed9b46b0bd6143db93a1c0d20e3e11cd37b4adfa8f5e942389ca6428f4556ddfcef6756eb4bee0cefa6610cb0
+Homepage: https://github.com/junegunn/fzf
+Description: A command-line fuzzy finder
+ Packaged from the upstream GitHub release for Debian.
+
+Package: gh
+Architecture: amd64
+Version: 2.108.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/gh/gh_2.108.0-1+trixie_amd64.deb
+Size: 11073776
+MD5sum: 181e21deb7679ab8a406a1a95d287b61
+SHA1: 4e740e5be3df87137f22b71215953bad9e3b4c89
+SHA256: 8141d665b69cdde202c6c324bd3a632fbb2819995b791594e282627198d21b83
+SHA512: 160f25b737ace8de4cc25c1354f5179b6cb4482b83992406f6fa5a7baf2f127b8d8ff351823ae9c696aa8fc39f85427c5b707d6c58389c4d2eb7e9f63fd210ad
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool
+ Packaged from the upstream GitHub release for Debian.
+
+Package: git-delta
+Architecture: amd64
+Version: 0.25.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/git-delta/git-delta_0.25.0-1+resolute_amd64.deb
+Size: 6862388
+MD5sum: 06fddf985d25f2d66e48234b77932d37
+SHA1: 4c6f775aac873f9d169922a817fcc58ea0bd7b8a
+SHA256: b259a26a8512564effcff46af6492fa9f5e4a6b4f1168f77aa71282c30cdfbfd
+SHA512: 91cb56e12c3e62655ea7d3d2fde4ab67882eca4c4c48c7a57dca3b8b5e27c52db0f5b6d440febf0f1a3137891b0217e351227a6868d43ca8ebd972458c85d9b5
+Homepage: https://github.com/dandavison/delta
+Description: A syntax-highlighting pager for git, diff, grep, and blame output
+ Packaged from the upstream GitHub release for Debian.
+
+Package: gitui
+Architecture: amd64
+Version: 0.28.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/gitui/gitui_0.28.1-1+trixie_amd64.deb
+Size: 5410616
+MD5sum: 2881ee45978bd06229d509ff26c39ed7
+SHA1: 3964ca02db23efefcf3c3b6d267ab0edae63b707
+SHA256: 7179d81dafbe32c9b89628510022b23140c2b1b56db0e58c29070194f21f9e20
+SHA512: c400f9dc88bc5ec57e8c2d3a71ab1e4eb03670f9d416de93b11f8f5dccce07506de335d1f73fce3acd7fb1f1b8e1059b04704d9f2a5c710a84e2e9f680415923
+Homepage: https://github.com/gitui-org/gitui
+Description: Blazing fast terminal UI for git.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: gum
+Architecture: amd64
+Version: 2.0.2-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/gum/gum_2.0.2-1+trixie_amd64.deb
+Size: 3717584
+MD5sum: 3369af76c4bd6dac91175453c7f89567
+SHA1: 0b57e7980379e36fac32926ab98965704953f797
+SHA256: 67a4446e6e921185b6fd972ced6e541ad787b35a8771317846c8ff3e82a3875b
+SHA512: f8b9cdb13b67a67108431a4c9a28baea3db4217f9a3f707a2794baa3058cb58574285f4566ae5503bb57487fd75d881ae86031a86fc00d6dfa40d0aebc43dabe
+Homepage: https://github.com/charmbracelet/gum
+Description: A tool for glamorous shell scripts 🎀
+ Packaged from the upstream GitHub release for Debian.
+
+Package: helix
+Architecture: amd64
+Version: 25.07.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/helix/helix_25.07.1-1+trixie_amd64.deb
+Size: 16703676
+MD5sum: 56642ad07d373f80807eff91666ea823
+SHA1: eb31842192fb42c39c4fcb546d261f82d4b00eee
+SHA256: 9cad3c8133cffffcf739256f7a7dc94f4dd6c27e30cce3d708b1d0ff559178c3
+SHA512: e8c017667b8ed8696b667c0f84ed6892fdfb7ec2ce9ea9b7e8eb7f0d9f0b10ed0265790427417513125b7c3743ad80ebfe4723ff2bb9190c0fdd1b154ba7dd44
+Homepage: https://github.com/helix-editor/helix
+Description: A post-modern modal text editor.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: herdr
+Architecture: amd64
+Version: 0.9.5-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/herdr/herdr_0.9.5-1+resolute_amd64.deb
+Size: 8150624
+MD5sum: 0ba424ed83326254483eb0897df62b1f
+SHA1: d7b471fd8cee331a7de68fb9a916a5971f953793
+SHA256: abe5da9d7aaf15574947741a806733f8f884d0771981dd54bfe952812ed04caf
+SHA512: eb7d7215bba43f3a05937497f8aca253488e2e46a82da870428639de2bbac5b2e6550177301d00268bc3d325a544b5a2eb5ff1d4cedd570328b97014edcdf72d
+Homepage: https://github.com/herdrdev/herdr
+Description: Terminal workspace manager for coding agents
+ Packaged from the upstream GitHub release for Debian.
+
+Package: hexyl
+Architecture: amd64
+Version: 0.17.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/hexyl/hexyl_0.17.0-1+trixie_amd64.deb
+Size: 431252
+MD5sum: 546b435a333577b8439f5fee743117c5
+SHA1: a612a5ba1122711bc9fd0e197ef0c24788bf1eda
+SHA256: 8cb0bf5cb365afad151d1771b66ebdda38932f2d25dfe8bb8e1e59b0c19b5b6d
+SHA512: 34321044fa0cf61958ddcaaa0e2ec0a3d005a8813e99b2260261faeda113bf2b5f1964d81d020aed461a0a92bc30ebd4507a44ca864ac2bd556a84fd6042360d
+Homepage: https://github.com/sharkdp/hexyl
+Description: A command-line hex viewer
+ Packaged from the upstream GitHub release for Debian.
+
+Package: hyperfine
+Architecture: amd64
+Version: 2.0.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/hyperfine/hyperfine_2.0.0-1+resolute_amd64.deb
+Size: 558680
+MD5sum: fa5d324a7f1cffee132e73c892141699
+SHA1: 48046b0fb33859e766b105533caf177471656ab4
+SHA256: 2e9a9e1792fa847be3d926bfeeb60ba6d2d7baf426f2f390a5cdb8aa45044b87
+SHA512: a9f72b1d5b36f5566a7bc05e857c39a9acb72eb0aa14783e5ba0eadd77c2c138c0a0428f5416639995cfeb6ff11c25bd037630ebd4da9f5c9e20d569e6090193
+Homepage: https://github.com/sharkdp/hyperfine
+Description: A command-line benchmarking tool
+ Packaged from the upstream GitHub release for Debian.
+
+Package: jj
+Architecture: amd64
+Version: 0.48.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/jj/jj_0.48.0-1+trixie_amd64.deb
+Size: 8358948
+MD5sum: c54cc649243a3aa256095aaf88edbf19
+SHA1: 29e3b9bdc51f00c979c01e290642f704185be92f
+SHA256: 5ac9ffd0760180dc66817af00d96de5026b55ff4bb2e785c67544b2c60502959
+SHA512: 375c365eecdec49a48b40434792a6d11a0fe24fcc782863e6a8ad3f388883b91bc9350cd877c84a8cfbe35273e67eb3282efcb105553ca0075b252c8e811c791
+Homepage: https://github.com/jj-vcs/jj
+Description: A Git-compatible VCS, powered by Jujutsu
+ Packaged from the upstream GitHub release for Debian.
+
+Package: joshuto
+Architecture: amd64
+Version: 0.9.9-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/joshuto/joshuto_0.9.9-1+trixie_amd64.deb
+Size: 2516524
+MD5sum: ddcf77d0092fb7119b05fd57cc1931db
+SHA1: 112a29cf9ba4673da414088af12c299148277868
+SHA256: 00df63b7c482e3e56e9e863febaf095ed747af9769d806a44943a115ef789692
+SHA512: 70d075b669b59d321a45a96d733554befc6e94543713b8c85e6b8e30a933c7051333c25cd542f52e2d072f9e4872b161bf726a3fedcc7870f19e24b7fcda81be
+Homepage: https://github.com/kamiyaa/joshuto
+Description: ranger-like terminal file manager written in Rust
+ Packaged from the upstream GitHub release for Debian.
+
+Package: just
+Architecture: amd64
+Version: 1.59.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/just/just_1.59.0-1+resolute_amd64.deb
+Size: 2002416
+MD5sum: 655e3c6150d34ae6c47217921691db51
+SHA1: 5778ab86574216754672e4b48f22a1545b233409
+SHA256: 2b8a0e2c51f4fdeab7e747645e1f118627d04505e7fd72aa02e4b5e665de3c12
+SHA512: 53236e8c0fe948b514d56fd45c0de2e0cae447fbd46cf3d7161c08bb8df2f44b5d20433871dad16105d3c09887612cd94acdc57679bc73cc539f29f752b08149
+Homepage: https://github.com/casey/just
+Description: Just a command runner
+ Packaged from the upstream GitHub release for Debian.
+
+Package: k6
+Architecture: amd64
+Version: 2.4.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/k6/k6_2.4.0-1+trixie_amd64.deb
+Size: 26510788
+MD5sum: 75601568a33a5b6afce2d1c2b48d6edf
+SHA1: 3ebf6e4fee5f4223cb1daa98f055fde863db8bf7
+SHA256: a513e2a3452db7feb9f229b0ce2b80dc3e2aff6db776a0f80513e3762fee86a3
+SHA512: 334f7363e4c30dfef14906e3753fe40987020f9881b667cb4c96f048c318a26365513a4acfaf38e2ed122cc2b93f123acc9547ac3a9aee8e3e4ba66020af13d8
+Homepage: https://github.com/grafana/k6
+Description: A modern load-testing tool for testing the performance and reliability of APIs and services, scriptable in JavaScript.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: k9s
+Architecture: amd64
+Version: 0.51.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer: Your Name <your.email@example.com>
+Filename: pool/resolute/k9s/k9s_0.51.0-1+trixie_amd64.deb
+Size: 27794824
+MD5sum: 1a815bf96101721ab1fb63a9c3ebb97d
+SHA1: 620b6694893268b3dc5c93d3edd31ce35dfb1e1d
+SHA256: ca88274c288c4db77055d0a9ee25326e57cc341360c8a2ae843948e23bf6615c
+SHA512: e0bded8fd686c9b45bb5b8455c82f11908d58f19dbf03a2a48a169fa4e949309c0af041b27bc867ad200b08214ded664f52b1d7afbca0c7e67da1b1fbace0444
+Homepage: https://github.com/derailed/k9s
+Description: Kubernetes CLI to manage your clusters in style
+ Packaged from the upstream GitHub release for Debian.
+
+Package: lazydocker
+Architecture: amd64
+Version: 0.25.2-1+trixie
+Priority: optional
+Section: utils
+Maintainer: Your Name <your.email@example.com>
+Filename: pool/resolute/lazydocker/lazydocker_0.25.2-1+trixie_amd64.deb
+Size: 3681676
+MD5sum: 78c0a5755b9a1db03e42be585c636b76
+SHA1: a732ccadc44d00439d059c7a04985d520e9e0d41
+SHA256: 0d0656f892603bdbb9542f6d5c5548113bbdc4ea273ead211fca617f401e0f6f
+SHA512: 611f30d1e8f67b5add9ec2c76b1988f63124a2947dd534f94cc1b0cd99e4c02abbad3001e0e02fb1fdcdc14c9914a22668a84d2a4217b6f0396ebe17e7db0d82
+Homepage: https://github.com/jesseduffield/lazydocker
+Description: The lazier way to manage everything docker
+ Packaged from the upstream GitHub release for Debian.
+
+Package: lazygit
+Architecture: amd64
+Version: 0.69.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/lazygit/lazygit_0.69.0-1+resolute_amd64.deb
+Size: 6606316
+MD5sum: 335748a31d20d4bb3749b7839a36c0ba
+SHA1: 2d488e2cc485524b7f1806e1bf41abaeeafec297
+SHA256: ffdcc8a3b2a2afcbf07f6532b64f59d562041ac0f9d72fe51655c016e7b2bc08
+SHA512: 5852b6e8c912055898d5a582409018242932bb4c8fa3521f68d379bfdb5cef3de413565e32ed27fcee4fab75eaabd973d43098639cff1bddfce1319b7245846f
+Homepage: https://github.com/jesseduffield/lazygit
+Description: simple terminal UI for git commands
+ Packaged from the upstream GitHub release for Debian.
+
+Package: lf
+Architecture: amd64
+Version: 42-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/lf/lf_42-1+trixie_amd64.deb
+Size: 1817516
+MD5sum: 2899d8eb54568604633e3794a768bf70
+SHA1: 62b4a3520df932cd06adb511761eb41bf358f01f
+SHA256: 6734d7402761f5906c72897da7d2a290784d6be9bc6bf18b1567c12474239bca
+SHA512: a5dced4a04f6d38356edb09a58465e2d929bde4eefffe373ec0be4f7822882b4339b3100ea2cba1c64f3077e6a936ebabb134e3051ed042e4cf2c5a3e600a2a5
+Homepage: https://github.com/gokcehan/lf
+Description: Terminal file manager
+ Packaged from the upstream GitHub release for Debian.
+
+Package: mise
+Architecture: amd64
+Version: 2026.12.18-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/mise/mise_2026.12.18-1+trixie_amd64.deb
+Size: 49164524
+MD5sum: 727eb7de54d08ab5edae585711305034
+SHA1: f2ccfc3a9adab29ba8cf270458f238fb414d0d68
+SHA256: adcda7b2eff50e02b90949a7d53222c89b2fd7dd43ea0acd7c318e1c62ae8681
+SHA512: b267c81bff614133d174ea7ebdc11b165a9caa239b7904ff00b8df8c907602374fcc98287e56f524cba8ab7feec5cb9845b9ee976e586eb3c416c1c916b58915
+Homepage: https://github.com/jdx/mise
+Description: dev tools, env vars, task runner
+ Packaged from the upstream GitHub release for Debian.
+
+Package: neovim
+Architecture: amd64
+Version: 0.13.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/neovim/neovim_0.13.0-1+trixie_amd64.deb
+Size: 9084292
+MD5sum: a5e7c08682fd0c4ba44d809f7de135ef
+SHA1: 4cad57399f76e1aa6cb1b012d3e6cfc27b8e0f2c
+SHA256: cdb910c99bcaeeb0af0185299c83d7e0637578833a5fdfb3dc1c24bf3e649082
+SHA512: c7cb6c3c8cdcd48bb0fcaae9e4c34808a9b7ede7744a75ddca1b8acd59ecb5636d22ea1c3f7d1850d6c64950bf1394c6bb184b7b472377f41b8895f9006323c2
+Homepage: https://github.com/neovim/neovim
+Description: A heavily refactored vim fork focused on extensibility and usability, with a built-in Lua scripting engine and LSP support.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: nushell
+Architecture: amd64
+Version: 0.118.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/nushell/nushell_0.118.0-1+resolute_amd64.deb
+Size: 72646720
+MD5sum: 0ae0d9b587ca7291184a5f9c9f8b78cd
+SHA1: ed3d0f68124f9059fed20877055af06ab64dff5d
+SHA256: 522478840f1340b34f7d2a0d90bf14b4beb4dd3d9782f429c32d96f5bbec71d3
+SHA512: 410671b7b4420cb6ac2f4de42e7ff987b86bc87dbba3625afdb7fd53a4d818744f63c78f9b0165e9e5697ee91ea7f31a078406b7caba54637ae6e9b8a7ae035b
+Homepage: https://github.com/nushell/nushell
+Description: A new type of shell
+ Packaged from the upstream GitHub release for Debian.
+
+Package: oh-my-posh
+Architecture: amd64
+Version: 33.5.1-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/oh-my-posh/oh-my-posh_33.5.1-1+resolute_amd64.deb
+Size: 4687292
+MD5sum: 2c7bd203463b4f0df9000740fedbb3bc
+SHA1: 42e2be0d314482f70637ec982dcd3c434a8b2cb0
+SHA256: 54d45fbefd4be98657d4d5d3540fad2d2728cef811258e1b68182a0939e6b33a
+SHA512: e95a64b2f05efd167416abcd365b7fd00055a2c13164eef18a40538cb07a376076ab12a2fd7f938fdba7eb56a4ba610b213a6e268ca17ec97a5724216d84563f
+Homepage: https://github.com/JanDeDobbeleer/oh-my-posh
+Description: Cross-platform/shell prompt renderer
+ Packaged from the upstream GitHub release for Debian.
+
+Package: pnpm
+Architecture: amd64
+Version: 12.30.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Depends: libatomic1
+Filename: pool/resolute/pnpm/pnpm_12.30.1-1+trixie_amd64.deb
+Size: 19483404
+MD5sum: adf4c5fa57e40d32c67086c6b92ed6f0
+SHA1: a97e1c405a86a6eac7df7f72f8683633cb746bbf
+SHA256: 136d871e4fed82de8b22bc0e310e49ca6f010a21dca321644380fce707a47d3f
+SHA512: f6e8e9066a1d848de75fe94df1b6e03c989bd08256f0125255c016d3bc2b8760a6fd6f03a89c33ccd1db5b76f66b33efa3c1354d952a12bf9a50e07c7a11ade1
+Homepage: https://github.com/pnpm/pnpm
+Description: A fast, disk space efficient package manager for JavaScript/Node.js, using a content-addressable store to avoid duplicating dependencies.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: procs
+Architecture: amd64
+Version: 0.14.12-1+trixie
+Priority: optional
+Section: utils
+Maintainer: Your Name <your.email@example.com>
+Filename: pool/resolute/procs/procs_0.14.12-1+trixie_amd64.deb
+Size: 1887224
+MD5sum: b0da4545ed3a0533ec9cb004c90d4fb5
+SHA1: b827cd8f5962566e5c874f593dd362074d3c5b0b
+SHA256: 1d5360cbe1a6fb782ad669600d9ddfe82bed1be9e5982ca5cdd3c7d4f7069355
+SHA512: 6378d5dc92810e24c9cdd78c11f4a524560b5011988506f696dfa88eebc6afe18e7b1d6bc4f13d7b1d006dd2db5cd435207cfe4d98488828d61049c1eb73ca3f
+Homepage: https://github.com/dalance/procs
+Description: A modern replacement for ps written in Rust
+ Packaged from the upstream GitHub release for Debian.
+
+Package: quickshell
+Architecture: amd64
+Version: 0.3.1-2+trixie
+Priority: optional
+Section: utils
+Maintainer: latest-debs maintainers <maintainers@latest-debs.org>
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.109), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libjemalloc2 (>= 5.3.0), libopengl0, libpam0g (>= 1.4.0), libpipewire-0.3-0t64 (>= 0.3.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 14), libwayland-client0 (>= 1.20.0), libxcb1, qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2)
+Filename: pool/resolute/quickshell/quickshell_0.3.1-2+trixie_amd64.deb
+Size: 1936744
+MD5sum: 2600ee0d4ca00ee4796c63f4efea1a3f
+SHA1: 66d0dd0e9228700e5400eb9da01c64a64c272151
+SHA256: 1a93ef46a4c45fe0685c7ece4f592c0d2a7a57f21dfbfcb05ebe01ed8d72be5c
+SHA512: 73562a7b741c05dfeeafe2f1f8d94d69f73c31de0dbe8b7daa5d0ba520d43ad1c8ae3238b0a80c845dca68202d7758977f6cc61218525fa09f3f8b716de98ead
+Description: Flexible QtQuick based desktop shell toolkit.
+
+Package: rclone
+Architecture: amd64
+Version: 1.76.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/rclone/rclone_1.76.1-1+trixie_amd64.deb
+Size: 21187216
+MD5sum: f2eb8720ddbcb89e87367ad3fee8c979
+SHA1: b40ff245a921abff33884394a17b070cd6d952be
+SHA256: f0a93b1137f830f252599e7c4a617d135cded3ca4c29cccd5f5448f4c0ac153e
+SHA512: 807d565795ad82ebfdbc8e6ff57522af8c191bf9b139d0b6bc17405728a0ca618e96fbf1afa87315bf077a87dfc6a791a9b4d5e07c31febef8cc91ae5604987d
+Homepage: https://github.com/rclone/rclone
+Description: Syncs files and directories to and from cloud storage providers (S3, Drive, Dropbox, etc.) via the command line.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: ripgrep
+Architecture: amd64
+Version: 15.2.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer: Your Name <your.email@example.com>
+Filename: pool/resolute/ripgrep/ripgrep_15.2.0-1+trixie_amd64.deb
+Size: 1620980
+MD5sum: ff7856a71d9465911170ff0a70d6947e
+SHA1: 69f7a763ea1b7ddfe5df50ff90dd9f497044ebad
+SHA256: e2ab51f121e8765d0f8ed9c617b6e47b2873aa50cf2008f6d9d28020f4038628
+SHA512: 3ff335987dd3eedcd2a0c10759245c783c8702017cac1d78b93519894978a42919020d084d4c3f20725c1a88998f5bc2890b055394e0164c1e2bebcaca41f2c7
+Homepage: https://github.com/BurntSushi/ripgrep
+Description: ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+ Packaged from the upstream GitHub release for Debian.
+
+Package: ruff
+Architecture: amd64
+Version: 0.17.8-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/ruff/ruff_0.17.8-1+resolute_amd64.deb
+Size: 7995722
+MD5sum: 19c54415e35c10289ae5e2b2ef59b3cc
+SHA1: b1648eb8e374d820952293a5912285c87db4c35f
+SHA256: fee5fe7a1bd4a3bd0ea6066af42078c71b40588e1b9199f98b1e3acc08f1936e
+SHA512: bfebb76a148bbb2575e957e10711ecf890ac001ab3147e35cd437acdf556c0eb0d315147f8c81f834d56406f350437d1a97040dc8b9bf49ea0bf6ef84f03186f
+Homepage: https://github.com/astral-sh/ruff
+Description: An extremely fast Python linter and code formatter, written in Rust.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: scc
+Architecture: amd64
+Version: 4.1.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/scc/scc_4.1.0-1+trixie_amd64.deb
+Size: 5246144
+MD5sum: 10a8303ce8adea8cd562d7312a936d0c
+SHA1: f49910fcce8fb49008be16a22ef30ceca934da4a
+SHA256: 6adc3d2e32eed86e323d3d29eec3b1ceb466b1850c1ef3c3f832098ed833368b
+SHA512: c12788cc22f3bfa19cb1ed07de6990f5928f56b3f157dc91038dec7c6b4ebfe16b20850bd94bce2fc82a9365e9376d8237fe3b27bd679d496ddd978e2d55b8bf
+Homepage: https://github.com/boyter/scc
+Description: Sloc, Cloc and Code: scc is a very fast accurate code counter with complexity calculations and COCOMO estimates written in pure Go
+ Packaged from the upstream GitHub release for Debian.
+
+Package: sd
+Architecture: amd64
+Version: 1.1.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/sd/sd_1.1.0-1+trixie_amd64.deb
+Size: 734628
+MD5sum: fe822e93cea7c78622fd646a58ba722d
+SHA1: d051d683169527df8b46cd1f23c70e1ae3365c6a
+SHA256: 0e6764b24c21a49a24a02f84a051c6d3d30b746b8f756e3b7abbdf889edc68a0
+SHA512: dbb6702680cf47fb848e15b9dbbd59e6294aff367e5834a98a8e9b0f246a7c0921c9f0b84922c80d7bc31c8bddd163ae93373fc456ae28478bad00bc90084122
+Homepage: https://github.com/chmln/sd
+Description: Intuitive find __DESCRIPTION__ replace CLI (sed alternative)
+ Packaged from the upstream GitHub release for Debian.
+
+Package: starship
+Architecture: amd64
+Version: 1.28.1-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/starship/starship_1.28.1-1+resolute_amd64.deb
+Size: 4061320
+MD5sum: edd99d61f148b4865cae059e929fb611
+SHA1: 2134f51c838e90a1da1c21d3bc928aa9035fa031
+SHA256: a9dab653f11fc65955d49e22e926cb2b8674347cb42a1cc633bb25cac0d9d9c6
+SHA512: 9d36672dc27359a8fe16a684fc7194446eca91c709b45755fb8c9f63c7193c212c7003479b53e2fe18108a1284a21e34c88d1cb2ad697c55af46d8a2c491c4b3
+Homepage: https://github.com/starship/starship
+Description: The minimal, blazing-fast, and infinitely customizable prompt for any shell
+ Packaged from the upstream GitHub release for Debian.
+
+Package: superfile
+Architecture: amd64
+Version: 1.6.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/superfile/superfile_1.6.0-1+trixie_amd64.deb
+Size: 11622564
+MD5sum: bd3724a5196239f14ab44c371b984e71
+SHA1: 54e4430255f1fa0d485421b09c3372e9c64c60d0
+SHA256: c8bd850b3396065b608c386b7bebc2a1d2c85e6e6cca9c22438db08b5e002936
+SHA512: d6a1c3905e570325708f37d14e3eb869ff45df12f60354c185cc7ba209dca8b72a00329aaf1a0db8622efd2bec442c665a2520b45cb457fe13a6b63170c8b6f8
+Homepage: https://github.com/yorukot/superfile
+Description: A fast, modern terminal file manager written in Go, with multi-panel navigation, previews, and plugin support.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: trivy
+Architecture: amd64
+Version: 0.77.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/trivy/trivy_0.77.0-1+trixie_amd64.deb
+Size: 35760072
+MD5sum: 18ddb99430c47c8590310c891cbaa628
+SHA1: 69077b59b8ec57eb9cfffd40703a0ae06f5ff8e5
+SHA256: 400b690b4063088afe4ce9fb4f652134cf050b2aa1460d8a72623c3871a030f6
+SHA512: 847bc7c73d61440e6b92d9bae02f9142a7651f11b7d76030543b557e31277dd3fdc486c42e7360d0128bcafa195c94e28dc6b3abc9b1b372ac7f242251f4bc55
+Homepage: https://github.com/aquasecurity/trivy
+Description: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+ Packaged from the upstream GitHub release for Debian.
+
+Package: uncloud
+Architecture: amd64
+Version: 0.22.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/uncloud/uncloud_0.22.0-1+resolute_amd64.deb
+Size: 20490272
+MD5sum: bb91f26085b8e1c5f39c3396c354ee5c
+SHA1: 0a273ef32fce0e91b3a2a4be3157d452a44d126e
+SHA256: 477c666481250ecf968c7ea10a48b679bfb80f0db34eb4ad4efae74c438f4432
+SHA512: f7081eaa411c1909ef8f8a91d4818df333c31aaa14553dec5e9f6bfe7bfe500173c453eca4ee434b2462137cbe3b5686fe5f9f1468004aaa5acc2e1a10e083d3
+Homepage: https://github.com/psviderski/uncloud
+Description: Lightweight clustering and container orchestration tool
+ Packaged from the upstream GitHub release for Debian.
+
+Package: uv
+Architecture: amd64
+Version: 0.14.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/uv/uv_0.14.0-1+resolute_amd64.deb
+Size: 12963456
+MD5sum: 83f7397e3a0fa6148087753152c3fd04
+SHA1: da087737cc54e17f47b923669359d3cf313772e5
+SHA256: 0ad533c86e7ba83075fd8ada65b144cc5315eef7cbdf92217f5b8e91dc06e95d
+SHA512: 195294eeee683da4c196ddff65ffff8058c130b3addd787254a75b8f3a8b2e3a22100e02fbe1994aa95cf2f6f56ad306b4181f5fe1615b7610ba249d05fd91aa
+Homepage: https://github.com/astral-sh/uv
+Description: An extremely fast Python package and project manager, written in Rust.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: vhs
+Architecture: amd64
+Version: 0.12.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/vhs/vhs_0.12.1-1+trixie_amd64.deb
+Size: 7568836
+MD5sum: de00a7d707fea98a39aeec6d265c12a0
+SHA1: ed2a7ef4f3c84f2f13a476a7b41123841f87fb8c
+SHA256: 81e795065ab5a21e13cff0f9d6969685f91fbd2f9bd4405b7f5e61bb274d5c6b
+SHA512: 893db315920961f18e8554fb141f64280586a76ae38c97e8ecfb1a0262fd4765a112db9907a5bbca3973bfff22c4d46dc2b24a8fa771b18c346bf08d1acd0a33
+Homepage: https://github.com/charmbracelet/vhs
+Description: Writes terminal GIFs as code, scripting recordings of terminal sessions for docs and demos.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: vicinae
+Architecture: amd64
+Version: 0.31.2-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/vicinae/vicinae_0.31.2-1+resolute_amd64.deb
+Size: 32678842
+MD5sum: 08c3d4b3eb9fd84b443af80704cfe229
+SHA1: ff81ccc01632dbeeb3a4f8803db740426e23f1de
+SHA256: f9916e9df7aa2148747aaeee723462c92c432eb97e7d6e14ac90a360016f8e98
+SHA512: 3576cb72be4da9f736ac152e62502f146ec3f38661be2189aaa77b73f23c51d0f760c47867580783a3c24615ea06396e0769f5218d2764fcd54ece700074c058
+Homepage: https://github.com/vicinaehq/vicinae
+Description: A focused launcher for your desktop - native, fast, extensible
+ Packaged from the upstream GitHub release for Debian.
+
+Package: vite-plus
+Architecture: amd64
+Version: 1.12.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/vite-plus/vite-plus_1.12.0-1+resolute_amd64.deb
+Size: 3873024
+MD5sum: b96ccfe52fc0c2b7c87a67cce7d7a568
+SHA1: d1b443c2740c3dc864889325b5af97ce15edcbae
+SHA256: 9481be9a244a0e2bdc39ac826b1323ba73460a4778bb33386d9e936ceee67882
+SHA512: 12bc8b1d57ed8f8a7f6c92bcb13e5d9e4784ff4f64994398eef09d90ad681286a19f585f7f59cb626d8438679f43be17796912a6cab0f6f98aca3902daffa0fe
+Homepage: https://github.com/voidzero-dev/vite-plus
+Description: The unified toolchain for the web (vp CLI)
+ Packaged from the upstream GitHub release for Debian.
+
+Package: watchexec
+Architecture: amd64
+Version: 2.8.0-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/watchexec/watchexec_2.8.0-1+resolute_amd64.deb
+Size: 3145670
+MD5sum: da2260dbe4da3327dedec9ddefa935e8
+SHA1: adf0b02800790f774a4a068aa1cc14b3308ac471
+SHA256: fcaa18fba5a671461c6ed8e69e348b2993192b6df94913c542a07151f2dd85fc
+SHA512: f214fb2f808dccccf455e5a7c08491ee4197badf45441b439731b854aef3f14a4535e5e0765380b485efb13083b394379b11f531853a11cb0044da48b4ab7474
+Homepage: https://github.com/watchexec/watchexec
+Description: Execute commands in response to file modifications
+ Packaged from the upstream GitHub release for Debian.
+
+Package: workmux
+Architecture: amd64
+Version: 0.1.290-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/workmux/workmux_0.1.290-1+resolute_amd64.deb
+Size: 6181794
+MD5sum: 5d5954bf28132c5946e4d8b8a68724c0
+SHA1: 7b6d33ab946a745e3b873cb3fcebbd06964b78a8
+SHA256: 2e543376e55d6a4db0dbd7cad9564e4d7ddec46d9558df7d5efee989d2234c4a
+SHA512: 4367b7e55d1ab1c7e743366931fd6f3abafe210ff10e1bdc134fe1ac2289ad0a89113cca9193f83ef6cfb71c27a5af11f70a721b924313519e2e904cbd8f0d21
+Homepage: https://github.com/raine/workmux
+Description: Git worktrees + tmux windows for zero-friction parallel dev
+ Packaged from the upstream GitHub release for Debian.
+
+Package: xh
+Architecture: amd64
+Version: 0.26.3-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/xh/xh_0.26.3-1+resolute_amd64.deb
+Size: 3617932
+MD5sum: 5ece9c13da56f5650d493af7e455311c
+SHA1: c3f168e3ae482949476cd83946a1ee46d4939507
+SHA256: bcd6dddbbd6b27f4e431f1c493bcad5b30e94e97b021aa49c54f2cc13c22ccd6
+SHA512: 5dc26f22767c5676396c60534430f2f824166b4777a50e280a19c7e4c3d4e86024e0a39d99d057acdc4c3d7d6105f281e9491f5e88eec27291a036509d3280a0
+Homepage: https://github.com/ducaale/xh
+Description: Friendly and fast tool for sending HTTP requests
+ Packaged from the upstream GitHub release for Debian.
+
+Package: yazi
+Architecture: amd64
+Version: 26.9.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/yazi/yazi_26.9.1-1+trixie_amd64.deb
+Size: 10472224
+MD5sum: 636a2786db697a0c89fa42e974681d1f
+SHA1: 36956a97af0327f17104133777a14cb70975dde7
+SHA256: 13ab13e271e4ed885ffc5e7e159d2010dfc8589a9d582962685fd458728345e6
+SHA512: af6063663938b569cfc511f4797c8b13afc92de1dbc50d9eb8d65b6a4c37a73e1075f3268952e9c476e7702449d7e97ce50bf69365c2b0765966778f8968786a
+Homepage: https://github.com/sxyazi/yazi
+Description: A blazing fast terminal file manager written in Rust, based on async I/O.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: yq-go
+Architecture: amd64
+Version: 4.55.1-1+resolute
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/yq/yq-go_4.55.1-1+resolute_amd64.deb
+Size: 5243682
+MD5sum: ef9a5cc570aedd2454c70353fb90a609
+SHA1: a4fc2599688b9eabc428a1a0d4b7d0f10b109a00
+SHA256: 595ed580c82eb09eb44a51335ebc710905f0436d524677bb2f181948cfbf031d
+SHA512: c2b7b59b80b7d2bbbb1bb3da460f2509e72f5a1ec1ccbdf5846639cb4c3ae67b49476287d61a325c18643be466fbeb83add418edceccfe4545ff861ad2ddccb3
+Homepage: https://github.com/mikefarah/yq
+Description: A lightweight and portable command-line YAML, JSON and XML processor
+ Packaged from the upstream GitHub release for Debian.
+
+Package: zed
+Architecture: amd64
+Version: 1.33.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/resolute/zed/zed_1.33.0-1+trixie_amd64.deb
+Size: 71692284
+MD5sum: 4f3506813fb755defca0172f78f806e6
+SHA1: b8bef2b884b85013331b05a28357dbb40963cd94
+SHA256: f4dbfbd7d1befefae8717a70bd3cf0cb2ce17991a1d9efb946921bbf27125a51
+SHA512: 8c2ffaa9c8fa96c0f61b740ad70a85383ce741f0093e7418250a5df1f887caaa7be91597bf878e70a47dfc4b23a5cceacde0ffd28bb6b571d4069103b16ae4d6
+Homepage: https://github.com/zed-industries/zed
+Description: A high-performance, multiplayer code editor with built-in collaboration, written in Rust.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: zellij
+Architecture: amd64
+Version: 0.45.1-1+trixie
+Priority: optional
+Section: utils
+Maintainer: ${MAINTAINER}
+Filename: pool/resolute/zellij/zellij_0.45.1-1+trixie_amd64.deb
+Size: 8321432
+MD5sum: 8e223e4bc63fb36f28444909046029ef
+SHA1: 586d7ab015b511a2f9c44ec108147976d9288d53
+SHA256: 30a56c65e2a86c6d7ad1c66e702f85c641ad56a39d3c284312c9a7307fb2a3df
+SHA512: b74eeed1b079c2b12b0f0659c7e028da591eade3c8a9e4ab65285b0dd0102739bff5f85d897b1235c9f4080534cf706ec30947458247a73a5b1101907e691a3e
+Homepage: https://github.com/zellij-org/zellij
+Description: A terminal workspace and multiplexer with built-in layouts, session persistence, and a plugin system.
+ Packaged from the upstream GitHub release for Debian.
+
+Package: zoxide
+Architecture: amd64
+Version: 0.10.0-1+trixie
+Priority: optional
+Section: utils
+Maintainer: Your Name <your.email@example.com>
+Filename: pool/resolute/zoxide/zoxide_0.10.0-1+trixie_amd64.deb
+Size: 464328
+MD5sum: d37b2b2d48ca360c2c1f9c5ceda1acef
+SHA1: 61060d114c6833332a1c41629640f3ebe25aac4e
+SHA256: 7283dd7f28645a943820a99d426a1ccfb24e77519cbcbf4c1bbe9525545693f6
+SHA512: bf75874ea1f8b2aa281c3b239ec5e32558ceb1fa73dd9f446dac34d90dbd5a3877bf7a24bbd902d2226a5b1084e2fc483d885d863de855a8a3f27214b7e51415
+Homepage: https://github.com/ajeetdsouza/zoxide
+Description: A smarter cd command for your terminal
+ Packaged from the upstream GitHub release for Debian.
+

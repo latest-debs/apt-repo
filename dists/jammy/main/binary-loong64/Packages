@@ -1,0 +1,80 @@
+Package: bottom
+Architecture: loong64
+Version: 0.16.1-1+jammy
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/jammy/bottom/bottom_0.16.1-1+jammy_loong64.deb
+Size: 1669628
+MD5sum: 66ca37950a32504c4fb5080674690f44
+SHA1: 6e261a7331cb4cc55543e19a0a2cf2710d969b01
+SHA256: 46b2e7fd0bb662bdd1f2292ebf7d86dc5ba4c92bf369831d3f8ef0417fc9ed37
+SHA512: 8d4fb8483257dbfe79ee40aa9bc3f4457fd7da81f137d64fce14e4b9cf1ab5bfaed44dcc52afc90393190d2eb30cbcacc7ed8634f72669abcf7a48b10a2bd893
+Homepage: https://github.com/ClementTsang/bottom
+Description: A cross-platform graphical process/system monitor with a customizable interface
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fzf
+Architecture: loong64
+Version: 0.76.0-1+jammy
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/jammy/fzf/fzf_0.76.0-1+jammy_loong64.deb
+Size: 1885076
+MD5sum: 98b33ece5e9e9ccb0d1ce1924c0cb380
+SHA1: b8a4c3c246b1870b8959afc893c5d9972e9d59b8
+SHA256: 085595749726bb54550cac16cfa1bf281b8f4afd136a7f544c6117218848ee45
+SHA512: 9e19e64a871476eeafc4cbd052fc3174ae97f190c49d5b93b1318baca050aac5cedea8d27062248fcfcb3a261826088f1a0d109c57aceac4748bea95e8314fa6
+Homepage: https://github.com/junegunn/fzf
+Description: A command-line fuzzy finder
+ Packaged from the upstream GitHub release for Debian.
+
+Package: just
+Architecture: loong64
+Version: 1.59.0-1+jammy
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/jammy/just/just_1.59.0-1+jammy_loong64.deb
+Size: 1851902
+MD5sum: 980941bbd164d13475326b4dc510ce2f
+SHA1: c8539626d85c6fa3f3ea9b593d8c2829d0159596
+SHA256: 3bc3d8745df103ef5ca00bb3e8d675e6074c7b03123680c11328638aa7624f1f
+SHA512: 02926c4d059fbe29db9f6f6cbc650bafc26c498137eb5ce390d687314b239848148bd5ec6b7c51312f8cd7bf652157a884d1d9beed56b6820e12e84792a59046
+Homepage: https://github.com/casey/just
+Description: Just a command runner
+ Packaged from the upstream GitHub release for Debian.
+
+Package: nushell
+Architecture: loong64
+Version: 0.118.0-1+jammy
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/jammy/nushell/nushell_0.118.0-1+jammy_loong64.deb
+Size: 62007098
+MD5sum: f807ea74378f914439b2009cb74b424d
+SHA1: 50f506911e2aa7fe28f301b0ee9be3e6c2972c27
+SHA256: 3d746bc7f7ed638ba5793a586a5fdfb66f01d441d8540ea2946eea2fb5c516a7
+SHA512: 7fbcd2be56125ce9b59cc6e8039750e6f54a83898f20ca73ed16f9209302590ef8b9fbf807c0355d11630bcc484791e5d569b15f31bd6ec9f8df277570a338ae
+Homepage: https://github.com/nushell/nushell
+Description: A new type of shell
+ Packaged from the upstream GitHub release for Debian.
+
+Package: yq-go
+Architecture: loong64
+Version: 4.55.1-1+jammy
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/jammy/yq/yq-go_4.55.1-1+jammy_loong64.deb
+Size: 4913168
+MD5sum: ff8e8c9cabee9f487333027c51faf42f
+SHA1: 88d05543ed4e636a87a83adc8fca5cd669c7ec17
+SHA256: b1d334228ce2d29681d72f4771409efd0e1c58a7802f850a376e5afef987df71
+SHA512: ef6590dc7c518cf376cc822a54e8465c250b4ca207196c4860790b1cc234e237e1ef34b02853e96e8e9dbe26966da6c2000ec1e0f5874655c6cdbc0914f1ff46
+Homepage: https://github.com/mikefarah/yq
+Description: A lightweight and portable command-line YAML, JSON and XML processor
+ Packaged from the upstream GitHub release for Debian.
+
