@@ -1,0 +1,80 @@
+Package: bottom
+Architecture: loong64
+Version: 0.16.1-1+bookworm
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/bookworm/bottom/bottom_0.16.1-1+bookworm_loong64.deb
+Size: 1382952
+MD5sum: 99b25fe543938fdd49c9f46066ec7b37
+SHA1: bbb57033236c22f7f39d4a632a8d946f3e6a4eae
+SHA256: 4721a7bcc1699025a7db3f67a14d8a86340d61f16332b8ca08d2de24c10ceec0
+SHA512: 09e1265c796458be1e70bc5d5b121393fd67dd81fec9197cbd6a2221eb3df1b832dbcb298b2af96650e09ec665d71c360fc2703fb6a12e3de2f81a99c40c41ac
+Homepage: https://github.com/ClementTsang/bottom
+Description: A cross-platform graphical process/system monitor with a customizable interface
+ Packaged from the upstream GitHub release for Debian.
+
+Package: fzf
+Architecture: loong64
+Version: 0.77.0-1+bookworm
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/bookworm/fzf/fzf_0.77.0-1+bookworm_loong64.deb
+Size: 1654188
+MD5sum: 59126d2af197afd7b36498cfa8efd6dd
+SHA1: 6faa5b2a0e9d41d47e9cfee4855deea92564f71c
+SHA256: 8fbb1dbd56195738c44f8cd87f32230f7bfe65ac677eba7e4200d8b851cd01b7
+SHA512: e7103e4fe283cef54e80d2f9e65b662e3f49b23bbad163d30d40172f3e5692c779bedeba5466597af076c47e3050a6bbc775dbb902dcf7029bd22b739f4141d8
+Homepage: https://github.com/junegunn/fzf
+Description: A command-line fuzzy finder
+ Packaged from the upstream GitHub release for Debian.
+
+Package: just
+Architecture: loong64
+Version: 1.59.0-1+bookworm
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/bookworm/just/just_1.59.0-1+bookworm_loong64.deb
+Size: 1560800
+MD5sum: 3903722d2cdbebdb891d530bb97ad6be
+SHA1: 29abcc219ea3a66eb3e0b0c0f030c83f80a7dfbe
+SHA256: 6876c510ed50a7df88f43545be9d8956973af71207777761baac6928d0636a56
+SHA512: f7bce3896615b05bc22ed9ccc62e1d210a458d3c0276490348c9b2e96fd9ad226eff4b13ad7ff56221b18247532246b7449276ad719c362c83276552af645d3a
+Homepage: https://github.com/casey/just
+Description: Just a command runner
+ Packaged from the upstream GitHub release for Debian.
+
+Package: nushell
+Architecture: loong64
+Version: 0.118.0-1+bookworm
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/bookworm/nushell/nushell_0.118.0-1+bookworm_loong64.deb
+Size: 54030548
+MD5sum: d73ade09a16147865e8aeca37a3f9c2a
+SHA1: ec83bd5097af1fd861e8b196bdd5fd525bfe81a3
+SHA256: 671665da5a45f1555732c274f948a80bcf58ad819b42410d71c23577acde5867
+SHA512: 19e2fb9c9c022222f663cef9d2ff8f51190fa3e23b6450e299e4df34effb2cadea4825611b3f43aefac776a0567dedbbf25ac2ccff267e07a77330538ec7f275
+Homepage: https://github.com/nushell/nushell
+Description: A new type of shell
+ Packaged from the upstream GitHub release for Debian.
+
+Package: yq-go
+Architecture: loong64
+Version: 4.55.1-1+bookworm
+Priority: optional
+Section: utils
+Maintainer:
+Filename: pool/bookworm/yq/yq-go_4.55.1-1+bookworm_loong64.deb
+Size: 4226996
+MD5sum: 8079a09d39b4740f22501b19883306f1
+SHA1: 31286b3c878a40fe7538cc95ef0ec93b09cac61f
+SHA256: 60f60900baf03037b73476788d581889fd6ada4c87a99ee512a56a4ac36846fb
+SHA512: 09a68959e108d33bf58dcb2afb963391b4d5a7dffe72f712b68e2a90f7a686f08350f1caf8718e476843a4ca7bf68c2984ff5dde4ca9230990046267f4c2836b
+Homepage: https://github.com/mikefarah/yq
+Description: A lightweight and portable command-line YAML, JSON and XML processor
+ Packaged from the upstream GitHub release for Debian.
+
